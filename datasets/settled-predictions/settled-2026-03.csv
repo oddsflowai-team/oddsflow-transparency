@@ -107,10 +107,10 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-03-13,Bundesliga,Borussia Mönchengladbach,FC St. Pauli,,OU,OVER,1.5,1.8,37,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,400
 2026-03-13,Bundesliga,Borussia Mönchengladbach,FC St. Pauli,,1X2,HOME,0,2.25,37,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,625
 2026-03-13,Bundesliga,Borussia Mönchengladbach,FC St. Pauli,,1X2,HOME,0,2.25,37,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,625
-2026-03-13,Bundesliga,Borussia Mönchengladbach,FC St. Pauli,,AH,AWAY,-1,2.05,38,1-0,oddsflow_active_trader,APIFOOTBALL,673,VOID,0
-2026-03-13,Bundesliga,Borussia Mönchengladbach,FC St. Pauli,,AH,AWAY,-1,2.05,38,1-0,oddsflow_handicap_sniper,APIFOOTBALL,671,VOID,0
 2026-03-13,Ligue 1,Marseille,Auxerre,,1X2,HOME,0,1.666,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,333
 2026-03-13,Ligue 1,Marseille,Auxerre,,1X2,HOME,0,1.666,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,510,WON,339.66
+2026-03-13,Bundesliga,Borussia Mönchengladbach,FC St. Pauli,,AH,AWAY,-1,2.05,38,1-0,oddsflow_active_trader,APIFOOTBALL,673,VOID,0
+2026-03-13,Bundesliga,Borussia Mönchengladbach,FC St. Pauli,,AH,AWAY,-1,2.05,38,1-0,oddsflow_handicap_sniper,APIFOOTBALL,671,VOID,0
 2026-03-13,Serie A,Torino,Parma,,AH,AWAY,0,2.425,25,1-1,oddsflow_active_trader,APIFOOTBALL,558,LOST,-558
 2026-03-13,Serie A,Torino,Parma,,AH,AWAY,0,2.425,25,1-1,oddsflow_handicap_sniper,APIFOOTBALL,545,LOST,-545
 2026-03-13,Serie A,Torino,Parma,,1X2,AWAY,0,3.75,25,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
@@ -243,10 +243,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-03-14,Premier League,Arsenal,Everton,,AH,AWAY,-0.5,2.35,47,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-03-14,Premier League,Arsenal,Everton,,AH,AWAY,-0.5,2.35,47,0-0,oddsflow_beta,APIFOOTBALL,528,LOST,-528
 2026-03-14,Premier League,Arsenal,Everton,,1X2,DRAW,0,3.1,47,0-0,oddsflow_beta,APIFOOTBALL,500,LOST,-500
-2026-03-14,Ligue 1,Angers,Nice,,1X2,DRAW,0,2.75,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-03-14,Ligue 1,Angers,Nice,,1X2,DRAW,0,2.75,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-03-14,Ligue 1,Angers,Nice,,AH,AWAY,0,1.725,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,680,WON,493
-2026-03-14,Ligue 1,Angers,Nice,,AH,AWAY,0,1.725,25,0-0,oddsflow_active_trader,APIFOOTBALL,693,WON,502.43
 2026-03-14,Premier League,Arsenal,Everton,,AH,AWAY,-1,2.25,51,0-0,oddsflow_beta,APIFOOTBALL,775,LOST,-775
 2026-03-14,Premier League,Chelsea,Newcastle United,,AH,HOME,-0.5,1.7,49,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-03-14,La Liga,Oviedo,Valencia,,OU,OVER,1.5,1.727,47,1-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
@@ -257,6 +253,10 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-03-14,Premier League,Chelsea,Newcastle United,,OU,OVER,1.5,1.533,72,0-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-14,Premier League,Chelsea,Newcastle United,,OU,OVER,1.5,1.533,73,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-03-14,Premier League,Chelsea,Newcastle United,,AH,AWAY,0,1.875,76,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,VOID,0
+2026-03-14,Ligue 1,Angers,Nice,,1X2,DRAW,0,2.75,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-03-14,Ligue 1,Angers,Nice,,1X2,DRAW,0,2.75,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
+2026-03-14,Ligue 1,Angers,Nice,,AH,AWAY,0,1.725,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,680,WON,493
+2026-03-14,Ligue 1,Angers,Nice,,AH,AWAY,0,1.725,25,0-0,oddsflow_active_trader,APIFOOTBALL,693,WON,502.43
 2026-03-14,Ligue 1,Angers,Nice,,1X2,AWAY,0,2.375,66,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,687.5
 2026-03-14,Ligue 1,Angers,Nice,,1X2,AWAY,0,2.5,66,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,750
 2026-03-14,Ligue 1,Angers,Nice,,AH,HOME,1,2.125,67,0-1,oddsflow_active_trader,APIFOOTBALL,500,VOID,0
@@ -453,10 +453,10 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-03-15,Bundesliga,VfB Stuttgart,RB Leipzig,,OU,OVER,1.5,2,57,1-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-15,Bundesliga,VfB Stuttgart,RB Leipzig,,AH,AWAY,-1,2.05,57,1-0,oddsflow_handicap_sniper,APIFOOTBALL,563,WON,591.15
 2026-03-15,Bundesliga,VfB Stuttgart,RB Leipzig,,AH,AWAY,-1,2.05,57,1-0,oddsflow_active_trader,APIFOOTBALL,569,WON,597.45
-2026-03-15,Bundesliga,VfB Stuttgart,RB Leipzig,,AH,AWAY,-1,2.025,80,1-0,oddsflow_active_trader,APIFOOTBALL,512,WON,524.8
 2026-03-15,Ligue 1,Rennes,Lille,,AH,HOME,0.5,2.15,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,977,WON,1123.55
 2026-03-15,Ligue 1,Rennes,Lille,,AH,HOME,0.5,2.15,25,0-1,oddsflow_active_trader,APIFOOTBALL,981,WON,1128.15
 2026-03-15,Ligue 1,Rennes,Lille,,1X2,HOME,0,5,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-03-15,Bundesliga,VfB Stuttgart,RB Leipzig,,AH,AWAY,-1,2.025,80,1-0,oddsflow_active_trader,APIFOOTBALL,512,WON,524.8
 2026-03-15,Serie A,Lazio,AC Milan,,AH,AWAY,0.5,1.95,26,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-15,Serie A,Lazio,AC Milan,,1X2,AWAY,0,1.909,26,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-15,Serie A,Lazio,AC Milan,,AH,AWAY,0,2.5,26,0-0,oddsflow_active_trader,APIFOOTBALL,638,LOST,-638
@@ -584,15 +584,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-03-20,Serie A,Genoa,Udinese,,AH,HOME,-0.5,2.075,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-20,Serie A,Genoa,Udinese,,OU,OVER,1.5,1.8,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,400
 2026-03-20,Serie A,Genoa,Udinese,,1X2,HOME,0,2.1,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-03-20,Serie A,Genoa,Udinese,,AH,AWAY,0,2.675,47,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,837.5
-2026-03-20,Serie A,Genoa,Udinese,,AH,AWAY,0,2.75,47,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,875
-2026-03-20,Serie A,Genoa,Udinese,,1X2,DRAW,0,3,53,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-03-20,Serie A,Genoa,Udinese,,AH,AWAY,-0.5,1.825,55,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,412.5
-2026-03-20,Serie A,Genoa,Udinese,,AH,AWAY,-0.5,1.8,59,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,400
-2026-03-20,Serie A,Genoa,Udinese,,OU,OVER,0.5,1.533,59,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
-2026-03-20,Serie A,Genoa,Udinese,,1X2,DRAW,0,2.875,59,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-03-20,Serie A,Genoa,Udinese,,OU,OVER,0.5,1.533,63,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,266.5
-2026-03-20,Serie A,Genoa,Udinese,,AH,HOME,0.5,2.5,67,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-03-20,Premier League,Bournemouth,Manchester United,,AH,AWAY,0.5,2.15,25,0-0,oddsflow_beta,APIFOOTBALL,500,LOST,-500
 2026-03-20,Premier League,Bournemouth,Manchester United,,AH,AWAY,0.5,2.15,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-03-20,Premier League,Bournemouth,Manchester United,,AH,AWAY,0.5,2.15,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
@@ -601,11 +592,20 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-03-20,Premier League,Bournemouth,Manchester United,,1X2,AWAY,0,2.2,29,0-0,oddsflow_beta,APIFOOTBALL,500,LOST,-500
 2026-03-20,Premier League,Bournemouth,Manchester United,,1X2,DRAW,0,3.75,31,0-0,oddsflow_beta,APIFOOTBALL,500,WON,1375
 2026-03-20,Premier League,Bournemouth,Manchester United,,1X2,DRAW,0,3.4,32,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,1200
+2026-03-20,Serie A,Genoa,Udinese,,AH,AWAY,0,2.675,47,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,837.5
+2026-03-20,Serie A,Genoa,Udinese,,AH,AWAY,0,2.75,47,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,875
 2026-03-20,Premier League,Bournemouth,Manchester United,,1X2,DRAW,0,3.6,40,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,1300
 2026-03-20,Premier League,Bournemouth,Manchester United,,AH,HOME,0.5,1.7,47,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,350
 2026-03-20,Premier League,Bournemouth,Manchester United,,AH,HOME,0.5,1.7,47,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,350
+2026-03-20,Serie A,Genoa,Udinese,,1X2,DRAW,0,3,53,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-03-20,Serie A,Genoa,Udinese,,AH,AWAY,-0.5,1.825,55,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,412.5
 2026-03-20,Premier League,Bournemouth,Manchester United,,AH,AWAY,0,1.7,47,0-0,oddsflow_handicap_sniper,APIFOOTBALL,823,VOID,0
+2026-03-20,Serie A,Genoa,Udinese,,AH,AWAY,-0.5,1.8,59,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,400
+2026-03-20,Serie A,Genoa,Udinese,,OU,OVER,0.5,1.533,59,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
+2026-03-20,Serie A,Genoa,Udinese,,1X2,DRAW,0,2.875,59,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-20,Premier League,Bournemouth,Manchester United,,AH,AWAY,0,1.725,47,0-0,oddsflow_active_trader,APIFOOTBALL,823,VOID,0
+2026-03-20,Serie A,Genoa,Udinese,,OU,OVER,0.5,1.533,63,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,266.5
+2026-03-20,Serie A,Genoa,Udinese,,AH,HOME,0.5,2.5,67,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-03-20,Premier League,Bournemouth,Manchester United,,AH,HOME,1,2.025,62,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,512.5
 2026-03-20,Premier League,Bournemouth,Manchester United,,AH,HOME,1,2,63,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,500
 2026-03-20,La Liga,Villarreal,Real Sociedad,,OU,HOME,-0.5,2.025,60,3-1,oddsflow_core_strategy,APIFOOTBALL,200,LOST,-200
@@ -621,24 +621,18 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-03-21,La Liga,Elche,Mallorca,,1X2,DRAW,0,3.5,62,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-21,La Liga,Elche,Mallorca,,OU,OVER,2.5,1.571,64,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,285.5
 2026-03-21,La Liga,Elche,Mallorca,,OU,OVER,2.5,1.571,64,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,285.5
-2026-03-21,Serie A,Parma,Cremonese,,AH,HOME,-0.5,2.6,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-03-21,Serie A,Parma,Cremonese,,1X2,HOME,0,2.625,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-03-21,Serie A,Parma,Cremonese,,AH,HOME,-0.5,2.6,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-03-21,Serie A,Parma,Cremonese,,1X2,HOME,0,2.625,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-21,La Liga,Elche,Mallorca,,AH,AWAY,-1,1.975,72,2-1,oddsflow_active_trader,APIFOOTBALL,727,WON,708.83
 2026-03-21,La Liga,Elche,Mallorca,,OU,OVER,3.5,1.909,72,2-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-21,La Liga,Elche,Mallorca,,AH,AWAY,-1,1.975,72,2-1,oddsflow_handicap_sniper,APIFOOTBALL,724,WON,705.9
 2026-03-21,La Liga,Elche,Mallorca,,OU,OVER,3.5,1.909,72,2-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-03-21,Serie A,Parma,Cremonese,,AH,HOME,-0.5,2.6,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-03-21,Serie A,Parma,Cremonese,,1X2,HOME,0,2.625,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-03-21,Serie A,Parma,Cremonese,,AH,HOME,-0.5,2.6,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
+2026-03-21,Serie A,Parma,Cremonese,,1X2,HOME,0,2.625,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-21,Serie A,Parma,Cremonese,,AH,AWAY,0,2.1,38,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,550
 2026-03-21,Serie A,Parma,Cremonese,,AH,AWAY,0,2.15,38,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,575
 2026-03-21,Serie A,Parma,Cremonese,,1X2,DRAW,0,2.5,41,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-21,Serie A,Parma,Cremonese,,1X2,DRAW,0,2.375,44,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-03-21,Serie A,Parma,Cremonese,,OU,OVER,0.5,1.533,53,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,266.5
-2026-03-21,Serie A,Parma,Cremonese,,OU,OVER,0.5,1.533,53,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
-2026-03-21,Serie A,Parma,Cremonese,,OU,OVER,1.5,2.1,54,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,550
-2026-03-21,Serie A,Parma,Cremonese,,AH,HOME,0.5,2.6,55,0-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-03-21,Serie A,Parma,Cremonese,,AH,HOME,0.5,2.6,55,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-03-21,Serie A,Parma,Cremonese,,OU,OVER,1.5,1.533,57,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
 2026-03-21,Bundesliga,1. FC Köln,Borussia Mönchengladbach,,AH,AWAY,0,2.05,25,2-2,oddsflow_active_trader,APIFOOTBALL,537,VOID,0
 2026-03-21,Bundesliga,1. FC Köln,Borussia Mönchengladbach,,AH,AWAY,0,2.05,25,2-2,oddsflow_handicap_sniper,APIFOOTBALL,523,VOID,0
 2026-03-21,Bundesliga,VfL Wolfsburg,Werder Bremen,,AH,AWAY,0,2.1,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,550
@@ -649,7 +643,13 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-03-21,Bundesliga,1. FC Köln,Borussia Mönchengladbach,,1X2,DRAW,0,3.75,38,2-2,oddsflow_active_trader,APIFOOTBALL,500,WON,1375
 2026-03-21,Bundesliga,1. FC Köln,Borussia Mönchengladbach,,AH,HOME,0.5,2.15,38,2-2,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,575
 2026-03-21,Bundesliga,1. FC Köln,Borussia Mönchengladbach,,AH,HOME,0.5,2.15,38,2-2,oddsflow_active_trader,APIFOOTBALL,500,WON,575
+2026-03-21,Serie A,Parma,Cremonese,,OU,OVER,0.5,1.533,53,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,266.5
+2026-03-21,Serie A,Parma,Cremonese,,OU,OVER,0.5,1.533,53,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
+2026-03-21,Serie A,Parma,Cremonese,,OU,OVER,1.5,2.1,54,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,550
 2026-03-21,Bundesliga,1. FC Köln,Borussia Mönchengladbach,,AH,AWAY,-1,1.925,42,2-2,oddsflow_active_trader,APIFOOTBALL,680,WON,629
+2026-03-21,Serie A,Parma,Cremonese,,AH,HOME,0.5,2.6,55,0-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
+2026-03-21,Serie A,Parma,Cremonese,,AH,HOME,0.5,2.6,55,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-03-21,Serie A,Parma,Cremonese,,OU,OVER,1.5,1.533,57,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
 2026-03-21,Premier League,Fulham,Burnley,,AH,AWAY,-0.5,2.075,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-03-21,Premier League,Fulham,Burnley,,1X2,DRAW,0,3.6,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-03-21,Premier League,Fulham,Burnley,,AH,AWAY,-0.5,2.075,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
@@ -760,10 +760,10 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-03-21,Serie A,Juventus,Sassuolo,,1X2,DRAW,0,2.1,73,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,550
 2026-03-21,Premier League,Leeds United,Brentford,,OU,OVER,0.5,1.533,60,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-03-21,Premier League,Leeds United,Brentford,,OU,OVER,0.5,1.533,61,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-03-21,Ligue 1,Nice,Paris Saint-Germain,,AH,AWAY,1.25,2,60,0-2,oddsflow_core_strategy,APIFOOTBALL,200,WON,200
 2026-03-21,Serie A,Juventus,Sassuolo,,AH,AWAY,-1,2.75,82,1-1,oddsflow_beta,APIFOOTBALL,500,WON,875
 2026-03-21,La Liga,Sevilla,Valencia,,AH,AWAY,0.75,2.1,60,0-2,oddsflow_core_strategy,APIFOOTBALL,200,LOST,-200
 2026-03-21,Serie A,Juventus,Sassuolo,,AH,AWAY,-1,2.75,83,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,875
+2026-03-21,Ligue 1,Nice,Paris Saint-Germain,,AH,AWAY,1.25,2,60,0-2,oddsflow_core_strategy,APIFOOTBALL,200,WON,200
 2026-03-22,Premier League,Newcastle United,Sunderland,,AH,AWAY,-1.5,1.95,25,1-0,oddsflow_active_trader,APIFOOTBALL,1007,WON,956.65
 2026-03-22,Premier League,Newcastle United,Sunderland,,AH,AWAY,-1.5,1.95,25,1-0,oddsflow_handicap_sniper,APIFOOTBALL,1015,WON,964.25
 2026-03-22,Premier League,Newcastle United,Sunderland,,AH,AWAY,-1.5,1.95,25,1-0,oddsflow_beta,APIFOOTBALL,995,WON,945.25

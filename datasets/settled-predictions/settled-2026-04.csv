@@ -490,9 +490,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-11,Premier League,Arsenal,Bournemouth,,1X2,DRAW,0,4.333,47,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-11,Premier League,Arsenal,Bournemouth,,AH,AWAY,0,2.25,47,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,625
 2026-04-11,Premier League,Arsenal,Bournemouth,,AH,AWAY,0,2.25,47,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,625
-2026-04-11,Premier League,Arsenal,Bournemouth,,OU,OVER,2.5,1.533,66,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
-2026-04-11,Premier League,Arsenal,Bournemouth,,AH,HOME,0.5,2.375,76,1-2,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,687.5
-2026-04-11,Premier League,Arsenal,Bournemouth,,AH,HOME,0.5,2.375,76,1-2,oddsflow_active_trader,APIFOOTBALL,500,WON,687.5
 2026-04-11,La Liga,Real Sociedad,Alaves,,AH,HOME,-0.5,1.95,25,1-2,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,475
 2026-04-11,La Liga,Real Sociedad,Alaves,,AH,HOME,-0.5,1.95,25,1-2,oddsflow_active_trader,APIFOOTBALL,500,WON,475
 2026-04-11,La Liga,Real Sociedad,Alaves,,OU,OVER,4.5,2.3,25,1-2,oddsflow_handicap_sniper,APIFOOTBALL,584,WON,759.2
@@ -508,6 +505,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-11,La Liga,Real Sociedad,Alaves,,AH,AWAY,-0.5,1.875,38,2-2,oddsflow_active_trader,APIFOOTBALL,500,WON,437.5
 2026-04-11,La Liga,Real Sociedad,Alaves,,AH,AWAY,-0.5,1.9,38,2-2,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,450
 2026-04-11,La Liga,Real Sociedad,Alaves,,1X2,DRAW,0,3.1,49,2-2,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,1050
+2026-04-11,Premier League,Arsenal,Bournemouth,,OU,OVER,2.5,1.533,66,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
+2026-04-11,Premier League,Arsenal,Bournemouth,,AH,HOME,0.5,2.375,76,1-2,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,687.5
+2026-04-11,Premier League,Arsenal,Bournemouth,,AH,HOME,0.5,2.375,76,1-2,oddsflow_active_trader,APIFOOTBALL,500,WON,687.5
 2026-04-11,La Liga,Real Sociedad,Alaves,,AH,AWAY,0,1.725,49,2-2,oddsflow_handicap_sniper,APIFOOTBALL,500,VOID,0
 2026-04-11,La Liga,Real Sociedad,Alaves,,1X2,DRAW,0,3.6,52,2-2,oddsflow_active_trader,APIFOOTBALL,500,WON,1300
 2026-04-11,Serie A,Cagliari,Cremonese,,AH,AWAY,0,2.75,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
@@ -965,6 +965,10 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-18,Premier League,Brentford,Fulham,,OU,OVER,0.5,1.533,65,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-18,Serie A,Udinese,Parma,,AH,AWAY,0,2.425,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,712.5
 2026-04-18,Serie A,Udinese,Parma,,AH,AWAY,0,2.425,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,712.5
+2026-04-18,Serie A,Udinese,Parma,,OU,OVER,1.5,2.375,56,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-04-18,Serie A,Udinese,Parma,,OU,OVER,1.5,2.375,56,0-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
+2026-04-18,Serie A,Udinese,Parma,,AH,HOME,0.5,2.425,58,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,712.5
+2026-04-18,Serie A,Udinese,Parma,,AH,HOME,0.5,2.425,60,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,712.5
 2026-04-18,Bundesliga,Hoffenheim,Borussia Dortmund,,AH,AWAY,0,2.35,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-18,Bundesliga,Hoffenheim,Borussia Dortmund,,AH,AWAY,0,2.35,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-18,Bundesliga,Union Berlin,VfL Wolfsburg,,AH,HOME,0.5,1.975,25,0-1,oddsflow_beta,APIFOOTBALL,868,WON,846.3
@@ -999,16 +1003,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-18,Bundesliga,Hoffenheim,Borussia Dortmund,,OU,OVER,2.5,2.2,42,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,600
 2026-04-18,Bundesliga,Hoffenheim,Borussia Dortmund,,1X2,HOME,0,2.2,42,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,600
 2026-04-18,Bundesliga,Hoffenheim,Borussia Dortmund,,OU,OVER,2.5,2,43,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,500
-2026-04-18,Serie A,Udinese,Parma,,OU,OVER,1.5,2.375,56,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-04-18,Serie A,Udinese,Parma,,OU,OVER,1.5,2.375,56,0-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-18,Bundesliga,Union Berlin,VfL Wolfsburg,,AH,AWAY,0,2.3,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,VOID,0
-2026-04-18,Serie A,Udinese,Parma,,AH,HOME,0.5,2.425,58,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,712.5
-2026-04-18,Serie A,Udinese,Parma,,AH,HOME,0.5,2.425,60,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,712.5
 2026-04-18,Bundesliga,Union Berlin,VfL Wolfsburg,,AH,AWAY,0,2.3,45,0-1,oddsflow_active_trader,APIFOOTBALL,500,VOID,0
-2026-04-18,Bundesliga,Werder Bremen,Hamburger SV,,OU,OVER,3.5,1.909,57,2-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,454.5
-2026-04-18,Bundesliga,Werder Bremen,Hamburger SV,,OU,OVER,3.5,1.909,57,2-1,oddsflow_active_trader,APIFOOTBALL,500,WON,454.5
-2026-04-18,Bundesliga,Hoffenheim,Borussia Dortmund,,AH,AWAY,-0.5,2.75,67,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,875
-2026-04-18,Bundesliga,Hoffenheim,Borussia Dortmund,,AH,AWAY,-0.5,2.75,75,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,875
 2026-04-18,Premier League,Newcastle United,Bournemouth,,AH,AWAY,0,1.9,25,0-0,oddsflow_active_trader,APIFOOTBALL,585,WON,526.5
 2026-04-18,Premier League,Newcastle United,Bournemouth,,AH,AWAY,0,2.1,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,617,WON,678.7
 2026-04-18,Premier League,Newcastle United,Bournemouth,,1X2,AWAY,0,2.875,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,937.5
@@ -1017,6 +1013,10 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-18,Premier League,Newcastle United,Bournemouth,,AH,HOME,0.5,2.3,33,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,650
 2026-04-18,Premier League,Newcastle United,Bournemouth,,OU,OVER,2.5,1.909,33,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,454.5
 2026-04-18,Premier League,Newcastle United,Bournemouth,,AH,HOME,0.5,2.3,34,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,650
+2026-04-18,Bundesliga,Werder Bremen,Hamburger SV,,OU,OVER,3.5,1.909,57,2-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,454.5
+2026-04-18,Bundesliga,Werder Bremen,Hamburger SV,,OU,OVER,3.5,1.909,57,2-1,oddsflow_active_trader,APIFOOTBALL,500,WON,454.5
+2026-04-18,Bundesliga,Hoffenheim,Borussia Dortmund,,AH,AWAY,-0.5,2.75,67,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,875
+2026-04-18,Bundesliga,Hoffenheim,Borussia Dortmund,,AH,AWAY,-0.5,2.75,75,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,875
 2026-04-18,Premier League,Newcastle United,Bournemouth,,1X2,DRAW,0,4,69,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-18,Premier League,Newcastle United,Bournemouth,,1X2,DRAW,0,3.75,69,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-18,Premier League,Newcastle United,Bournemouth,,AH,HOME,1,1.775,72,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,VOID,0
@@ -1066,13 +1066,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-18,Premier League,Tottenham Hotspur,Brighton,,OU,OVER,2.5,1.666,47,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,333
 2026-04-18,Premier League,Tottenham Hotspur,Brighton,,OU,OVER,2.5,1.666,47,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,333
 2026-04-18,Premier League,Tottenham Hotspur,Brighton,,1X2,DRAW,0,3.1,48,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,1050
-2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,AH,HOME,1,1.95,48,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,AH,AWAY,0,1.775,66,1-1,oddsflow_beta,APIFOOTBALL,722,WON,559.55
-2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,1X2,DRAW,0,3,66,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
-2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,AH,HOME,0.5,2.5,66,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
-2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,AH,HOME,1,1.95,66,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
-2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,OU,OVER,2.5,1.533,67,1-1,oddsflow_beta,APIFOOTBALL,500,WON,266.5
-2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,1X2,AWAY,0,2.375,77,1-2,oddsflow_beta,APIFOOTBALL,500,WON,687.5
 2026-04-18,Ligue 1,Angers,Le Havre,,AH,HOME,0.5,2.75,25,0-1,oddsflow_beta,APIFOOTBALL,500,WON,875
 2026-04-18,Ligue 1,Angers,Le Havre,,1X2,AWAY,0,2.4,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,614,LOST,-614
 2026-04-18,Ligue 1,Angers,Le Havre,,OU,OVER,1.5,1.666,25,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,333
@@ -1087,11 +1080,18 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-18,Ligue 1,Angers,Le Havre,,OU,OVER,2.5,1.909,29,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-18,Ligue 1,Angers,Le Havre,,1X2,DRAW,0,4,29,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,1500
 2026-04-18,Ligue 1,Angers,Le Havre,,1X2,DRAW,0,3,29,1-1,oddsflow_beta,APIFOOTBALL,500,WON,1000
+2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,AH,HOME,1,1.95,48,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-18,Ligue 1,Angers,Le Havre,,AH,HOME,0.5,2.75,30,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,875
 2026-04-18,Ligue 1,Angers,Le Havre,,OU,OVER,2.5,1.727,30,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-18,Ligue 1,Angers,Le Havre,,1X2,DRAW,0,4,30,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,1500
 2026-04-18,Ligue 1,Angers,Le Havre,,AH,AWAY,0,1.7,31,1-1,oddsflow_active_trader,APIFOOTBALL,500,VOID,0
 2026-04-18,Ligue 1,Angers,Le Havre,,AH,AWAY,0,1.7,31,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,VOID,0
+2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,AH,AWAY,0,1.775,66,1-1,oddsflow_beta,APIFOOTBALL,722,WON,559.55
+2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,1X2,DRAW,0,3,66,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
+2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,AH,HOME,0.5,2.5,66,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
+2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,AH,HOME,1,1.95,66,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
+2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,OU,OVER,2.5,1.533,67,1-1,oddsflow_beta,APIFOOTBALL,500,WON,266.5
+2026-04-18,Bundesliga,Eintracht Frankfurt,RB Leipzig,,1X2,AWAY,0,2.375,77,1-2,oddsflow_beta,APIFOOTBALL,500,WON,687.5
 2026-04-18,Serie A,AS Roma,Atalanta,,AH,HOME,0.5,2.05,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,749,WON,786.45
 2026-04-18,Serie A,AS Roma,Atalanta,,AH,HOME,0.5,2.05,25,0-1,oddsflow_active_trader,APIFOOTBALL,753,WON,790.65
 2026-04-18,Serie A,AS Roma,Atalanta,,1X2,AWAY,0,1.8,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
@@ -1102,23 +1102,23 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-18,Serie A,AS Roma,Atalanta,,OU,OVER,2.5,2.2,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-18,Serie A,AS Roma,Atalanta,,AH,HOME,0.5,2.075,31,0-1,oddsflow_beta,APIFOOTBALL,769,WON,826.68
 2026-04-18,Serie A,AS Roma,Atalanta,,1X2,AWAY,0,1.727,31,0-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
+2026-04-18,Serie A,AS Roma,Atalanta,,AH,AWAY,0,2.2,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-04-18,Serie A,AS Roma,Atalanta,,AH,AWAY,0,2.2,45,0-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
+2026-04-18,Serie A,AS Roma,Atalanta,,AH,AWAY,0,2.2,45,0-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
+2026-04-18,Serie A,AS Roma,Atalanta,,1X2,DRAW,0,2.6,46,1-1,oddsflow_beta,APIFOOTBALL,500,WON,800
+2026-04-18,Serie A,AS Roma,Atalanta,,1X2,DRAW,0,2.6,46,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,800
+2026-04-18,Serie A,AS Roma,Atalanta,,OU,OVER,2.5,2.2,46,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
+2026-04-18,Serie A,AS Roma,Atalanta,,1X2,DRAW,0,3.1,46,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,1050
 2026-04-18,Premier League,Chelsea,Manchester United,,AH,AWAY,0,2.15,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,642,WON,738.3
 2026-04-18,Premier League,Chelsea,Manchester United,,1X2,AWAY,0,3,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,1000
 2026-04-18,Premier League,Chelsea,Manchester United,,AH,AWAY,0,2.15,26,0-0,oddsflow_active_trader,APIFOOTBALL,655,WON,753.25
 2026-04-18,Premier League,Chelsea,Manchester United,,1X2,AWAY,0,3,26,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,1000
 2026-04-18,Ligue 1,Lille,Nice,,AH,AWAY,-1,1.8,25,0-0,oddsflow_active_trader,APIFOOTBALL,557,WON,445.6
 2026-04-18,Ligue 1,Lille,Nice,,AH,AWAY,-1,1.8,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,530,WON,424
-2026-04-18,Serie A,AS Roma,Atalanta,,AH,AWAY,0,2.2,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-04-18,Serie A,AS Roma,Atalanta,,AH,AWAY,0,2.2,45,0-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
-2026-04-18,Serie A,AS Roma,Atalanta,,AH,AWAY,0,2.2,45,0-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-04-18,Serie A,AS Roma,Atalanta,,1X2,DRAW,0,2.6,46,1-1,oddsflow_beta,APIFOOTBALL,500,WON,800
-2026-04-18,Serie A,AS Roma,Atalanta,,1X2,DRAW,0,2.6,46,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,800
 2026-04-18,Ligue 1,Lille,Nice,,AH,AWAY,-0.5,2.2,30,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,600
 2026-04-18,Ligue 1,Lille,Nice,,AH,AWAY,-0.5,2.2,30,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,600
 2026-04-18,Premier League,Chelsea,Manchester United,,AH,AWAY,0,2.25,30,0-0,oddsflow_beta,APIFOOTBALL,645,WON,806.25
 2026-04-18,Premier League,Chelsea,Manchester United,,1X2,AWAY,0,3.2,30,0-0,oddsflow_beta,APIFOOTBALL,500,WON,1100
-2026-04-18,Serie A,AS Roma,Atalanta,,OU,OVER,2.5,2.2,46,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
-2026-04-18,Serie A,AS Roma,Atalanta,,1X2,DRAW,0,3.1,46,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,1050
 2026-04-18,Ligue 1,Lille,Nice,,1X2,DRAW,0,4.75,38,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,1875
 2026-04-18,Premier League,Chelsea,Manchester United,,AH,HOME,0.5,2.05,43,0-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-18,Premier League,Chelsea,Manchester United,,AH,HOME,0.5,2.05,43,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
@@ -1198,23 +1198,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-19,Premier League,Nottingham Forest,Burnley,,AH,HOME,0,2.35,48,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,675
 2026-04-19,Premier League,Nottingham Forest,Burnley,,1X2,AWAY,0,2.25,48,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-19,Premier League,Aston Villa,Sunderland,,AH,AWAY,-1.5,1.875,48,2-1,oddsflow_active_trader,APIFOOTBALL,684,WON,598.5
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-0.5,2,25,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,500
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-0.5,2,25,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,500
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,OU,OVER,2.5,2,25,1-0,oddsflow_active_trader,APIFOOTBALL,709,WON,709
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,OU,OVER,2.5,2.2,25,1-0,oddsflow_handicap_sniper,APIFOOTBALL,677,WON,812.4
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,1X2,HOME,0,1.833,25,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,416.5
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,1X2,HOME,0,1.833,25,1-0,oddsflow_handicap_sniper,APIFOOTBALL,622,WON,518.13
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1.5,1.9,25,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,450
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1,2.75,25,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,875
 2026-04-19,Premier League,Nottingham Forest,Burnley,,1X2,AWAY,0,2.25,48,0-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1,2.75,26,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,875
 2026-04-19,Premier League,Nottingham Forest,Burnley,,AH,HOME,0,2.3,48,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,650
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1.5,1.85,27,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,425
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1,2.5,44,1-0,oddsflow_beta,APIFOOTBALL,783,WON,1174.5
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-0.5,2.1,44,1-0,oddsflow_beta,APIFOOTBALL,500,WON,550
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,1X2,HOME,0,1.727,44,1-0,oddsflow_beta,APIFOOTBALL,886,WON,644.12
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1.5,1.75,45,1-0,oddsflow_beta,APIFOOTBALL,765,WON,573.75
-2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,OU,OVER,2.5,2.2,45,1-0,oddsflow_beta,APIFOOTBALL,500,WON,600
 2026-04-19,Premier League,Nottingham Forest,Burnley,,AH,HOME,0.5,1.7,57,0-1,oddsflow_active_trader,APIFOOTBALL,660,WON,462
 2026-04-19,Ligue 1,Monaco,Auxerre,,AH,HOME,1,2.05,56,1-2,oddsflow_handicap_sniper,APIFOOTBALL,668,WON,701.4
 2026-04-19,Ligue 1,Monaco,Auxerre,,OU,OVER,3.5,1.727,56,1-2,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,363.5
@@ -1238,6 +1223,21 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-19,Ligue 1,Monaco,Auxerre,,AH,AWAY,-0.5,1.775,69,2-2,oddsflow_active_trader,APIFOOTBALL,500,WON,387.5
 2026-04-19,Ligue 1,Monaco,Auxerre,,AH,AWAY,-1,1.825,73,2-2,oddsflow_active_trader,APIFOOTBALL,807,WON,665.78
 2026-04-19,Serie A,Hellas Verona,AC Milan,,AH,HOME,1,2.6,75,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,800
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-0.5,2,25,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,500
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-0.5,2,25,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,500
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,OU,OVER,2.5,2,25,1-0,oddsflow_active_trader,APIFOOTBALL,709,WON,709
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,OU,OVER,2.5,2.2,25,1-0,oddsflow_handicap_sniper,APIFOOTBALL,677,WON,812.4
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,1X2,HOME,0,1.833,25,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,416.5
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,1X2,HOME,0,1.833,25,1-0,oddsflow_handicap_sniper,APIFOOTBALL,622,WON,518.13
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1.5,1.9,25,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,450
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1,2.75,25,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,875
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1,2.75,26,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,875
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1.5,1.85,27,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,425
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1,2.5,44,1-0,oddsflow_beta,APIFOOTBALL,783,WON,1174.5
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-0.5,2.1,44,1-0,oddsflow_beta,APIFOOTBALL,500,WON,550
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,1X2,HOME,0,1.727,44,1-0,oddsflow_beta,APIFOOTBALL,886,WON,644.12
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,-1.5,1.75,45,1-0,oddsflow_beta,APIFOOTBALL,765,WON,573.75
+2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,OU,OVER,2.5,2.2,45,1-0,oddsflow_beta,APIFOOTBALL,500,WON,600
 2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,AH,AWAY,0,2.75,58,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,VOID,0
 2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,1X2,DRAW,0,5,59,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-19,Bundesliga,SC Freiburg,1. FC Heidenheim,,1X2,DRAW,0,5,59,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
@@ -1267,28 +1267,30 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-19,Ligue 1,Metz,Paris FC,,1X2,DRAW,0,4.333,37,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-19,Ligue 1,Metz,Paris FC,,1X2,DRAW,0,4.333,37,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-19,Ligue 1,Strasbourg,Rennes,,1X2,AWAY,0,1.8,38,0-1,oddsflow_beta,APIFOOTBALL,500,WON,400
-2026-04-19,Bundesliga,Bayern Munich,VfB Stuttgart,,AH,HOME,-0.5,2.075,25,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,537.5
-2026-04-19,Bundesliga,Bayern Munich,VfB Stuttgart,,AH,HOME,-0.5,2.075,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,537.5
 2026-04-19,Ligue 1,Strasbourg,Rennes,,1X2,AWAY,0,1.833,40,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,416.5
-2026-04-19,Premier League,Manchester City,Arsenal,,AH,AWAY,-0.5,1.8,25,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-04-19,Premier League,Manchester City,Arsenal,,OU,OVER,2.5,2,25,1-1,oddsflow_handicap_sniper,APIFOOTBALL,566,WON,566
-2026-04-19,Premier League,Manchester City,Arsenal,,1X2,DRAW,0,3.6,25,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-19,Ligue 1,Metz,Paris FC,,AH,AWAY,0,1.7,41,1-1,oddsflow_handicap_sniper,APIFOOTBALL,522,WON,365.4
 2026-04-19,Ligue 1,Metz,Paris FC,,OU,OVER,2.5,1.727,41,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,363.5
 2026-04-19,Ligue 1,Nantes,Brest,,1X2,HOME,0,1.5,41,1-0,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-19,Ligue 1,Strasbourg,Rennes,,AH,HOME,0.5,1.975,40,0-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-04-19,Premier League,Manchester City,Arsenal,,AH,AWAY,-0.5,1.975,25,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-04-19,Premier League,Manchester City,Arsenal,,OU,OVER,2.5,2,25,1-1,oddsflow_active_trader,APIFOOTBALL,566,WON,566
 2026-04-19,Ligue 1,Strasbourg,Rennes,,AH,HOME,0.5,1.975,40,0-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
 2026-04-19,Ligue 1,Metz,Paris FC,,AH,AWAY,0,1.7,41,1-1,oddsflow_active_trader,APIFOOTBALL,653,WON,457.1
 2026-04-19,Ligue 1,Metz,Paris FC,,OU,OVER,2.5,1.727,41,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,363.5
 2026-04-19,Ligue 1,Strasbourg,Rennes,,AH,HOME,0.5,1.975,40,0-1,oddsflow_handicap_sniper,APIFOOTBALL,609,LOST,-609
+2026-04-19,Ligue 1,Nantes,Brest,,1X2,HOME,0,1.5,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-04-19,Ligue 1,Nantes,Brest,,OU,OVER,1.5,1.533,59,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
+2026-04-19,Ligue 1,Nantes,Brest,,OU,OVER,1.5,1.533,60,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,266.5
+2026-04-19,Bundesliga,Bayern Munich,VfB Stuttgart,,AH,HOME,-0.5,2.075,25,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,537.5
+2026-04-19,Bundesliga,Bayern Munich,VfB Stuttgart,,AH,HOME,-0.5,2.075,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,537.5
+2026-04-19,Premier League,Manchester City,Arsenal,,AH,AWAY,-0.5,1.8,25,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-04-19,Premier League,Manchester City,Arsenal,,OU,OVER,2.5,2,25,1-1,oddsflow_handicap_sniper,APIFOOTBALL,566,WON,566
+2026-04-19,Premier League,Manchester City,Arsenal,,1X2,DRAW,0,3.6,25,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
+2026-04-19,Premier League,Manchester City,Arsenal,,AH,AWAY,-0.5,1.975,25,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
+2026-04-19,Premier League,Manchester City,Arsenal,,OU,OVER,2.5,2,25,1-1,oddsflow_active_trader,APIFOOTBALL,566,WON,566
 2026-04-19,Premier League,Manchester City,Arsenal,,AH,AWAY,0,2.675,25,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-19,Premier League,Manchester City,Arsenal,,AH,AWAY,0,2.675,25,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-19,Premier League,Manchester City,Arsenal,,1X2,DRAW,0,3.6,27,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-19,Premier League,Manchester City,Arsenal,,AH,AWAY,-1,2.2,28,1-1,oddsflow_handicap_sniper,APIFOOTBALL,531,VOID,0
 2026-04-19,Premier League,Manchester City,Arsenal,,OU,OVER,3.5,2.2,28,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
-2026-04-19,Ligue 1,Nantes,Brest,,1X2,HOME,0,1.5,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-19,Bundesliga,Bayern Munich,VfB Stuttgart,,AH,AWAY,0,2.075,32,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-19,Bundesliga,Bayern Munich,VfB Stuttgart,,OU,OVER,3.5,1.533,32,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
 2026-04-19,Bundesliga,Bayern Munich,VfB Stuttgart,,1X2,DRAW,0,4,32,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
@@ -1306,8 +1308,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-19,Bundesliga,Bayern Munich,VfB Stuttgart,,AH,AWAY,-1,1.975,37,2-1,oddsflow_beta,APIFOOTBALL,986,VOID,0
 2026-04-19,Bundesliga,Bayern Munich,VfB Stuttgart,,OU,OVER,3.5,1.909,37,2-1,oddsflow_beta,APIFOOTBALL,550,WON,499.95
 2026-04-19,Bundesliga,Bayern Munich,VfB Stuttgart,,1X2,HOME,0,1.533,37,2-1,oddsflow_beta,APIFOOTBALL,500,WON,266.5
-2026-04-19,Ligue 1,Nantes,Brest,,OU,OVER,1.5,1.533,59,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
-2026-04-19,Ligue 1,Nantes,Brest,,OU,OVER,1.5,1.533,60,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,266.5
 2026-04-19,Premier League,Manchester City,Arsenal,,AH,AWAY,0,2.75,54,1-1,oddsflow_beta,APIFOOTBALL,530,LOST,-530
 2026-04-19,Premier League,Manchester City,Arsenal,,1X2,DRAW,0,2.75,54,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
 2026-04-19,Premier League,Manchester City,Arsenal,,AH,AWAY,-0.5,1.825,55,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
@@ -1474,6 +1474,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-22,Eredivisie,Telstar,Sparta Rotterdam,,OU,UNDER,3.5,1.727,51,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-22,Eredivisie,Telstar,Sparta Rotterdam,,OU,UNDER,3.5,1.666,51,1-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-22,La Liga,Real Sociedad,Getafe,,OU,UNDER,2.5,1.5,54,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,250
+2026-04-22,Premier League,Burnley,Manchester City,,OU,UNDER,3.5,2.2,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,533,WON,639.6
+2026-04-22,Premier League,Burnley,Manchester City,,OU,UNDER,3.5,2.3,25,0-1,oddsflow_active_trader,APIFOOTBALL,533,WON,692.9
 2026-04-22,La Liga,Real Sociedad,Getafe,,OU,UNDER,2.5,1.909,65,0-1,oddsflow_core_strategy,APIFOOTBALL,500,WON,454.5
 2026-04-22,La Liga,Real Sociedad,Getafe,,AH,HOME,0.5,2.15,66,0-1,oddsflow_beta,APIFOOTBALL,832,WON,956.8
 2026-04-22,La Liga,Real Sociedad,Getafe,,1X2,AWAY,0,1.666,66,0-1,oddsflow_beta,APIFOOTBALL,892,WON,594.07
@@ -1482,8 +1484,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-22,Eredivisie,Telstar,Sparta Rotterdam,,AH,AWAY,-1,1.925,73,2-1,oddsflow_active_trader,APIFOOTBALL,775,LOST,-775
 2026-04-22,La Liga,Real Sociedad,Getafe,,OU,UNDER,2.5,2,71,0-1,oddsflow_beta,APIFOOTBALL,743,WON,743
 2026-04-22,Eredivisie,Telstar,Sparta Rotterdam,,OU,UNDER,4.5,1.727,78,2-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
-2026-04-22,Premier League,Burnley,Manchester City,,OU,UNDER,3.5,2.2,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,533,WON,639.6
-2026-04-22,Premier League,Burnley,Manchester City,,OU,UNDER,3.5,2.3,25,0-1,oddsflow_active_trader,APIFOOTBALL,533,WON,692.9
 2026-04-22,La Liga,Barcelona,Celta Vigo,,AH,AWAY,-1,2.425,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,VOID,0
 2026-04-22,La Liga,Barcelona,Celta Vigo,,AH,AWAY,-1,2.425,25,0-0,oddsflow_handicap_sniper,APIFOOTBALL,500,VOID,0
 2026-04-22,La Liga,Barcelona,Celta Vigo,,OU,UNDER,2.5,2.3,25,0-0,oddsflow_active_trader,APIFOOTBALL,500,WON,650
@@ -1703,18 +1703,18 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-25,Eredivisie,Heerenveen,Fortuna Sittard,,OU,UNDER,4.5,1.666,83,2-1,oddsflow_handicap_sniper,APIFOOTBALL,863,WON,574.76
 2026-04-25,Primeira Liga,Benfica,Moreirense,,OU,UNDER,4.5,1.533,63,2-1,oddsflow_handicap_sniper,APIFOOTBALL,1108,LOST,-1108
 2026-04-25,Eredivisie,Heerenveen,Fortuna Sittard,,1X2,HOME,0,2.05,83,2-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,525
-2026-04-25,Eredivisie,Heerenveen,Fortuna Sittard,,AH,AWAY,0,2.35,84,2-1,oddsflow_active_trader,APIFOOTBALL,517,VOID,0
-2026-04-25,Eredivisie,Heerenveen,Fortuna Sittard,,OU,UNDER,4.5,1.666,84,2-1,oddsflow_active_trader,APIFOOTBALL,830,WON,552.78
-2026-04-25,Eredivisie,Heerenveen,Fortuna Sittard,,1X2,HOME,0,2.05,84,2-1,oddsflow_active_trader,APIFOOTBALL,500,WON,525
-2026-04-25,Primeira Liga,Benfica,Moreirense,,AH,AWAY,-1.5,2.15,67,2-1,oddsflow_active_trader,APIFOOTBALL,1167,LOST,-1167
-2026-04-25,Primeira Liga,Benfica,Moreirense,,AH,AWAY,-1.5,1.825,73,2-1,oddsflow_core_strategy,APIFOOTBALL,200,LOST,-200
 2026-04-25,Eredivisie,NAC Breda,Ajax,,AH,HOME,1,2.15,26,0-1,oddsflow_core_strategy,APIFOOTBALL,200,VOID,0
+2026-04-25,Eredivisie,Heerenveen,Fortuna Sittard,,AH,AWAY,0,2.35,84,2-1,oddsflow_active_trader,APIFOOTBALL,517,VOID,0
 2026-04-25,Eredivisie,NAC Breda,Ajax,,AH,HOME,1,2.15,26,0-1,oddsflow_active_trader,APIFOOTBALL,683,VOID,0
+2026-04-25,Eredivisie,Heerenveen,Fortuna Sittard,,OU,UNDER,4.5,1.666,84,2-1,oddsflow_active_trader,APIFOOTBALL,830,WON,552.78
 2026-04-25,Eredivisie,NAC Breda,Ajax,,OU,UNDER,3.5,1.727,26,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,363.5
+2026-04-25,Eredivisie,Heerenveen,Fortuna Sittard,,1X2,HOME,0,2.05,84,2-1,oddsflow_active_trader,APIFOOTBALL,500,WON,525
 2026-04-25,Eredivisie,NAC Breda,Ajax,,AH,HOME,1,2.2,26,0-1,oddsflow_handicap_sniper,APIFOOTBALL,664,VOID,0
 2026-04-25,Eredivisie,NAC Breda,Ajax,,OU,UNDER,3.5,1.727,26,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,363.5
+2026-04-25,Primeira Liga,Benfica,Moreirense,,AH,AWAY,-1.5,2.15,67,2-1,oddsflow_active_trader,APIFOOTBALL,1167,LOST,-1167
 2026-04-25,Eredivisie,NAC Breda,Ajax,,AH,HOME,0.5,2.75,35,0-1,oddsflow_active_trader,APIFOOTBALL,584,LOST,-584
 2026-04-25,Eredivisie,NAC Breda,Ajax,,AH,HOME,0.5,2.75,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,582,LOST,-582
+2026-04-25,Primeira Liga,Benfica,Moreirense,,AH,AWAY,-1.5,1.825,73,2-1,oddsflow_core_strategy,APIFOOTBALL,200,LOST,-200
 2026-04-25,Eredivisie,NAC Breda,Ajax,,OU,UNDER,2.5,2.375,38,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,687.5
 2026-04-25,Eredivisie,NAC Breda,Ajax,,OU,UNDER,2.5,2.25,40,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,625
 2026-04-25,Ligue 1,Toulouse,Monaco,,OU,OVER,3.5,2.375,62,1-2,oddsflow_handicap_sniper,APIFOOTBALL,549,WON,754.88
@@ -1810,18 +1810,18 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-26,Serie A,Genoa,Como,,AH,HOME,1.5,1.85,28,0-1,oddsflow_core_strategy,APIFOOTBALL,200,WON,170
 2026-04-26,Serie A,Genoa,Como,,AH,HOME,1.5,1.85,28,0-1,oddsflow_active_trader,APIFOOTBALL,813,WON,691.05
 2026-04-26,Serie A,Genoa,Como,,AH,HOME,1.5,1.85,28,0-1,oddsflow_handicap_sniper,APIFOOTBALL,838,WON,712.3
-2026-04-26,Bundesliga,VfB Stuttgart,Werder Bremen,,AH,HOME,-1.5,2.425,15,0-0,oddsflow_core_strategy,APIFOOTBALL,200,LOST,-200
 2026-04-26,Serie A,Genoa,Como,,AH,HOME,1,2.75,44,0-1,oddsflow_active_trader,APIFOOTBALL,500,VOID,0
 2026-04-26,Serie A,Genoa,Como,,AH,HOME,1,2.75,44,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,VOID,0
+2026-04-26,Serie A,Genoa,Como,,OU,OVER,1.5,1.533,59,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,266.5
+2026-04-26,Serie A,Genoa,Como,,OU,OVER,1.5,1.533,59,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
+2026-04-26,Serie A,Genoa,Como,,OU,UNDER,2.5,2,68,0-1,oddsflow_active_trader,APIFOOTBALL,683,WON,683
+2026-04-26,Serie A,Genoa,Como,,OU,UNDER,2.5,2,68,0-1,oddsflow_handicap_sniper,APIFOOTBALL,680,WON,680
+2026-04-26,Bundesliga,VfB Stuttgart,Werder Bremen,,AH,HOME,-1.5,2.425,15,0-0,oddsflow_core_strategy,APIFOOTBALL,200,LOST,-200
 2026-04-26,Bundesliga,VfB Stuttgart,Werder Bremen,,AH,HOME,-0.5,2.425,42,0-1,oddsflow_handicap_sniper,APIFOOTBALL,526,WON,749.55
 2026-04-26,Bundesliga,VfB Stuttgart,Werder Bremen,,AH,HOME,-0.5,2.425,42,0-1,oddsflow_active_trader,APIFOOTBALL,514,WON,732.45
 2026-04-26,Bundesliga,VfB Stuttgart,Werder Bremen,,OU,UNDER,3.5,1.727,43,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,363.5
 2026-04-26,Bundesliga,VfB Stuttgart,Werder Bremen,,OU,UNDER,3.5,2,46,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,500
-2026-04-26,Serie A,Genoa,Como,,OU,OVER,1.5,1.533,59,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,266.5
-2026-04-26,Serie A,Genoa,Como,,OU,OVER,1.5,1.533,59,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,266.5
 2026-04-26,Bundesliga,VfB Stuttgart,Werder Bremen,,OU,UNDER,3.5,1.571,48,0-1,oddsflow_beta,APIFOOTBALL,500,WON,285.5
-2026-04-26,Serie A,Genoa,Como,,OU,UNDER,2.5,2,68,0-1,oddsflow_active_trader,APIFOOTBALL,683,WON,683
-2026-04-26,Serie A,Genoa,Como,,OU,UNDER,2.5,2,68,0-1,oddsflow_handicap_sniper,APIFOOTBALL,680,WON,680
 2026-04-26,Bundesliga,VfB Stuttgart,Werder Bremen,,AH,AWAY,0,1.8,69,1-1,oddsflow_beta,APIFOOTBALL,500,VOID,0
 2026-04-26,Bundesliga,VfB Stuttgart,Werder Bremen,,OU,OVER,2.5,1.571,69,1-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
 2026-04-26,Bundesliga,VfB Stuttgart,Werder Bremen,,1X2,DRAW,0,3.25,69,1-1,oddsflow_beta,APIFOOTBALL,500,WON,1125
@@ -1860,8 +1860,11 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-26,Primeira Liga,Estoril,Famalicao,,AH,AWAY,1,2.675,36,0-0,oddsflow_active_trader,APIFOOTBALL,500,VOID,0
 2026-04-26,English FA Cup,Chelsea,Leeds United,,AH,AWAY,-1,2.15,65,1-0,oddsflow_active_trader,APIFOOTBALL,689,WON,792.35
 2026-04-26,English FA Cup,Chelsea,Leeds United,,OU,UNDER,2.5,1.909,65,1-0,oddsflow_core_strategy,APIFOOTBALL,500,WON,454.5
-2026-04-26,Ligue 1,Le Havre,Metz,,AH,AWAY,-1.5,1.975,16,2-1,oddsflow_core_strategy,APIFOOTBALL,200,WON,195
 2026-04-26,Primeira Liga,Estoril,Famalicao,,1X2,AWAY,0,1.833,52,0-1,oddsflow_handicap_sniper,APIFOOTBALL,670,WON,558.11
+2026-04-26,La Liga,Oviedo,Elche,,AH,HOME,1.5,2.3,80,1-2,oddsflow_active_trader,APIFOOTBALL,757,WON,984.1
+2026-04-26,La Liga,Oviedo,Elche,,AH,HOME,1.5,2.3,80,1-2,oddsflow_handicap_sniper,APIFOOTBALL,756,WON,982.8
+2026-04-26,Primeira Liga,Estoril,Famalicao,,OU,UNDER,2.5,2,86,0-1,oddsflow_core_strategy,APIFOOTBALL,500,WON,500
+2026-04-26,Ligue 1,Le Havre,Metz,,AH,AWAY,-1.5,1.975,16,2-1,oddsflow_core_strategy,APIFOOTBALL,200,WON,195
 2026-04-26,Ligue 1,Le Havre,Metz,,AH,AWAY,-1,2.75,25,2-1,oddsflow_active_trader,APIFOOTBALL,602,WON,1053.5
 2026-04-26,Ligue 1,Le Havre,Metz,,AH,AWAY,-1,2.75,25,2-1,oddsflow_handicap_sniper,APIFOOTBALL,598,WON,1046.5
 2026-04-26,Ligue 1,Le Havre,Metz,,OU,UNDER,5.5,1.666,25,2-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
@@ -1877,9 +1880,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-26,Ligue 1,Le Havre,Metz,,OU,UNDER,4.5,2.375,37,2-1,oddsflow_handicap_sniper,APIFOOTBALL,500,LOST,-500
 2026-04-26,Ligue 1,Le Havre,Metz,,AH,AWAY,-1,2.75,41,2-1,oddsflow_beta,APIFOOTBALL,685,WON,1198.75
 2026-04-26,Ligue 1,Le Havre,Metz,,OU,UNDER,4.5,2.3,41,2-1,oddsflow_beta,APIFOOTBALL,500,LOST,-500
-2026-04-26,La Liga,Oviedo,Elche,,AH,HOME,1.5,2.3,80,1-2,oddsflow_active_trader,APIFOOTBALL,757,WON,984.1
 2026-04-26,Ligue 1,Paris FC,Lille,,AH,HOME,1,2.5,42,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,750
-2026-04-26,La Liga,Oviedo,Elche,,AH,HOME,1.5,2.3,80,1-2,oddsflow_handicap_sniper,APIFOOTBALL,756,WON,982.8
 2026-04-26,Ligue 1,Paris FC,Lille,,AH,HOME,1,2.5,42,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,750
 2026-04-26,Ligue 1,Le Havre,Metz,,AH,AWAY,-0.5,2.05,48,2-1,oddsflow_active_trader,APIFOOTBALL,500,WON,525
 2026-04-26,Ligue 1,Le Havre,Metz,,AH,AWAY,-0.5,2.05,48,2-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,525
@@ -1890,7 +1891,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-26,Ligue 1,Le Havre,Metz,,OU,UNDER,5.5,2,50,2-1,oddsflow_beta,APIFOOTBALL,601,LOST,-601
 2026-04-26,Ligue 1,Le Havre,Metz,,1X2,DRAW,0,2.875,51,2-2,oddsflow_beta,APIFOOTBALL,500,WON,937.5
 2026-04-26,Ligue 1,Le Havre,Metz,,1X2,DRAW,0,2.875,51,2-2,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,937.5
-2026-04-26,Primeira Liga,Estoril,Famalicao,,OU,UNDER,2.5,2,86,0-1,oddsflow_core_strategy,APIFOOTBALL,500,WON,500
 2026-04-26,Ligue 1,Le Havre,Metz,,OU,UNDER,6.5,1.571,51,2-2,oddsflow_handicap_sniper,APIFOOTBALL,707,LOST,-707
 2026-04-26,Ligue 1,Le Havre,Metz,,OU,UNDER,6.5,1.571,51,2-2,oddsflow_beta,APIFOOTBALL,695,LOST,-695
 2026-04-26,Ligue 1,Le Havre,Metz,,OU,UNDER,6.5,1.571,51,2-2,oddsflow_active_trader,APIFOOTBALL,689,LOST,-689
@@ -2113,11 +2113,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-28,Saudi Pro League,Al-Hilal Saudi FC,Damac,,OU,UNDER,2.5,2.5,44,1-0,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,750
 2026-04-28,Saudi Pro League,Al-Hilal Saudi FC,Damac,,OU,UNDER,2.5,2.5,44,1-0,oddsflow_active_trader,APIFOOTBALL,500,WON,750
 2026-04-28,Saudi Pro League,Al-Hilal Saudi FC,Damac,,OU,UNDER,2.5,2.375,46,1-0,oddsflow_5.2,APIFOOTBALL,359,WON,493.63
+2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,AH,HOME,-0.5,2.5,15,0-0,oddsflow_core_strategy,APIFOOTBALL,200,WON,300
 2026-04-28,Saudi Pro League,Al-Hilal Saudi FC,Damac,,AH,AWAY,-1.5,2.75,56,1-0,oddsflow_handicap_sniper,APIFOOTBALL,903,WON,1580.25
 2026-04-28,Saudi Pro League,Al-Hilal Saudi FC,Damac,,AH,AWAY,-1.5,2.75,56,1-0,oddsflow_active_trader,APIFOOTBALL,896,WON,1568
-2026-04-28,Saudi Pro League,Al-Hilal Saudi FC,Damac,,AH,AWAY,-1.5,1.75,75,1-0,oddsflow_core_strategy,APIFOOTBALL,200,WON,150
-2026-04-28,Saudi Pro League,Al-Hilal Saudi FC,Damac,,OU,UNDER,2.5,1.727,78,1-0,oddsflow_core_strategy,APIFOOTBALL,500,WON,363.5
-2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,AH,HOME,-0.5,2.5,15,0-0,oddsflow_core_strategy,APIFOOTBALL,200,WON,300
 2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,AH,HOME,-0.5,2.6,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,500,WON,800
 2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,OU,OVER,2.5,1.615,25,0-1,oddsflow_handicap_sniper,APIFOOTBALL,832,WON,511.68
 2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,AH,HOME,-0.5,2.6,25,0-1,oddsflow_active_trader,APIFOOTBALL,500,WON,800
@@ -2130,6 +2128,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,AH,AWAY,0,1.925,26,1-1,oddsflow_active_trader,APIFOOTBALL,500,LOST,-500
 2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,OU,OVER,3.5,2.2,26,1-1,oddsflow_active_trader,APIFOOTBALL,500,WON,600
 2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,AH,AWAY,0,2.05,30,1-1,oddsflow_5.2,APIFOOTBALL,226,LOST,-226
+2026-04-28,Saudi Pro League,Al-Hilal Saudi FC,Damac,,AH,AWAY,-1.5,1.75,75,1-0,oddsflow_core_strategy,APIFOOTBALL,200,WON,150
+2026-04-28,Saudi Pro League,Al-Hilal Saudi FC,Damac,,OU,UNDER,2.5,1.727,78,1-0,oddsflow_core_strategy,APIFOOTBALL,500,WON,363.5
 2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,AH,AWAY,-0.5,2.25,51,3-2,oddsflow_beta,APIFOOTBALL,594,WON,742.5
 2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,AH,AWAY,-0.5,2.25,51,3-2,oddsflow_active_trader,APIFOOTBALL,500,WON,625
 2026-04-28,UEFA Champions League,Paris Saint-Germain,Bayern Munich,,OU,UNDER,6.5,2.3,51,3-2,oddsflow_beta,APIFOOTBALL,500,LOST,-500
