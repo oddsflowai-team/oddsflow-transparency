@@ -21849,7 +21849,11 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,UAE Pro League,Dubai United,Al Wahda FC,,AH,HOME,0.25,2.15,68,1-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-11-21,Ligi kuu Bara,JKT Tanzania,Simba,,AH,HOME,0.25,2.075,61,1-2,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,26.88
 2026-11-21,Ligi kuu Bara,JKT Tanzania,Simba,,AH,HOME,0.25,2.075,61,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.88
+2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.75,1.99,40,1-2,oddsflow_handicap_sniper,NOVA88,42,WON,41.58
+2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.75,1.99,40,1-2,oddsflow_active_trader,NOVA88,40,WON,39.6
 2026-11-21,Eerste Divisie,FC Eindhoven,Waalwijk,,1X2,DRAW,0,2.25,66,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.75,1.975,41,1-2,oddsflow_active_trader,APIFOOTBALL,100,WON,97.5
+2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.75,1.975,41,1-2,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,97.5
 2026-11-21,Polish II Liga - East,Sandecja Nowy Sącz,Znicz Pruszków,,1X2,DRAW,0,2.625,52,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,81.25
 2026-11-21,Eerste Divisie,FC Eindhoven,Waalwijk,,AH,HOME,0.25,2.025,68,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
 2026-11-21,Eerste Divisie,FC Eindhoven,Waalwijk,,AH,HOME,0.25,2.025,68,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
@@ -21874,6 +21878,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,Turkish 1. Lig,Fatih Karagümrük,Boluspor,,AH,AWAY,-1,2.04,52,0-0,oddsflow_active_trader,NOVA88,34,WON,35.36
 2026-11-21,Turkish 1. Lig,Fatih Karagümrük,Boluspor,,AH,AWAY,-1,2.05,52,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
 2026-11-21,Turkish 1. Lig,Fatih Karagümrük,Boluspor,,AH,AWAY,-1,2.04,52,0-0,oddsflow_handicap_sniper,NOVA88,35,WON,36.4
+2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.5,2.1,45,1-2,oddsflow_active_trader,NOVA88,32,WON,35.2
 2026-11-21,Austrian Bundesliga,LASK,TSV Hartberg,,AH,AWAY,-0.5,1.975,49,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,48.75
 2026-11-21,Primera División Femenina,Eibar W,Atletico Madrid W,,AH,HOME,0.5,1.975,54,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Primera División Femenina,Eibar W,Atletico Madrid W,,AH,HOME,0.5,1.975,54,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -21906,15 +21911,15 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,Turkish 1. Lig,Fatih Karagümrük,Boluspor,,1X2,DRAW,0,1.8,79,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,40
 2026-11-21,Turkish 1. Lig,Fatih Karagümrük,Boluspor,,AH,AWAY,-0.25,2.05,79,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.25
 2026-11-21,Turkish 1. Lig,Fatih Karagümrük,Boluspor,,AH,AWAY,-0.25,2.09,79,0-0,oddsflow_handicap_sniper,NOVA88,47,HALF_WON,25.61
+2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.25,2.35,58,1-2,oddsflow_active_trader,APIFOOTBALL,100,HALF_WON,67.5
+2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.5,1.875,58,1-2,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,87.5
+2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.5,1.91,58,1-2,oddsflow_handicap_sniper,NOVA88,38,WON,34.58
+2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.5,1.875,58,1-2,oddsflow_active_trader,APIFOOTBALL,100,WON,87.5
 2026-11-21,Serie C - Girone B,Campobasso FC,Vis Pesaro,,AH,HOME,-1,1.975,19,0-2,oddsflow_core_strategy,APIFOOTBALL,50,WON,48.75
 2026-11-21,Serie C - Girone C,Crotone,Cosenza,,AH,AWAY,0,2.75,19,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,87.5
 2026-11-21,Ekstraklasa,Zaglebie Lubin,Gornik Zabrze,,AH,HOME,0.75,1.775,19,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-11-21,Serie B,Catanzaro,Palermo,,1X2,HOME,0,2.35,35,1-0,oddsflow_handicap_sniper,NOVA88,15,WON,20.25
 2026-11-21,Serie B,Catanzaro,Palermo,,1X2,HOME,0,2.2,38,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,60
-2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.75,1.99,40,1-2,oddsflow_handicap_sniper,NOVA88,42,WON,41.58
-2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.75,1.99,40,1-2,oddsflow_active_trader,NOVA88,40,WON,39.6
-2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.75,1.975,41,1-2,oddsflow_active_trader,APIFOOTBALL,100,WON,97.5
-2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.75,1.975,41,1-2,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,97.5
 2026-11-21,Serie B,Catanzaro,Palermo,,AH,HOME,0.5,1.925,40,1-1,oddsflow_beta,APIFOOTBALL,50,WON,46.25
 2026-11-21,Serie B,Catanzaro,Palermo,,AH,HOME,0.5,1.89,40,1-1,oddsflow_beta,NOVA88,15,WON,13.35
 2026-11-21,Serie B,Catanzaro,Palermo,,AH,HOME,0.5,1.925,40,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
@@ -21952,7 +21957,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,Serie B,Catanzaro,Palermo,,AH,HOME,0.25,2.15,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,57.5
 2026-11-21,Slovenian 1. SNL,Mura,Bravo,,AH,HOME,-0.25,2.05,35,0-1,oddsflow_handicap_sniper,NOVA88,15,HALF_LOST,-7.5
 2026-11-21,Ekstraklasa,Zaglebie Lubin,Gornik Zabrze,,AH,HOME,0.5,1.98,36,0-0,oddsflow_handicap_sniper,NOVA88,24,WON,23.52
-2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.5,2.1,45,1-2,oddsflow_active_trader,NOVA88,32,WON,35.2
 2026-11-21,Serie C - Girone A,Folgore Caratese,Arzignano Valchiampo,,AH,AWAY,0,1.825,37,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-21,Serie B,Catanzaro,Palermo,,OU,OVER,3.5,2.025,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
 2026-11-21,Serie C - Girone C,Crotone,Cosenza,,AH,AWAY,-0.5,1.9,38,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,45
@@ -22035,11 +22039,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,Spanish Tercera División RFEF - Group 15,Gazte Berriak,Bidezarra,,AH,AWAY,-0.5,1.7,40,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Taça de Portugal,Maritimo,Chaves,,AH,AWAY,-0.5,2.025,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
 2026-11-21,Feminine Division 1,Le Havre W,Nantes W,,AH,HOME,0.5,1.8,38,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.25,2.35,58,1-2,oddsflow_active_trader,APIFOOTBALL,100,HALF_WON,67.5
 2026-11-21,Czech Liga,Bohemians 1905,Plzen,,1X2,DRAW,0,2.875,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.5,1.875,58,1-2,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,87.5
-2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.5,1.91,58,1-2,oddsflow_handicap_sniper,NOVA88,38,WON,34.58
-2026-11-21,Ligue 1,Nice,Paris Saint-Germain,,AH,HOME,0.5,1.875,58,1-2,oddsflow_active_trader,APIFOOTBALL,100,WON,87.5
 2026-11-21,Swiss Super League,FC Lugano,Grasshoppers,,1X2,DRAW,0,4.333,39,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
 2026-11-21,Swiss Super League,FC Lugano,Grasshoppers,,1X2,DRAW,0,4.05,39,0-0,oddsflow_beta,NOVA88,15,LOST,-15
 2026-11-21,Feminine Division 1,Le Havre W,Nantes W,,AH,HOME,0.5,1.85,39,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -22226,8 +22226,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,NB I,Ferencvaros,Győri ETO FC,,AH,AWAY,-1.25,1.775,48,0-1,oddsflow_beta,APIFOOTBALL,50,WON,38.75
 2026-11-21,USL Championship,Sacramento Republic,Louisville City,,OU,OVER,2.5,1.725,64,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-21,Feminine Division 1,Le Havre W,Nantes W,,AH,HOME,0,2.625,79,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-21,USL Championship,Sacramento Republic,Louisville City,,OU,OVER,2.5,1.725,64,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Feminine Division 1,Le Havre W,Nantes W,,AH,HOME,0,2.625,79,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-21,USL Championship,Sacramento Republic,Louisville City,,OU,OVER,2.5,1.725,64,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Premier League,Newcastle United,Arsenal,,1X2,DRAW,0,2.875,51,1-1,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,187.5
 2026-11-21,Premier League,Newcastle United,Arsenal,,1X2,DRAW,0,2.875,51,1-1,oddsflow_beta,APIFOOTBALL,100,WON,187.5
 2026-11-21,Premier League,Newcastle United,Arsenal,,1X2,DRAW,0,2.78,51,1-1,oddsflow_handicap_sniper,NOVA88,15,WON,26.7
@@ -22263,10 +22263,13 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,La Liga,Sevilla,Real Betis,,AH,AWAY,-0.25,1.7,71,0-1,oddsflow_beta,APIFOOTBALL,60,LOST,-60
 2026-11-21,Eredivisie,Utrecht,Cambuur,,AH,HOME,-0.75,2.6,44,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-21,Spanish Primera División RFEF - Group 2,Águilas,Europa Fc,,AH,AWAY,-0.25,1.95,68,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,47.5
+2026-11-21,Primera División Femenina,Edf Logrono W,Deportivo Alavés W,,1X2,DRAW,0,2.375,53,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Premier League,Newcastle United,Arsenal,,1X2,DRAW,0,1.615,85,2-2,oddsflow_active_trader,APIFOOTBALL,100,WON,61.5
 2026-11-21,La Liga,Sevilla,Real Betis,,AH,AWAY,0,2.5,80,0-1,oddsflow_active_trader,APIFOOTBALL,60,LOST,-60
 2026-11-21,Eredivisie,Utrecht,Cambuur,,AH,HOME,-0.25,1.85,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-11-21,Eredivisie,Utrecht,Cambuur,,AH,HOME,-0.5,2.2,45,0-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-11-21,Primera División Femenina,Edf Logrono W,Deportivo Alavés W,,AH,AWAY,0,2.15,72,2-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-21,Primera División Femenina,Edf Logrono W,Deportivo Alavés W,,AH,AWAY,0,2.075,76,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-21,Eredivisie,Utrecht,Cambuur,,1X2,AWAY,0,1.615,66,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,30.75
 2026-11-21,Eredivisie,Utrecht,Cambuur,,AH,AWAY,-0.25,2.05,68,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.25
 2026-11-21,Liga Profesional Argentina,Defensa y Justicia,Barracas Central,,1X2,AWAY,0,1.833,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,41.65
@@ -22280,7 +22283,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,Primera B Metropolitana,Talleres Remedios,Real Pilar,,AH,AWAY,-0.25,2.12,45,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-11-21,Primera B Metropolitana,Sportivo Italiano,Deportivo Armenio,,OU,OVER,0.75,1.775,47,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Belgian First Amateur Division,Union Saint-Gilloise II,Meux,,AH,HOME,-0.5,1.9,38,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,45
-2026-11-21,Primera División Femenina,Edf Logrono W,Deportivo Alavés W,,1X2,DRAW,0,2.375,53,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Belgian First Amateur Division,Dessel Sport,Heist,,AH,AWAY,0,1.975,40,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-21,Belgian First Amateur Division,Dessel Sport,Heist,,AH,AWAY,-0.5,1.775,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-11-21,Primera B Metropolitana,Talleres Remedios,Real Pilar,,AH,AWAY,-0.25,1.95,62,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -22290,7 +22292,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,Taça de Portugal,Sporting CP,UD da Serra,,AH,AWAY,-1,1.95,68,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Liga Profesional Argentina,Defensa y Justicia,Barracas Central,,AH,AWAY,-0.25,1.7,70,0-1,oddsflow_beta,APIFOOTBALL,50,HALF_WON,17.5
 2026-11-21,Liga Profesional Argentina,Defensa y Justicia,Barracas Central,,AH,AWAY,-0.25,1.7,70,0-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,17.5
-2026-11-21,Primera División Femenina,Edf Logrono W,Deportivo Alavés W,,AH,AWAY,0,2.15,72,2-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Primera B Metropolitana,Talleres Remedios,Real Pilar,,OU,UNDER,1.5,1.675,69,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,33.75
 2026-11-21,Primera B Metropolitana,Talleres Remedios,Real Pilar,,OU,UNDER,0.5,1.9,69,0-0,oddsflow_active_trader,NOVA88,50,LOST,-50
 2026-11-21,Serie B,Empoli,Pisa,,AH,HOME,0,2.25,47,0-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
@@ -22301,7 +22302,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,Primera B Metropolitana,Sportivo Italiano,Deportivo Armenio,,AH,AWAY,0,2.2,71,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-21,Belgian First Amateur Division,Dessel Sport,Heist,,AH,AWAY,-0.5,1.8,47,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,40
 2026-11-21,Belgian First Amateur Division,Dessel Sport,Heist,,AH,AWAY,-0.25,1.975,47,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,24.38
-2026-11-21,Primera División Femenina,Edf Logrono W,Deportivo Alavés W,,AH,AWAY,0,2.075,76,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-21,Belgian First Amateur Division,Houtvenne,Roeselare Daisel,,AH,HOME,0.25,1.8,37,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Belgian First Amateur Division,Union Saint-Gilloise II,Meux,,AH,HOME,-0.5,2,46,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
 2026-11-21,Belgian First Amateur Division,Dessel Sport,Heist,,AH,AWAY,-0.25,2.025,49,1-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,25.62
@@ -22437,8 +22437,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-21,Serie A,Napoli,Torino,,1X2,DRAW,0,2.3,65,0-0,oddsflow_beta,APIFOOTBALL,100,LOST,-100
 2026-11-21,Serie A,Napoli,Torino,,1X2,DRAW,0,2.25,66,0-0,oddsflow_handicap_sniper,APIFOOTBALL,100,LOST,-100
 2026-11-21,Taça de Portugal,Guimaraes,SC Braga,,AH,HOME,-0.25,2.75,38,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-21,Liga Profesional Argentina,Argentinos Juniors,Independiente,,AH,AWAY,0,2.75,50,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,87.5
 2026-11-21,Eredivisie,Telstar,PEC Zwolle,,1X2,AWAY,0,1.727,51,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.35
+2026-11-21,Liga Profesional Argentina,Argentinos Juniors,Independiente,,AH,AWAY,0,2.75,50,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,87.5
 2026-11-21,Taça de Portugal,Guimaraes,SC Braga,,AH,HOME,-0.25,2.75,38,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-21,Liga Profesional Argentina,Argentinos Juniors,Independiente,,AH,AWAY,0,2.75,50,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,87.5
 2026-11-21,Liga Profesional Argentina,Argentinos Juniors,Independiente,,OU,OVER,2.75,1.7,53,1-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,17.5
@@ -22891,10 +22891,13 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Polish II Liga - East,Hutnik Kraków,Resovia Rzeszów,,AH,AWAY,-0.5,1.875,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,43.75
 2026-11-22,Polish II Liga - East,Hutnik Kraków,Resovia Rzeszów,,AH,AWAY,-0.5,1.85,35,0-0,oddsflow_active_trader,NOVA88,16,WON,13.6
 2026-11-22,Spanish Primera División RFEF - Group 2,Alcorcon,Algeciras,,AH,AWAY,-0.75,1.95,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,47.5
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,0.25,1.9,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Uzbekistan Super League,Dinamo Samarqand,Bunyodkor,,AH,AWAY,-0.75,1.9,35,0-0,oddsflow_active_trader,NOVA88,15,WON,13.5
 2026-11-22,Spanish Primera División RFEF - Group 2,Alcorcon,Algeciras,,AH,AWAY,-0.75,2.04,35,1-0,oddsflow_active_trader,NOVA88,35,WON,36.4
 2026-11-22,Spanish Primera División RFEF - Group 2,Alcorcon,Algeciras,,AH,AWAY,-0.75,1.95,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,47.5
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,0.25,1.9,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Spanish Primera División RFEF - Group 2,Alcorcon,Algeciras,,AH,AWAY,-0.75,2.03,35,1-0,oddsflow_handicap_sniper,NOVA88,39,WON,40.17
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,0.25,1.91,35,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-11-22,Belarusian Premier League,Arsenal,Neman,,AH,HOME,0.5,1.84,35,1-0,oddsflow_active_trader,NOVA88,50,LOST,-50
 2026-11-22,Belarusian Premier League,Arsenal,Neman,,1X2,HOME,0,1.84,35,1-0,oddsflow_active_trader,NOVA88,50,LOST,-50
 2026-11-22,Belarusian Premier League,Arsenal,Neman,,AH,HOME,0.5,1.84,35,1-0,oddsflow_handicap_sniper,NOVA88,50,LOST,-50
@@ -22928,8 +22931,10 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Spanish Primera División RFEF - Group 1,Arenas Getxo,Real Avilés,,1X2,DRAW,0,3.05,35,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-11-22,Spanish Primera División RFEF - Group 1,Arenas Getxo,Real Avilés,,AH,HOME,0.25,1.75,35,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Spanish Primera División RFEF - Group 1,Arenas Getxo,Real Avilés,,AH,HOME,0.25,1.75,35,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,0,2.25,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Thai League 2,Nakhon Ratchasima FC,Khon Kaen United,,OU,OVER,1.5,1.85,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Russian Premier League,Dynamo,FC Krasnodar,,1X2,DRAW,0,2.9,35,1-1,oddsflow_handicap_sniper,NOVA88,15,WON,28.5
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,0,2.25,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Thai League 2,Nakhon Ratchasima FC,Khon Kaen United,,OU,OVER,1.5,1.85,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Polish II Liga - East,Hutnik Kraków,Resovia Rzeszów,,1X2,AWAY,0,1.833,39,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Spanish Primera División RFEF - Group 1,Arenas Getxo,Real Avilés,,AH,HOME,0,2.025,35,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -22945,8 +22950,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Spanish Primera División RFEF - Group 1,UD Ourense,Racing Ferrol,,1X2,AWAY,0,2.1,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,55
 2026-11-22,Spanish Primera División RFEF - Group 1,UD Ourense,Racing Ferrol,,AH,AWAY,0.25,1.775,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-11-22,Macedonian First League,Bregalnica Štip,Struga,,AH,AWAY,0.25,1.925,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
-2026-11-22,Spanish Primera División RFEF - Group 2,Huesca,Ibiza,,AH,AWAY,-1,1.775,38,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-11-22,Macedonian First League,Bregalnica Štip,Struga,,AH,AWAY,0.25,1.925,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
+2026-11-22,Spanish Primera División RFEF - Group 2,Huesca,Ibiza,,AH,AWAY,-1,1.775,38,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-11-22,Spanish Primera División RFEF - Group 1,UD Ourense,Racing Ferrol,,1X2,AWAY,0,2.1,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,55
 2026-11-22,Russian Premier League,Dynamo,FC Krasnodar,,AH,AWAY,0,2.49,37,1-1,oddsflow_handicap_sniper,NOVA88,15,VOID,0
 2026-11-22,Russian Premier League,Dynamo,FC Krasnodar,,AH,AWAY,0,2.49,37,1-1,oddsflow_active_trader,NOVA88,15,VOID,0
@@ -22972,9 +22977,11 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Spanish Primera División RFEF - Group 2,Alcorcon,Algeciras,,AH,AWAY,-0.5,2.075,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,53.75
 2026-11-22,Meistriliiga,Viimsi,Kuressaare,,AH,HOME,-0.25,2.54,62,0-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-11-22,Primera División Femenina,Granada,Real Madrid W,,1X2,DRAW,0,5,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,-0.25,2.35,45,0-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-11-22,Primera División Femenina,Granada,Real Madrid W,,1X2,DRAW,0,4.05,45,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-11-22,Spanish Primera División RFEF - Group 2,Huesca,Ibiza,,OU,UNDER,2.5,1.75,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Thai League 2,Nakhon Ratchasima FC,Khon Kaen United,,AH,HOME,-0.25,2.725,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,-0.25,2.35,45,0-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-11-22,Thai League 2,Nakhon Ratchasima FC,Khon Kaen United,,AH,HOME,-0.25,2.725,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-11-22,Meistriliiga,Viimsi,Kuressaare,,AH,HOME,-0.25,2.55,64,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Meistriliiga,Viimsi,Kuressaare,,AH,HOME,-0.25,2.55,64,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -22988,6 +22995,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Ukrainian Premier League,Veres Rivne,Bukovyna,,AH,HOME,0.25,2.25,45,1-0,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-11-22,Spanish Primera División RFEF - Group 1,UD Ourense,Racing Ferrol,,AH,AWAY,0.5,2,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
 2026-11-22,Spanish Primera División RFEF - Group 1,UD Ourense,Racing Ferrol,,AH,AWAY,0.5,2,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,50
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,1X2,AWAY,0,1.5,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,25
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,1X2,AWAY,0,1.5,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,25
 2026-11-22,Ukrainian Premier League,Veres Rivne,Bukovyna,,AH,HOME,0.5,1.8,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Spanish Primera División RFEF - Group 1,Arenas Getxo,Real Avilés,,1X2,DRAW,0,3,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Primera División Femenina,Granada,Real Madrid W,,AH,HOME,1.25,1.975,45,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -23051,27 +23060,20 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Uzbekistan Super League,Dinamo Samarqand,Bunyodkor,,AH,AWAY,-0.25,2.12,74,0-1,oddsflow_active_trader,NOVA88,33,HALF_WON,18.48
 2026-11-22,Ukrainian Premier League,Veres Rivne,Bukovyna,,AH,HOME,0,2.425,74,1-3,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-22,Ukrainian Premier League,Veres Rivne,Bukovyna,,AH,HOME,0,2.425,74,1-3,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,AWAY,0,2.1,77,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,55
+2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,AWAY,0,2.1,77,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,55
 2026-11-22,Ukrainian Premier League,Dynamo Kyiv,Obolon'-Brovar,,AH,AWAY,-0.5,2.09,53,3-1,oddsflow_handicap_sniper,NOVA88,32,WON,34.88
 2026-11-22,Ukrainian Premier League,Dynamo Kyiv,Obolon'-Brovar,,AH,AWAY,-0.5,2.09,53,3-1,oddsflow_active_trader,NOVA88,32,WON,34.88
 2026-11-22,Spanish Primera División RFEF - Group 1,UD Ourense,Racing Ferrol,,AH,HOME,0,2.425,80,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-22,Spanish Primera División RFEF - Group 1,UD Ourense,Racing Ferrol,,AH,HOME,0,2.47,80,1-2,oddsflow_handicap_sniper,NOVA88,24,VOID,0
 2026-11-22,Spanish Primera División RFEF - Group 1,UD Ourense,Racing Ferrol,,AH,HOME,0,2.425,80,1-2,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-22,Spanish Primera División RFEF - Group 1,UD Ourense,Racing Ferrol,,AH,HOME,0,2.47,80,1-2,oddsflow_active_trader,NOVA88,25,VOID,0
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,0.25,1.9,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,0.25,1.9,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,0.25,1.91,35,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-11-22,Taça de Portugal,Sanjoanense,Academica,,AH,AWAY,0.5,1.825,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,41.25
 2026-11-22,Taça de Portugal,Sanjoanense,Academica,,AH,AWAY,0.5,1.825,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.25
 2026-11-22,Taça de Portugal,Sanjoanense,Academica,,1X2,AWAY,0,4.333,36,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,166.65
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,0,2.25,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,0,2.25,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Taça de Portugal,Sanjoanense,Academica,,1X2,AWAY,0,2.2,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,60
 2026-11-22,Taça de Portugal,Sanjoanense,Academica,,AH,AWAY,0.25,1.85,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,-0.25,2.35,45,0-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,HOME,-0.25,2.35,45,0-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-11-22,Taça de Portugal,Sanjoanense,Academica,,AH,AWAY,0.25,1.875,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,43.75
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,1X2,AWAY,0,1.5,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,25
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,1X2,AWAY,0,1.5,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,25
 2026-11-22,Ekstraklasa,Raków Częstochowa,Widzew Łódź,,AH,AWAY,0,2,45,1-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
 2026-11-22,Thai League 2,Muang Loei United,Uttaradit,,AH,AWAY,0,2.025,35,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Thai League 2,Muang Loei United,Uttaradit,,1X2,DRAW,0,3.1,35,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -23141,8 +23143,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Ekstraklasa,Raków Częstochowa,Widzew Łódź,,1X2,DRAW,0,2.375,56,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Thai League 2,Muang Loei United,Uttaradit,,AH,AWAY,0.25,2.3,49,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-11-22,Thai League 2,Muang Loei United,Uttaradit,,AH,AWAY,0.25,2.3,49,2-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,AWAY,0,2.1,77,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,55
-2026-11-22,Thai League 2,Songkhla,Kanchanaburi,,AH,AWAY,0,2.1,77,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,55
 2026-11-22,Serie C - Girone A,Union Brescia,Renate,,AH,AWAY,-0.25,2.3,49,1-0,oddsflow_active_trader,NOVA88,15,HALF_WON,9.75
 2026-11-22,Serie A Women,Ternana W,Inter Milano W,,OU,UNDER,3.5,2,48,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Serie A Women,Ternana W,Inter Milano W,,OU,UNDER,3.5,2,48,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -23537,6 +23537,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Armenian Premier League,Pyunik Yerevan,Sardarapat,,AH,AWAY,-0.5,2.05,54,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
 2026-11-22,Serie C - Girone A,Alcione,Ospitaletto,,AH,AWAY,0.25,1.975,42,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-11-22,Swiss Super League,FC Zurich,FC St. Gallen,,AH,HOME,0.25,1.95,55,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,23.75
+2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,DRAW,0,2.75,44,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,87.5
 2026-11-22,Swiss Super League,FC Zurich,FC St. Gallen,,AH,HOME,0.25,1.98,55,1-1,oddsflow_handicap_sniper,NOVA88,15,HALF_WON,7.35
 2026-11-22,Russian Premier League,Dinamo Makhachkala,Spartak Moscow,,AH,HOME,0.25,2.11,44,0-1,oddsflow_active_trader,NOVA88,15,WON,16.65
 2026-11-22,Austrian Bundesliga,SCR Altach,Sturm Graz,,1X2,AWAY,0,2.61,45,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
@@ -23614,9 +23615,13 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Superliga,Viborg,Randers FC,,AH,AWAY,-0.25,2.1,73,0-0,oddsflow_handicap_sniper,NOVA88,29,HALF_WON,15.95
 2026-11-22,Superliga,Viborg,Randers FC,,AH,AWAY,-0.25,2.05,73,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,26.25
 2026-11-22,Superliga,Viborg,Randers FC,,AH,AWAY,-0.25,2.1,73,0-0,oddsflow_active_trader,NOVA88,29,HALF_WON,15.95
+2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,AWAY,0,4.4,47,0-0,oddsflow_handicap_sniper,NOVA88,35,LOST,-35
+2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,AWAY,0,4.4,47,0-0,oddsflow_active_trader,NOVA88,19,LOST,-19
 2026-11-22,Swiss Super League,FC Zurich,FC St. Gallen,,AH,AWAY,-0.75,2.25,78,1-2,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-11-22,Swiss Super League,FC Zurich,FC St. Gallen,,AH,AWAY,-0.75,2.25,78,1-2,oddsflow_beta,APIFOOTBALL,50,HALF_LOST,-25
 2026-11-22,Swiss Super League,FC Zurich,FC St. Gallen,,AH,AWAY,-0.75,2.25,78,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
+2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,HOME,0,1.727,49,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,HOME,0,1.727,49,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Eredivisie,Sparta Rotterdam,AZ Alkmaar,,1X2,DRAW,0,4.5,50,1-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-11-22,Eredivisie,Sparta Rotterdam,AZ Alkmaar,,1X2,DRAW,0,4.5,50,1-1,oddsflow_handicap_sniper,NOVA88,26,LOST,-26
 2026-11-22,Malawian Super League,Nyasa Big Bullets,Be Forward Wanderers,,AH,AWAY,0,2.25,60,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -23637,7 +23642,12 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Eredivisie,Sparta Rotterdam,AZ Alkmaar,,AH,HOME,0.25,1.775,55,1-3,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Eredivisie,Sparta Rotterdam,AZ Alkmaar,,AH,HOME,0.25,1.77,55,1-3,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-11-22,Eredivisie,Sparta Rotterdam,AZ Alkmaar,,AH,HOME,0.25,1.775,55,1-3,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0.25,2.025,54,1-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,25.62
+2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0.25,2.04,54,1-1,oddsflow_active_trader,NOVA88,15,HALF_WON,7.8
+2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,DRAW,0,2.4,54,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,70
 2026-11-22,Eredivisie,Sparta Rotterdam,AZ Alkmaar,,AH,HOME,0.25,1.77,55,1-3,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0.25,2.025,55,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,25.62
+2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0.25,2.04,55,1-1,oddsflow_handicap_sniper,NOVA88,15,HALF_WON,7.8
 2026-11-22,Polish I Liga,Lechia Gdansk,Odra Opole,,OU,OVER,2.75,1.55,57,1-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,13.75
 2026-11-22,Polish I Liga,Lechia Gdansk,Odra Opole,,OU,OVER,3,2.01,57,1-1,oddsflow_active_trader,NOVA88,48,VOID,0
 2026-11-22,Eredivisie,Sparta Rotterdam,AZ Alkmaar,,AH,HOME,0,2.1,57,1-3,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -23646,15 +23656,18 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Austrian Bundesliga,SCR Altach,Sturm Graz,,OU,OVER,1,2.19,61,0-0,oddsflow_active_trader,NOVA88,50,VOID,0
 2026-11-22,Austrian Bundesliga,SCR Altach,Sturm Graz,,OU,OVER,0.75,1.7,61,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,17.5
 2026-11-22,Polish I Liga,Lechia Gdansk,Odra Opole,,AH,AWAY,0,2.675,64,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-22,Polish I Liga,Lechia Gdansk,Odra Opole,,AH,AWAY,0,2.675,64,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Belgian First Amateur Division,Onhaye,Standard Liège II,,1X2,DRAW,0,2.25,59,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-22,Polish I Liga,Lechia Gdansk,Odra Opole,,AH,AWAY,0,2.675,64,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Polish I Liga,Lechia Gdansk,Odra Opole,,1X2,DRAW,0,2,64,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Serie C - Girone A,Alcione,Ospitaletto,,AH,HOME,0,2.69,66,2-0,oddsflow_handicap_sniper,NOVA88,18,VOID,0
 2026-11-22,Serie C - Girone A,Alcione,Ospitaletto,,AH,HOME,0,2.64,66,2-0,oddsflow_active_trader,NOVA88,18,VOID,0
 2026-11-22,Austrian Bundesliga,SCR Altach,Sturm Graz,,1X2,DRAW,0,1.909,68,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Serie C - Girone A,Alcione,Ospitaletto,,AH,HOME,0.25,1.725,67,2-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.13
+2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0,2.59,67,1-1,oddsflow_active_trader,NOVA88,15,VOID,0
 2026-11-22,Serie C - Girone A,Alcione,Ospitaletto,,AH,HOME,0.25,1.725,67,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,18.13
+2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0,2.675,68,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-22,Austrian Bundesliga,SCR Altach,Sturm Graz,,AH,AWAY,0.25,2.3,69,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
+2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0,2.675,68,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-22,Austrian Bundesliga,SCR Altach,Sturm Graz,,AH,AWAY,0.25,2.35,69,1-0,oddsflow_handicap_sniper,NOVA88,15,HALF_LOST,-7.5
 2026-11-22,Austrian Bundesliga,SCR Altach,Sturm Graz,,AH,HOME,0,2.425,72,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-22,Austrian Bundesliga,SCR Altach,Sturm Graz,,AH,HOME,0,2.425,73,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
@@ -23674,7 +23687,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Serie C - Girone C,Team Altamura,Casarano,,AH,AWAY,0,2.2,44,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-22,Serie C - Girone C,Team Altamura,Casarano,,OU,UNDER,3.5,1.775,44,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-11-22,Serie C - Girone C,Team Altamura,Casarano,,AH,AWAY,0,2.2,44,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
-2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,DRAW,0,2.75,44,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,87.5
 2026-11-22,Ekstraklasa,GKS Katowice,Lech Poznan,,AH,AWAY,0,2.025,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
 2026-11-22,Ekstraklasa,GKS Katowice,Lech Poznan,,AH,AWAY,0,2.04,35,0-0,oddsflow_active_trader,NOVA88,21,WON,21.84
 2026-11-22,Ekstraklasa,GKS Katowice,Lech Poznan,,1X2,AWAY,0,2.81,35,0-0,oddsflow_active_trader,NOVA88,15,WON,27.15
@@ -23723,9 +23735,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Belgian First Amateur Division,Harelbeke,Cercle Brugge II,,AH,HOME,0.5,1.825,35,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,41.25
 2026-11-22,Ekstraklasa,GKS Katowice,Lech Poznan,,AH,AWAY,0.25,2.52,45,0-0,oddsflow_active_trader,NOVA88,19,WON,28.88
 2026-11-22,Belgian First Amateur Division,Harelbeke,Cercle Brugge II,,AH,HOME,0.5,1.825,35,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.25
-2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,AWAY,0,4.4,47,0-0,oddsflow_handicap_sniper,NOVA88,35,LOST,-35
 2026-11-22,FA WSL,Everton W,Brighton W,,OU,OVER,2.5,1.825,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,AWAY,0,4.4,47,0-0,oddsflow_active_trader,NOVA88,19,LOST,-19
 2026-11-22,Ligue 1,Paris FC,Angers,,AH,AWAY,-1,2.14,37,0-0,oddsflow_active_trader,NOVA88,28,LOST,-28
 2026-11-22,Ligue 1,Paris FC,Angers,,AH,AWAY,-1,2.14,37,0-0,oddsflow_beta,NOVA88,29,LOST,-29
 2026-11-22,Ligue 1,Paris FC,Angers,,AH,AWAY,-1,2.14,37,0-0,oddsflow_handicap_sniper,NOVA88,29,LOST,-29
@@ -23761,10 +23771,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Taça de Portugal,Vianense,Rio Ave,,OU,OVER,2.5,1.8,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Belarusian Premier League,Dinamo Minsk,FC Minsk,,AH,AWAY,-1,2.09,37,1-0,oddsflow_handicap_sniper,NOVA88,31,LOST,-31
 2026-11-22,Greek Super League,Levadiakos,Atromitos,,AH,AWAY,0.25,2.37,36,1-0,oddsflow_handicap_sniper,NOVA88,15,WON,20.55
-2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,HOME,0,1.727,49,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Belarusian Premier League,FC Isloch Minsk R.,Torpedo Zhodino,,AH,AWAY,-0.75,1.79,36,1-1,oddsflow_active_trader,NOVA88,15,HALF_LOST,-7.5
 2026-11-22,Belarusian Premier League,Dinamo Minsk,FC Minsk,,AH,AWAY,-1,2.09,37,1-0,oddsflow_active_trader,NOVA88,29,LOST,-29
-2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,HOME,0,1.727,49,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Belgian First Amateur Division,Spouwen-Mopertingen,Oud-Heverlee Leuven II,,AH,HOME,-0.25,2,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Belgian First Amateur Division,Spouwen-Mopertingen,Oud-Heverlee Leuven II,,AH,HOME,-0.25,2,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Ligue 1,Paris FC,Angers,,AH,AWAY,-1,2.1,39,0-0,oddsflow_beta,APIFOOTBALL,100,LOST,-100
@@ -23811,11 +23819,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Portuguese Segunda Liga,Vizela,Feirense,,AH,AWAY,-0.25,2.35,42,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,33.75
 2026-11-22,Belgian First Amateur Division,Harelbeke,Cercle Brugge II,,AH,HOME,0,2.55,41,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-22,Portuguese Segunda Liga,Vizela,Feirense,,1X2,DRAW,0,2.6,43,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
-2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0.25,2.025,54,1-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,25.62
-2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0.25,2.04,54,1-1,oddsflow_active_trader,NOVA88,15,HALF_WON,7.8
-2026-11-22,Serie C - Girone B,Torres,Spezia,,1X2,DRAW,0,2.4,54,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,70
-2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0.25,2.025,55,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,25.62
-2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0.25,2.04,55,1-1,oddsflow_handicap_sniper,NOVA88,15,HALF_WON,7.8
 2026-11-22,Belgian First Amateur Division,Tienen,Zelzate,,OU,OVER,2.5,1.725,40,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
 2026-11-22,Serie C - Girone C,Catania,Bari,,1X2,DRAW,0,2.5,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,75
 2026-11-22,Belgian First Amateur Division,Tienen,Zelzate,,OU,OVER,2.5,1.725,40,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
@@ -23844,9 +23847,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Greek Super League,Levadiakos,Atromitos,,AH,AWAY,0,2,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
 2026-11-22,Sammarinese Campionato,Murata,Cailungo,,OU,OVER,2.5,1.975,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,48.75
 2026-11-22,Sammarinese Campionato,Murata,Cailungo,,OU,OVER,2.5,1.975,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,48.75
-2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0,2.59,67,1-1,oddsflow_active_trader,NOVA88,15,VOID,0
-2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0,2.675,68,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
-2026-11-22,Serie C - Girone B,Torres,Spezia,,AH,HOME,0,2.675,68,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-22,Belarusian Premier League,FC Isloch Minsk R.,Torpedo Zhodino,,AH,AWAY,-0.25,2.11,45,2-1,oddsflow_active_trader,NOVA88,18,HALF_WON,9.99
 2026-11-22,Belarusian Premier League,FC Isloch Minsk R.,Torpedo Zhodino,,AH,AWAY,-0.25,2.11,45,2-1,oddsflow_handicap_sniper,NOVA88,17,HALF_WON,9.43
 2026-11-22,Serie B,Avellino,Mantova,,AH,HOME,0,2.35,45,2-1,oddsflow_active_trader,NOVA88,15,WON,20.25
@@ -23876,8 +23876,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,HNL,Dinamo Zagreb,Istra 1961,,AH,AWAY,-1,2.05,48,2-0,oddsflow_beta,APIFOOTBALL,50,WON,52.5
 2026-11-22,HNL,Dinamo Zagreb,Istra 1961,,AH,AWAY,-1,2.03,48,2-0,oddsflow_beta,NOVA88,50,WON,51.5
 2026-11-22,Serie C - Girone C,Catania,Bari,,AH,AWAY,0,2.675,52,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
-2026-11-22,Belgian First Amateur Division,Harelbeke,Cercle Brugge II,,AH,HOME,0.25,2.05,52,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.25
 2026-11-22,Belgian First Amateur Division,Merelbeke,Lyra-Lierse Berlaar,,AH,AWAY,-0.25,1.975,48,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,48.75
+2026-11-22,Belgian First Amateur Division,Harelbeke,Cercle Brugge II,,AH,HOME,0.25,2.05,52,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.25
 2026-11-22,Belgian First Amateur Division,Merelbeke,Lyra-Lierse Berlaar,,AH,AWAY,-0.25,1.975,48,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,48.75
 2026-11-22,Belgian First Amateur Division,Harelbeke,Cercle Brugge II,,AH,HOME,0.25,2.05,52,1-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,26.25
 2026-11-22,Serie C - Girone C,Catania,Bari,,AH,AWAY,0,2.675,52,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
@@ -24016,8 +24016,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,HNL,Dinamo Zagreb,Istra 1961,,AH,AWAY,-0.25,2.15,78,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,57.5
 2026-11-22,Taça de Portugal,Gil Vicente,Olhanense,,AH,AWAY,-0.25,2.15,80,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,28.75
 2026-11-22,HNL,Dinamo Zagreb,Istra 1961,,AH,AWAY,-0.25,2.09,78,3-1,oddsflow_handicap_sniper,NOVA88,50,WON,54.5
-2026-11-22,Superliga,Sonderjyske,Odense,,AH,HOME,0.25,2.05,39,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Chilean Primera División,Huachipato,Concepción,,AH,AWAY,0,2.15,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-11-22,Superliga,Sonderjyske,Odense,,AH,HOME,0.25,2.05,39,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Superliga,Sonderjyske,Odense,,AH,HOME,0.25,2.1,39,0-0,oddsflow_active_trader,NOVA88,23,LOST,-23
 2026-11-22,Chilean Primera División,Huachipato,Concepción,,AH,AWAY,0,2.15,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-22,Superliga,Sonderjyske,Odense,,AH,HOME,0.25,2.05,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -24607,8 +24607,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Ligi kuu Bara,Geita Gold,Mashujaa,,1X2,DRAW,0,2.05,55,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Eliteserien,Sarpsborg 08 FF,Lillestrom,,AH,AWAY,-0.5,1.8,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,40
 2026-11-22,Eliteserien,Sarpsborg 08 FF,Lillestrom,,AH,AWAY,-0.5,1.8,35,0-0,oddsflow_beta,APIFOOTBALL,50,WON,40
-2026-11-22,Eliteserien,Sarpsborg 08 FF,Lillestrom,,AH,AWAY,-0.5,1.84,35,0-0,oddsflow_beta,NOVA88,23,WON,19.32
 2026-11-22,Eliteserien,Sarpsborg 08 FF,Lillestrom,,AH,AWAY,-0.5,1.84,35,0-0,oddsflow_active_trader,NOVA88,17,WON,14.28
+2026-11-22,Eliteserien,Sarpsborg 08 FF,Lillestrom,,AH,AWAY,-0.5,1.84,35,0-0,oddsflow_beta,NOVA88,23,WON,19.32
 2026-11-22,Eliteserien,Sarpsborg 08 FF,Lillestrom,,AH,AWAY,-0.5,1.8,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,40
 2026-11-22,Eliteserien,Sarpsborg 08 FF,Lillestrom,,AH,AWAY,-0.5,1.84,35,0-0,oddsflow_handicap_sniper,NOVA88,23,WON,19.32
 2026-11-22,Spanish Primera División RFEF - Group 1,Mérida AD,Real Unión,,AH,AWAY,0,2.15,74,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -24664,7 +24664,12 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Eliteserien,Sarpsborg 08 FF,Lillestrom,,OU,UNDER,1.5,2.025,53,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Eliteserien,Sarpsborg 08 FF,Lillestrom,,OU,UNDER,1.5,2.025,53,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
 2026-11-22,Polish II Liga - East,Zawisza Bydgoszcz,Podhale Nowy Targ,,AH,AWAY,-0.25,1.78,47,1-0,oddsflow_handicap_sniper,NOVA88,24,HALF_WON,9.36
+2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.5,1.85,35,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
+2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.5,1.85,35,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
+2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.5,2,35,2-0,oddsflow_handicap_sniper,NOVA88,34,WON,34
 2026-11-22,Polish II Liga - East,Zawisza Bydgoszcz,Podhale Nowy Targ,,AH,AWAY,-0.25,1.725,51,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,18.13
+2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,OU,UNDER,3.5,2.025,42,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,OU,UNDER,3.5,2.025,42,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Polish II Liga - East,Zawisza Bydgoszcz,Podhale Nowy Targ,,1X2,DRAW,0,2.4,57,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Eliteserien,Sarpsborg 08 FF,Lillestrom,,1X2,DRAW,0,2.2,67,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Belgian Pro League,Lommel United,Standard Liege,,AH,HOME,0,2.675,73,0-2,oddsflow_beta,APIFOOTBALL,50,WON,83.75
@@ -24675,12 +24680,14 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Liga I,Arges Pitesti,FCSB,,AH,HOME,0,2.75,72,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-22,Liga I,Arges Pitesti,FCSB,,AH,HOME,0,2.6,74,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-22,Liga I,Arges Pitesti,FCSB,,AH,HOME,0,2.6,74,0-0,oddsflow_beta,APIFOOTBALL,50,VOID,0
+2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.25,2.125,52,2-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,28.13
+2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.25,2.125,52,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,28.13
+2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.25,1.97,52,2-0,oddsflow_handicap_sniper,NOVA88,16,HALF_WON,7.76
+2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,0,2.3,74,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,0,2.3,74,3-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-22,Bolivian Primera División,Real Potosí,Bolívar,,AH,AWAY,0.25,1.9,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.5,1.85,35,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
 2026-11-22,Liga Profesional Argentina,Rosario Central,Gimnasia y Esgrima (Mendoza),,AH,AWAY,-1,1.775,35,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-11-22,Liga Profesional Argentina,Rosario Central,Gimnasia y Esgrima (Mendoza),,AH,AWAY,-1,1.775,35,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
-2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.5,1.85,35,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
-2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.5,2,35,2-0,oddsflow_handicap_sniper,NOVA88,34,WON,34
 2026-11-22,Liga Profesional Argentina,Rosario Central,Gimnasia y Esgrima (Mendoza),,AH,AWAY,-0.75,2.05,35,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
 2026-11-22,Liga Profesional Argentina,Rosario Central,Gimnasia y Esgrima (Mendoza),,AH,AWAY,-0.75,2.11,35,2-0,oddsflow_active_trader,NOVA88,50,WON,55.5
 2026-11-22,Liga Profesional Argentina,Rosario Central,Gimnasia y Esgrima (Mendoza),,AH,AWAY,-0.75,2.05,35,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
@@ -24691,8 +24698,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Brasileirão Série B,Criciuma,Fortaleza EC,,OU,OVER,1,1.75,38,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-22,Bolivian Primera División,Real Potosí,Bolívar,,1X2,AWAY,0,2.25,42,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-22,Bolivian Primera División,Real Potosí,Bolívar,,1X2,AWAY,0,2.25,42,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,OU,UNDER,3.5,2.025,42,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,OU,UNDER,3.5,2.025,42,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Spanish Primera División RFEF - Group 1,Cacereño,UD Logroñés,,AH,HOME,-0.25,2.28,35,0-1,oddsflow_active_trader,NOVA88,22,LOST,-22
 2026-11-22,Spanish Primera División RFEF - Group 1,Cacereño,UD Logroñés,,AH,HOME,-0.25,2.28,35,0-1,oddsflow_handicap_sniper,NOVA88,21,LOST,-21
 2026-11-22,Serie A Women,Lazio W,Juventus W,,AH,HOME,1,1.83,35,1-3,oddsflow_active_trader,NOVA88,50,LOST,-50
@@ -24717,12 +24722,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Bolivian Primera División,Real Potosí,Bolívar,,AH,HOME,0,2.675,59,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,83.75
 2026-11-22,Bolivian Primera División,Real Potosí,Bolívar,,AH,HOME,0,2.675,59,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,83.75
 2026-11-22,La Liga,Getafe,Atletico Madrid,,AH,HOME,0.5,2.025,16,0-1,oddsflow_active_trader,APIFOOTBALL,60,LOST,-60
-2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.25,2.125,52,2-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,28.13
 2026-11-22,La Liga,Getafe,Atletico Madrid,,AH,HOME,0.5,2.06,16,0-1,oddsflow_active_trader,NOVA88,31,LOST,-31
-2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.25,2.125,52,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,28.13
 2026-11-22,La Liga,Getafe,Atletico Madrid,,AH,HOME,0.5,2.025,16,0-1,oddsflow_handicap_sniper,APIFOOTBALL,60,LOST,-60
 2026-11-22,La Liga,Getafe,Atletico Madrid,,AH,HOME,0.5,2.06,16,0-1,oddsflow_handicap_sniper,NOVA88,29,LOST,-29
-2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,-0.25,1.97,52,2-0,oddsflow_handicap_sniper,NOVA88,16,HALF_WON,7.76
 2026-11-22,Bolivian Primera División,Real Potosí,Bolívar,,1X2,DRAW,0,2.3,61,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Ligue 1,Marseille,Le Mans,,AH,AWAY,-0.75,1.9,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,90
 2026-11-22,Serie A Women,Lazio W,Juventus W,,AH,HOME,0.5,2.04,45,1-3,oddsflow_handicap_sniper,NOVA88,50,LOST,-50
@@ -24752,8 +24754,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Peruvian Primera División,Sporting Cristal,Cienciano,,AH,AWAY,-0.75,1.95,35,2-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-11-22,Peruvian Primera División,Sporting Cristal,Cienciano,,AH,AWAY,-0.75,1.92,35,2-0,oddsflow_active_trader,NOVA88,50,HALF_LOST,-25
 2026-11-22,Segunda División,Burgos,Albacete,,AH,HOME,-0.5,2.6,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,80
-2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,0,2.3,74,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
-2026-11-22,Brasileirão Série A,Atletico Paranaense,Clube do Remo,,AH,AWAY,0,2.3,74,3-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-22,Torneo Federal A,Douglas Haig,Olimpo Bahia Blanca,,AH,AWAY,-0.5,1.9,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,45
 2026-11-22,Torneo Federal A,Douglas Haig,Olimpo Bahia Blanca,,AH,AWAY,-0.25,1.925,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
 2026-11-22,Torneo Federal A,Douglas Haig,Olimpo Bahia Blanca,,AH,AWAY,-0.25,2.01,35,1-0,oddsflow_handicap_sniper,NOVA88,19,WON,19.19
@@ -24776,8 +24776,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-22,Ligue 1,Marseille,Le Mans,,AH,AWAY,0,2.6,59,2-0,oddsflow_active_trader,APIFOOTBALL,100,WON,160
 2026-11-22,Taça de Portugal,União de Leiria,Leça,,OU,OVER,2.5,1.75,71,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
 2026-11-22,Segunda División,Burgos,Albacete,,AH,HOME,-0.25,2.35,50,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,67.5
-2026-11-22,Ligue 1,Marseille,Le Mans,,AH,AWAY,0,2.6,59,2-0,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,160
 2026-11-22,Taça de Portugal,União de Leiria,Leça,,OU,OVER,2.5,1.75,71,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-11-22,Ligue 1,Marseille,Le Mans,,AH,AWAY,0,2.6,59,2-0,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,160
 2026-11-22,Peruvian Primera División,Sporting Cristal,Cienciano,,AH,AWAY,-0.5,2.01,48,3-1,oddsflow_handicap_sniper,NOVA88,48,LOST,-48
 2026-11-22,Peruvian Primera División,Sporting Cristal,Cienciano,,AH,AWAY,-0.5,2,48,3-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-22,Peruvian Primera División,Sporting Cristal,Cienciano,,AH,AWAY,-0.5,2.01,48,3-1,oddsflow_active_trader,NOVA88,50,LOST,-50
@@ -25138,12 +25138,23 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,OU,OVER,1,1.7,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,OU,OVER,1.25,2.14,36,0-0,oddsflow_handicap_sniper,NOVA88,50,HALF_LOST,-25
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,OU,OVER,1,1.7,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.5,1.8,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,AWAY,0,1.8,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.5,1.99,35,0-1,oddsflow_handicap_sniper,NOVA88,24,LOST,-24
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,AWAY,0,1.99,35,0-1,oddsflow_handicap_sniper,NOVA88,24,LOST,-24
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.5,1.8,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.5,1.99,35,0-1,oddsflow_active_trader,NOVA88,24,LOST,-24
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,AWAY,0,1.8,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,AWAY,0,1.99,35,0-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,AH,AWAY,0.25,2.3,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,65
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,AH,AWAY,0.25,2.3,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,65
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.25,2.375,43,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.25,2.375,43,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,OU,OVER,0.75,1.725,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.13
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,OU,OVER,1,2.18,45,0-0,oddsflow_active_trader,NOVA88,50,VOID,0
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,OU,OVER,0.75,1.725,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,18.13
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,OU,OVER,1,2.18,45,0-0,oddsflow_handicap_sniper,NOVA88,50,VOID,0
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,DRAW,0,2.6,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
 2026-11-23,Egyptian Premier League,El Gouna FC,Zamalek SC,,AH,HOME,0.25,2.1,48,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,55
 2026-11-23,Egyptian Premier League,El Gouna FC,Zamalek SC,,AH,HOME,0.25,2.1,49,0-2,oddsflow_beta,APIFOOTBALL,50,WON,55
 2026-11-23,Egyptian Premier League,El Gouna FC,Zamalek SC,,AH,HOME,0.25,2.1,49,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,55
@@ -25155,32 +25166,21 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-23,Portuguese Liga Revelação U23,Sporting Braga U23,Leixões U23,,1X2,AWAY,0,1.615,59,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,30.75
 2026-11-23,Portuguese Liga Revelação U23,Sporting Braga U23,Leixões U23,,AH,HOME,-0.25,2.025,61,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-11-23,Portuguese Liga Revelação U23,Sporting Braga U23,Leixões U23,,AH,HOME,-0.25,2.1,61,0-1,oddsflow_handicap_sniper,NOVA88,17,HALF_LOST,-8.5
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,DRAW,0,2,58,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,50
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,1X2,DRAW,0,1.666,69,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,1X2,DRAW,0,1.666,69,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,0,2.425,63,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,0,2.425,64,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,OU,OVER,2.5,1.75,64,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-23,Greek Super League,Asteras Tripolis,Aris Thessaloniki,,AH,HOME,0,2.075,74,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-23,Portuguese Liga Revelação U23,Sporting Braga U23,Leixões U23,,AH,AWAY,0,2.475,73,0-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-23,Portuguese Liga Revelação U23,Sporting Braga U23,Leixões U23,,AH,AWAY,0,2.475,73,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-23,Omani Professional League,Bahla,Smail,,AH,AWAY,-0.25,1.825,36,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,41.25
 2026-11-23,Omani Professional League,Bahla,Smail,,AH,AWAY,-0.25,1.825,36,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.25
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.5,1.8,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,AWAY,0,1.8,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.5,1.99,35,0-1,oddsflow_handicap_sniper,NOVA88,24,LOST,-24
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,AWAY,0,1.99,35,0-1,oddsflow_handicap_sniper,NOVA88,24,LOST,-24
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.5,1.8,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.5,1.99,35,0-1,oddsflow_active_trader,NOVA88,24,LOST,-24
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,AWAY,0,1.8,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,AWAY,0,1.99,35,0-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-11-23,Omani Professional League,Bahla,Smail,,OU,UNDER,3.5,2.025,41,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
 2026-11-23,Omani Professional League,Bahla,Smail,,OU,UNDER,3.5,2.025,41,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.25,2.375,43,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,-0.25,2.375,43,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,DRAW,0,2.6,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
 2026-11-23,Omani Professional League,Bahla,Smail,,AH,AWAY,0,2.25,49,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,62.5
 2026-11-23,Omani Professional League,Bahla,Smail,,AH,AWAY,0,2.25,49,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,62.5
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,1X2,DRAW,0,2,58,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,50
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,0,2.425,63,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,AH,AWAY,0,2.425,64,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
-2026-11-23,Egyptian Premier League,Wadi Degla,Al Ittihad,,OU,OVER,2.5,1.75,64,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-23,AFC Champions League Elite,Al Ain,Esteghlal FC,,1X2,HOME,0,1.615,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-23,AFC Champions League Elite,Al Ain,Esteghlal FC,,1X2,HOME,0,1.615,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-23,AFC Champions League Elite,Al Shamal,Al-Ahli Jeddah,,AH,HOME,0.25,2.05,36,0-1,oddsflow_beta,APIFOOTBALL,50,WON,52.5
@@ -25725,10 +25725,22 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-24,Thai League 2,Nakhon Pathom,Chainat,,1X2,DRAW,0,3.2,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-24,Thai League 2,Nakhon Pathom,Chainat,,AH,AWAY,-0.25,2.25,45,0-0,oddsflow_handicap_sniper,NOVA88,25,WON,31.25
 2026-11-24,Thai League 2,Nakhon Pathom,Chainat,,AH,AWAY,-0.25,2.25,45,0-0,oddsflow_active_trader,NOVA88,26,WON,32.5
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,1X2,HOME,0,1.909,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45.45
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,1X2,HOME,0,1.909,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,45.45
 2026-11-24,Thai League 2,Nakhon Pathom,Chainat,,OU,UNDER,1.5,1.775,50,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
 2026-11-24,Thai League 2,Nakhon Pathom,Chainat,,OU,UNDER,1.5,1.775,50,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-11-24,Thai League 2,Nakhon Pathom,Chainat,,AH,AWAY,-0.25,2.05,53,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
 2026-11-24,Thai League 2,Nakhon Pathom,Chainat,,AH,AWAY,-0.25,2.05,53,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,OU,UNDER,3.5,1.775,53,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,OU,UNDER,3.5,1.775,53,2-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,OU,UNDER,3.5,1.775,53,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,1X2,HOME,0,1.8,54,2-1,oddsflow_beta,APIFOOTBALL,50,WON,40
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0.5,1.775,56,2-1,oddsflow_beta,APIFOOTBALL,50,WON,38.75
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0,2.75,65,3-1,oddsflow_beta,APIFOOTBALL,50,VOID,0
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0,2.75,65,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0.25,1.95,68,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,23.75
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0.25,1.95,68,3-1,oddsflow_beta,APIFOOTBALL,50,HALF_WON,23.75
+2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0.25,1.95,68,3-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,23.75
 2026-11-24,AFC Champions League Elite,Shanghai SIPG,Buriram United,,AH,AWAY,-0.25,2.025,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-24,AFC Champions League Elite,Ratchaburi,Johor Darul Takzim FC,,AH,HOME,0.75,1.9,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45
 2026-11-24,AFC Champions League Elite,Shanghai SIPG,Buriram United,,AH,AWAY,-0.25,2.025,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -25744,26 +25756,14 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-24,AFC Champions League Elite,Shanghai SIPG,Buriram United,,AH,AWAY,-0.25,2.025,43,1-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
 2026-11-24,AFC Champions League Elite,Shanghai SIPG,Buriram United,,1X2,DRAW,0,3,44,1-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
 2026-11-24,AFC Champions League Elite,Shanghai SIPG,Buriram United,,1X2,DRAW,0,3,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,1X2,HOME,0,1.909,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45.45
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,1X2,HOME,0,1.909,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,45.45
 2026-11-24,AFC Champions League Elite,Shanghai SIPG,Buriram United,,AH,AWAY,-0.5,1.85,45,1-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
 2026-11-24,AFC Champions League Elite,Ratchaburi,Johor Darul Takzim FC,,AH,HOME,0.25,2.025,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
 2026-11-24,AFC Champions League Elite,Ratchaburi,Johor Darul Takzim FC,,AH,HOME,0.25,2.025,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
 2026-11-24,AFC Champions League Elite,Ratchaburi,Johor Darul Takzim FC,,AH,HOME,0.25,2.12,45,0-1,oddsflow_active_trader,NOVA88,15,WON,16.8
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,OU,UNDER,3.5,1.775,53,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,OU,UNDER,3.5,1.775,53,2-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,OU,UNDER,3.5,1.775,53,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-24,AFC Champions League Elite,Ratchaburi,Johor Darul Takzim FC,,AH,HOME,0,2.5,55,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,75
 2026-11-24,AFC Champions League Elite,Ratchaburi,Johor Darul Takzim FC,,AH,HOME,0,2.5,55,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,75
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,1X2,HOME,0,1.8,54,2-1,oddsflow_beta,APIFOOTBALL,50,WON,40
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0.5,1.775,56,2-1,oddsflow_beta,APIFOOTBALL,50,WON,38.75
 2026-11-24,AFC Champions League Elite,Ratchaburi,Johor Darul Takzim FC,,1X2,DRAW,0,2.375,63,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,68.75
 2026-11-24,AFC Champions League Elite,Ratchaburi,Johor Darul Takzim FC,,1X2,DRAW,0,2.3,65,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,65
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0,2.75,65,3-1,oddsflow_beta,APIFOOTBALL,50,VOID,0
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0,2.75,65,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0.25,1.95,68,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,23.75
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0.25,1.95,68,3-1,oddsflow_beta,APIFOOTBALL,50,HALF_WON,23.75
-2026-11-24,AFC Champions League Elite,Công An Nhân Dân,Vissel Kobe,,AH,HOME,0.25,1.95,68,3-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,23.75
 2026-11-24,AFC Champions League Elite,Shanghai SIPG,Buriram United,,AH,AWAY,0,2.375,72,3-1,oddsflow_beta,APIFOOTBALL,50,VOID,0
 2026-11-24,AFC Champions League Elite,Shanghai SIPG,Buriram United,,AH,AWAY,0,2.375,72,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-24,AFC Champions League Elite,Shanghai SIPG,Buriram United,,AH,AWAY,0,2.375,72,3-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
@@ -26119,6 +26119,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-24,Championship,Bristol City,Wrexham,,OU,OVER,3,2.15,53,1-1,oddsflow_active_trader,NOVA88,50,LOST,-50
 2026-11-24,League Two,Port Vale,Northampton,,AH,AWAY,-0.25,1.975,55,1-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,24.38
 2026-11-24,League Two,Port Vale,Northampton,,1X2,DRAW,0,2.2,55,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,60
+2026-11-24,National League,Eastleigh,Yeovil Town,,AH,HOME,-0.25,2.37,51,0-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-11-24,Championship,Middlesbrough,Swansea,,AH,AWAY,-0.25,2.1,56,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,27.5
 2026-11-24,Championship,Middlesbrough,Swansea,,AH,AWAY,-0.25,2.1,56,2-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,27.5
 2026-11-24,Championship,Middlesbrough,Swansea,,AH,AWAY,-0.25,2.11,56,2-1,oddsflow_handicap_sniper,NOVA88,16,HALF_WON,8.88
@@ -26213,7 +26214,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-24,National League,Woking,Worthing,,AH,AWAY,0,1.87,49,3-1,oddsflow_active_trader,NOVA88,15,WON,13.05
 2026-11-24,National League,Woking,Worthing,,AH,AWAY,0,1.87,49,3-1,oddsflow_handicap_sniper,NOVA88,16,WON,13.92
 2026-11-24,UEFA Champions League,Arsenal,Borussia Dortmund,,AH,AWAY,-0.5,1.94,45,1-0,oddsflow_active_trader,NOVA88,15,WON,14.1
-2026-11-24,National League,Eastleigh,Yeovil Town,,AH,HOME,-0.25,2.37,51,0-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-11-24,UEFA Champions League,Como,AEK Athens,,1X2,HOME,0,1.533,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,26.65
 2026-11-24,UEFA Champions League,Arsenal,Borussia Dortmund,,AH,AWAY,-0.5,1.875,48,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,43.75
 2026-11-24,UEFA Champions League,RB Leipzig,Lens,,AH,AWAY,-0.5,2.375,48,2-0,oddsflow_beta,APIFOOTBALL,50,WON,68.75
@@ -26697,15 +26697,27 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-25,Thai League 2,Satun,Police Tero,,AH,HOME,-0.25,1.74,45,0-0,oddsflow_handicap_sniper,NOVA88,22,HALF_LOST,-11
 2026-11-25,Thai League 2,Kasetsart FC,Phrae United,,AH,HOME,0,2.2,71,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-25,Thai League 2,Kasetsart FC,Phrae United,,AH,HOME,0,2.2,71,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.25,1.95,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,47.5
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.25,2.02,35,1-0,oddsflow_handicap_sniper,NOVA88,31,WON,31.62
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.25,1.95,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,47.5
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.25,2.02,35,1-0,oddsflow_active_trader,NOVA88,32,WON,32.64
 2026-11-25,Thai League 2,Muangthong United,Nakhon Ratchasima FC,,1X2,DRAW,0,2.5,48,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.5,1.775,37,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-11-25,Thai League 2,Satun,Police Tero,,OU,OVER,1,1.8,48,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.5,1.82,37,1-1,oddsflow_active_trader,NOVA88,21,WON,17.22
 2026-11-25,Thai League 2,Satun,Police Tero,,OU,OVER,1,1.8,48,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.5,1.775,37,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,1X2,DRAW,0,3.2,37,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,110
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.5,1.82,37,1-1,oddsflow_handicap_sniper,NOVA88,21,WON,17.22
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,1X2,DRAW,0,3.05,37,1-1,oddsflow_handicap_sniper,NOVA88,15,WON,30.75
 2026-11-25,Thai League 2,Kasetsart FC,Phrae United,,1X2,DRAW,0,1.666,77,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,33.3
 2026-11-25,Thai League 2,Kasetsart FC,Phrae United,,1X2,DRAW,0,1.666,77,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,33.3
 2026-11-25,Thai League 2,Satun,Police Tero,,AH,HOME,-0.25,1.725,50,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-11-25,Thai League 2,Satun,Police Tero,,AH,HOME,-0.25,1.725,50,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,0,2.55,44,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-11-25,Thai League 2,Satun,Police Tero,,OU,OVER,0.75,1.675,54,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-25,Thai League 2,Satun,Police Tero,,OU,OVER,1,2.14,54,0-0,oddsflow_handicap_sniper,NOVA88,50,LOST,-50
+2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,0,2.55,44,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-25,Thai League 2,Satun,Police Tero,,OU,OVER,0.75,1.675,55,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-25,Thai League 2,Satun,Police Tero,,OU,OVER,1,2.14,55,0-0,oddsflow_active_trader,NOVA88,50,LOST,-50
 2026-11-25,Thai League 2,Muangthong United,Nakhon Ratchasima FC,,1X2,DRAW,0,2.4,57,2-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -26718,24 +26730,12 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-25,Thai League 2,Muangthong United,Nakhon Ratchasima FC,,AH,AWAY,0,2.23,66,3-2,oddsflow_active_trader,NOVA88,15,VOID,0
 2026-11-25,Thai League 2,Satun,Police Tero,,1X2,DRAW,0,1.5,78,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,25
 2026-11-25,Thai League 2,Satun,Police Tero,,1X2,DRAW,0,1.5,79,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,25
-2026-11-25,Serbian SuperLiga,Radnicki NIS,Železničar Pančevo,,AH,HOME,0,2.12,74,0-2,oddsflow_active_trader,NOVA88,15,VOID,0
-2026-11-25,Serbian SuperLiga,Radnicki NIS,Železničar Pančevo,,AH,HOME,0,2.18,74,0-2,oddsflow_handicap_sniper,NOVA88,15,VOID,0
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.25,1.95,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,47.5
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.25,2.02,35,1-0,oddsflow_handicap_sniper,NOVA88,31,WON,31.62
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.25,1.95,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,47.5
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.25,2.02,35,1-0,oddsflow_active_trader,NOVA88,32,WON,32.64
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.5,1.775,37,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.5,1.82,37,1-1,oddsflow_active_trader,NOVA88,21,WON,17.22
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.5,1.775,37,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,1X2,DRAW,0,3.2,37,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,110
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,-0.5,1.82,37,1-1,oddsflow_handicap_sniper,NOVA88,21,WON,17.22
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,1X2,DRAW,0,3.05,37,1-1,oddsflow_handicap_sniper,NOVA88,15,WON,30.75
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,0,2.55,44,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
-2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,AH,AWAY,0,2.55,44,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,OU,UNDER,3.5,1.775,54,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,1X2,DRAW,0,2.625,55,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,81.25
 2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,1X2,AWAY,0,1.533,72,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-25,Thai League 2,Khon Kaen United,Kanchanaburi,,1X2,AWAY,0,1.533,72,1-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-25,Serbian SuperLiga,Radnicki NIS,Železničar Pančevo,,AH,HOME,0,2.12,74,0-2,oddsflow_active_trader,NOVA88,15,VOID,0
+2026-11-25,Serbian SuperLiga,Radnicki NIS,Železničar Pančevo,,AH,HOME,0,2.18,74,0-2,oddsflow_handicap_sniper,NOVA88,15,VOID,0
 2026-11-25,Serie C - Girone C,Audace Cerignola,Inter U23,,1X2,DRAW,0,2.83,35,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-11-25,Serie C - Girone C,Audace Cerignola,Inter U23,,1X2,DRAW,0,2.875,39,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-25,Serie C - Girone C,Audace Cerignola,Inter U23,,AH,AWAY,-0.25,1.75,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -27162,6 +27162,12 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-25,Colombian Primera A,Santa Fe,Once Caldas,,AH,AWAY,0,2.05,56,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-25,Colombian Primera A,Santa Fe,Once Caldas,,AH,AWAY,0,2.05,56,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-25,Colombian Primera A,Santa Fe,Once Caldas,,AH,AWAY,0,2.075,79,2-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.5,1.91,35,1-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.25,2.3,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.25,2.3,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.5,1.96,37,1-0,oddsflow_active_trader,NOVA88,16,LOST,-16
+2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.5,1.85,37,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.5,1.85,37,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-26,Ecuadorian Liga Pro,Barcelona SC,Independiente del Valle,,AH,HOME,0,2.05,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
 2026-11-26,Ecuadorian Liga Pro,Barcelona SC,Independiente del Valle,,AH,HOME,0,2.05,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
 2026-11-26,Ecuadorian Liga Pro,Barcelona SC,Independiente del Valle,,AH,HOME,0.25,1.725,36,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
@@ -27176,12 +27182,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-11-26,Ecuadorian Liga Pro,Barcelona SC,Independiente del Valle,,1X2,AWAY,0,1.533,65,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-11-26,Ecuadorian Liga Pro,Barcelona SC,Independiente del Valle,,AH,AWAY,-0.25,1.875,65,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-26,Ecuadorian Liga Pro,Barcelona SC,Independiente del Valle,,1X2,AWAY,0,1.533,65,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.5,1.91,35,1-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
-2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.25,2.3,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.25,2.3,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.5,1.96,37,1-0,oddsflow_active_trader,NOVA88,16,LOST,-16
-2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.5,1.85,37,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-11-26,Liga Profesional Argentina,Boca Juniors,Independiente Rivadavia,,AH,AWAY,-0.5,1.85,37,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-11-26,Liga MX,Toluca,Atlas,,AH,AWAY,-0.75,2.025,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-11-26,Liga MX,Toluca,Atlas,,AH,AWAY,-0.75,1.97,35,1-0,oddsflow_active_trader,NOVA88,22,HALF_LOST,-11
 2026-11-26,Liga MX,Toluca,Atlas,,AH,AWAY,-0.75,1.97,35,1-0,oddsflow_handicap_sniper,NOVA88,25,HALF_LOST,-12.5
