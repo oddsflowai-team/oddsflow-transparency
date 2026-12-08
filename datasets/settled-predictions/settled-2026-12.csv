@@ -1,0 +1,722 @@
+match_date,league,home_team,away_team,final_score,market,selection,line,entry_odds,entry_minute,score_at_entry,model_key,source,stake,result,profit_loss
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,AH,HOME,1,1.8,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,AH,HOME,1,1.8,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,OU,UNDER,1.5,2,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,OU,UNDER,1.5,2,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,AH,AWAY,0.25,1.8,45,2-0,oddsflow_active_trader,NOVA88,15,WON,12
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,AH,AWAY,0.25,1.8,45,2-0,oddsflow_handicap_sniper,NOVA88,15,WON,12
+2026-12-01,Portuguese Liga Revelação U23,Vizela U23,Sporting Braga U23,,AH,HOME,0,2.43,45,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,21.45
+2026-12-01,Portuguese Liga Revelação U23,Vizela U23,Sporting Braga U23,,AH,HOME,0,2.43,45,0-0,oddsflow_active_trader,NOVA88,16,WON,22.88
+2026-12-01,Portuguese Liga Revelação U23,Vizela U23,Sporting Braga U23,,AH,HOME,1.25,1.85,49,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
+2026-12-01,Portuguese Liga Revelação U23,Vizela U23,Sporting Braga U23,,1X2,HOME,0,1.571,49,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,28.55
+2026-12-01,Portuguese Liga Revelação U23,Vizela U23,Sporting Braga U23,,AH,HOME,1.25,1.85,49,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
+2026-12-01,Portuguese Liga Revelação U23,Vizela U23,Sporting Braga U23,,1X2,HOME,0,1.571,49,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,28.55
+2026-12-01,Portuguese Liga Revelação U23,Vizela U23,Sporting Braga U23,,AH,HOME,1,2.475,51,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,73.75
+2026-12-01,Portuguese Liga Revelação U23,Vizela U23,Sporting Braga U23,,AH,HOME,1,2.475,52,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,73.75
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,AH,HOME,0.75,2.075,51,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,AH,HOME,0.75,2.075,51,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,1X2,DRAW,0,2.875,53,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,AH,HOME,1.25,1.75,61,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,18.75
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,1X2,HOME,0,1.5,61,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,AH,HOME,1.25,1.75,61,2-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.75
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,1X2,DRAW,0,2.625,58,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,1X2,HOME,0,1.5,61,2-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,AH,AWAY,-0.25,2.05,62,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,AH,AWAY,-0.25,2.05,62,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,AH,AWAY,-0.5,1.925,63,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,AH,AWAY,-0.5,1.925,63,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,AH,HOME,1,2.1,67,2-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,AH,HOME,1,2.1,67,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,1X2,DRAW,0,1.952,72,2-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,47.6
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,1X2,DRAW,0,1.909,73,2-2,oddsflow_active_trader,APIFOOTBALL,50,WON,45.45
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,AH,HOME,0,2.15,76,2-2,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,AH,HOME,0,2.15,76,2-2,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Portuguese Liga Revelação U23,Leixões U23,Moreirense U23,,AH,HOME,0,2.14,76,2-2,oddsflow_handicap_sniper,NOVA88,15,VOID,0
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,0.25,2,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,50
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,0.25,2,35,0-1,oddsflow_beta,APIFOOTBALL,50,WON,50
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,0.25,2,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,AH,AWAY,-0.75,1.775,74,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,Türkiye Kupası,Isparta 32 Spor,Alanyaspor,,AH,AWAY,-0.75,1.775,74,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-0.75,2.025,36,0-2,oddsflow_beta,APIFOOTBALL,50,WON,51.25
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-0.75,2.025,36,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,AH,AWAY,0,2.2,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-0.75,2.025,37,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,1X2,AWAY,0,3.55,35,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,AH,AWAY,0,2.2,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Algerian Ligue 1,JS Saoura,JS Kabylie,,AH,AWAY,-0.25,1.85,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Algerian Ligue 1,JS Saoura,JS Kabylie,,AH,AWAY,-0.25,1.85,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-1,1.775,38,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-1,1.775,38,0-2,oddsflow_beta,APIFOOTBALL,50,WON,38.75
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-1,1.775,38,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,AH,AWAY,-0.25,1.75,36,0-0,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,AH,AWAY,-0.25,1.75,36,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Algerian Ligue 1,JS Saoura,JS Kabylie,,1X2,AWAY,0,3.85,36,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,AH,AWAY,-0.25,1.75,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,AH,AWAY,-0.25,1.75,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,1X2,AWAY,0,4,38,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Algerian Ligue 1,JS Saoura,JS Kabylie,,1X2,DRAW,0,2.4,38,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Algerian Ligue 1,JS Saoura,JS Kabylie,,1X2,DRAW,0,2.4,38,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Algerian Ligue 1,JS Saoura,JS Kabylie,,AH,AWAY,0,2.43,41,0-0,oddsflow_active_trader,NOVA88,29,LOST,-29
+2026-12-01,Algerian Ligue 1,JS Saoura,JS Kabylie,,AH,AWAY,0,2.43,41,0-0,oddsflow_handicap_sniper,NOVA88,29,LOST,-29
+2026-12-01,Algerian Ligue 1,JS Saoura,JS Kabylie,,AH,AWAY,0,2.3,42,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Algerian Ligue 1,JS Saoura,JS Kabylie,,AH,AWAY,0,2.3,42,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-1.25,1.75,45,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-1.25,1.75,45,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-1.25,1.75,45,0-2,oddsflow_beta,APIFOOTBALL,50,WON,37.5
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,OU,UNDER,3.5,2,45,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,OU,UNDER,3.5,2,45,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,OU,UNDER,3.5,2,45,0-2,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Finland W,Italy W,,AH,HOME,0.25,1.87,35,0-1,oddsflow_active_trader,NOVA88,23,HALF_WON,10.01
+2026-12-01,World Cup - Women - Qualification Europe,Finland W,Italy W,,AH,HOME,0.25,1.86,35,0-1,oddsflow_handicap_sniper,NOVA88,21,HALF_WON,9.03
+2026-12-01,World Cup - Women - Qualification Europe,Finland W,Italy W,,AH,AWAY,-0.75,2,38,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
+2026-12-01,World Cup - Women - Qualification Europe,Finland W,Italy W,,AH,AWAY,-0.75,2,38,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,50
+2026-12-01,World Cup - Women - Qualification Europe,Finland W,Italy W,,AH,AWAY,-1,1.7,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,35
+2026-12-01,World Cup - Women - Qualification Europe,Finland W,Italy W,,AH,AWAY,-1,1.7,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,35
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-0.25,1.8,55,1-2,oddsflow_beta,APIFOOTBALL,50,WON,40
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,OU,UNDER,4.5,1.75,55,1-2,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-0.25,1.8,55,1-2,oddsflow_active_trader,APIFOOTBALL,50,WON,40
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,OU,UNDER,4.5,1.75,55,1-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Slovenia W,Netherlands W,,AH,AWAY,-0.25,1.825,55,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.25
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,1X2,DRAW,0,1.833,60,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,1X2,DRAW,0,1.833,60,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,OU,OVER,0.5,1.675,61,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,33.75
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,OU,OVER,0.75,2.06,61,0-0,oddsflow_active_trader,NOVA88,50,HALF_WON,26.5
+2026-12-01,Algerian Ligue 1,Ben Aknoun,MC Oran,,OU,OVER,0.5,1.675,61,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,33.75
+2026-12-01,World Cup - Women - Qualification Europe,Finland W,Italy W,,AH,HOME,0,2.15,45,0-1,oddsflow_handicap_sniper,NOVA88,15,VOID,0
+2026-12-01,World Cup - Women - Qualification Europe,Finland W,Italy W,,AH,HOME,0,2.15,45,0-1,oddsflow_active_trader,NOVA88,15,VOID,0
+2026-12-01,Portuguese Liga Revelação U23,Penafiel U23,Estoril U23,,AH,AWAY,0,2.05,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Portuguese Liga Revelação U23,Penafiel U23,Estoril U23,,AH,AWAY,0,2.05,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Portuguese Liga Revelação U23,Penafiel U23,Estoril U23,,AH,AWAY,0,2.11,35,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Cypriot 1st Division,AEK Larnaca,AEL,,OU,OVER,3.5,1.8,35,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Bosnian Premijer Liga,Radnik Bijeljina,Čelik,,AH,HOME,1.25,2.6,35,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,80
+2026-12-01,Bosnian Premijer Liga,Radnik Bijeljina,Čelik,,AH,HOME,1.25,2.6,35,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.75,1.8,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,40
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.75,1.79,35,0-0,oddsflow_active_trader,NOVA88,43,WON,33.97
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.75,1.8,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,40
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.75,1.79,35,0-0,oddsflow_handicap_sniper,NOVA88,41,WON,32.39
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,1X2,DRAW,0,2.91,35,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.75,1.8,35,0-0,oddsflow_beta,APIFOOTBALL,50,WON,40
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.75,1.79,35,0-0,oddsflow_beta,NOVA88,46,WON,36.34
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,1X2,DRAW,0,2.91,35,0-0,oddsflow_beta,NOVA88,15,LOST,-15
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,1X2,DRAW,0,3,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,1X2,DRAW,0,3,35,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.5,2.025,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.5,2.06,37,0-0,oddsflow_handicap_sniper,NOVA88,44,WON,46.64
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.5,2.025,37,0-0,oddsflow_beta,APIFOOTBALL,50,WON,51.25
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.5,2.06,37,0-0,oddsflow_beta,NOVA88,41,WON,43.46
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.5,2.025,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.5,2.06,37,0-0,oddsflow_active_trader,NOVA88,42,WON,44.52
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,AH,HOME,1.25,2.025,40,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,Portuguese Liga Revelação U23,Penafiel U23,Estoril U23,,AH,AWAY,-0.25,1.75,39,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Portuguese Liga Revelação U23,Penafiel U23,Estoril U23,,AH,AWAY,-0.25,1.75,39,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Portuguese Liga Revelação U23,Penafiel U23,Estoril U23,,AH,AWAY,-0.25,1.75,39,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,AH,HOME,1.25,2.025,40,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,Portuguese Liga Revelação U23,Penafiel U23,Estoril U23,,AH,HOME,1,1.825,40,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.25
+2026-12-01,Portuguese Liga Revelação U23,Penafiel U23,Estoril U23,,AH,HOME,1,1.825,41,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,41.25
+2026-12-01,Cypriot 1st Division,AEK Larnaca,AEL,,AH,AWAY,-0.5,2.025,42,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,OU,OVER,4.5,1.725,43,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
+2026-12-01,Cypriot 1st Division,AEK Larnaca,AEL,,AH,AWAY,-0.5,2.025,42,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,OU,OVER,4.5,1.725,43,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,1X2,HOME,0,1.8,44,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,40
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.25,2,42,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,50
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.25,2,42,0-0,oddsflow_beta,APIFOOTBALL,50,WON,50
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-0.25,2,42,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-1,1.75,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-1,1.75,45,0-0,oddsflow_beta,APIFOOTBALL,50,WON,37.5
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,AH,AWAY,-1,1.75,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,AH,HOME,1.25,1.925,45,2-1,oddsflow_beta,APIFOOTBALL,50,WON,46.25
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,OU,OVER,4.5,1.825,45,2-1,oddsflow_beta,APIFOOTBALL,50,WON,41.25
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,AH,AWAY,0.25,1.96,45,2-1,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,AH,AWAY,0.25,1.96,45,2-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Türkiye Kupası,Karabük İdman Yurdu,Konyaspor,,AH,HOME,0.75,1.975,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Karabük İdman Yurdu,Konyaspor,,AH,HOME,0.75,1.975,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Portuguese Liga Revelação U23,Penafiel U23,Estoril U23,,AH,HOME,0.75,2.2,51,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,60
+2026-12-01,Portuguese Liga Revelação U23,Penafiel U23,Estoril U23,,AH,HOME,0.75,2.2,51,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,60
+2026-12-01,Türkiye Kupası,Karabük İdman Yurdu,Konyaspor,,1X2,DRAW,0,3.25,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,1X2,DRAW,0,2.4,52,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Poland W,Republic of Ireland W,,AH,AWAY,-1,1.925,60,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
+2026-12-01,World Cup - Women - Qualification Europe,Poland W,Republic of Ireland W,,OU,OVER,1.5,1.85,60,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Poland W,Republic of Ireland W,,AH,AWAY,-1,1.925,60,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
+2026-12-01,World Cup - Women - Qualification Europe,Poland W,Republic of Ireland W,,OU,OVER,1.5,1.85,60,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,1X2,AWAY,0,1.8,57,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,40
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,1X2,AWAY,0,1.82,57,0-1,oddsflow_handicap_sniper,NOVA88,35,WON,28.7
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,1X2,AWAY,0,1.8,58,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,40
+2026-12-01,World Cup - Women - Qualification Europe,Portugal W,Iceland W,,1X2,AWAY,0,1.82,58,0-1,oddsflow_active_trader,NOVA88,17,WON,13.94
+2026-12-01,Ligat Ha'al,Hapoel Katamon,Hapoel Haifa,,AH,HOME,1.25,1.875,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Hapoel Katamon,Hapoel Haifa,,1X2,HOME,0,1.615,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Hapoel Katamon,Hapoel Haifa,,AH,HOME,1.25,1.875,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Hapoel Katamon,Hapoel Haifa,,1X2,HOME,0,1.615,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,-0.25,2.025,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,25.62
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,-0.25,2.05,35,0-0,oddsflow_active_trader,NOVA88,15,HALF_WON,7.87
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,AH,HOME,1.25,1.825,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,AH,HOME,1.25,1.825,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,-0.25,2.025,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,25.62
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,-0.5,1.75,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,World Cup - Women - Qualification Europe,Poland W,Republic of Ireland W,,AH,HOME,0,1.94,64,0-1,oddsflow_handicap_sniper,NOVA88,15,VOID,0
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,-0.5,1.8,36,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,12
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,-0.5,1.75,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,World Cup - Women - Qualification Europe,Poland W,Republic of Ireland W,,AH,HOME,0,1.94,64,0-1,oddsflow_active_trader,NOVA88,15,VOID,0
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,-0.5,1.8,36,0-0,oddsflow_active_trader,NOVA88,15,WON,12
+2026-12-01,Cypriot 1st Division,AEK Larnaca,AEL,,1X2,DRAW,0,2.05,63,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
+2026-12-01,Cypriot 1st Division,AEK Larnaca,AEL,,1X2,DRAW,0,2.05,63,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,OU,OVER,4.75,1.725,62,2-2,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,OU,OVER,4.75,1.725,62,2-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,1X2,AWAY,0,1.909,38,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,1X2,AWAY,0,1.909,39,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,AH,HOME,0,2.425,63,2-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,71.25
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,AH,HOME,0,2.425,63,2-2,oddsflow_active_trader,APIFOOTBALL,50,WON,71.25
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,AH,AWAY,0,2,40,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,1X2,HOME,0,1.5,65,3-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,25
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,AH,AWAY,0,2,40,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,50
+2026-12-01,Cypriot 1st Division,AEK Larnaca,AEL,,OU,OVER,2.5,1.725,69,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Cypriot 1st Division,AEK Larnaca,AEL,,OU,OVER,2.5,1.725,69,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,AH,HOME,1,2.6,68,3-2,oddsflow_active_trader,APIFOOTBALL,50,WON,80
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,-0.25,2.05,44,1-1,oddsflow_beta,APIFOOTBALL,50,HALF_WON,26.25
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,1X2,DRAW,0,2.75,44,1-1,oddsflow_beta,APIFOOTBALL,50,WON,87.5
+2026-12-01,DFB-Pokal,Holstein Kiel,1. FC Köln,,AH,HOME,1,2.6,68,3-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,1X2,DRAW,0,2.75,44,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,87.5
+2026-12-01,Ligat Ha'al,Hapoel Katamon,Hapoel Haifa,,AH,HOME,0.75,1.94,45,1-0,oddsflow_handicap_sniper,NOVA88,48,LOST,-48
+2026-12-01,Ligat Ha'al,Hapoel Katamon,Hapoel Haifa,,AH,HOME,0.75,1.94,45,1-0,oddsflow_active_trader,NOVA88,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Switzerland W,Austria W,,AH,AWAY,-0.25,1.925,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
+2026-12-01,Cypriot 1st Division,AEK Larnaca,AEL,,AH,AWAY,0,2.675,78,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Cypriot 1st Division,AEK Larnaca,AEL,,AH,AWAY,0,2.675,78,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,DFB-Pokal,VfB Stuttgart,Dynamo Dresden,,AH,HOME,0.75,1.725,78,2-1,oddsflow_beta,APIFOOTBALL,50,WON,36.25
+2026-12-01,DFB-Pokal,VfB Stuttgart,Dynamo Dresden,,AH,HOME,0.75,1.725,78,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-12-01,DFB-Pokal,VfB Stuttgart,Dynamo Dresden,,AH,HOME,0.75,1.725,78,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
+2026-12-01,World Cup - Women - Qualification Europe,Switzerland W,Austria W,,AH,AWAY,-0.25,1.9,39,0-0,oddsflow_beta,APIFOOTBALL,50,WON,45
+2026-12-01,Türkiye Kupası,Karabük İdman Yurdu,Konyaspor,,OU,UNDER,1.5,1.75,55,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Switzerland W,Austria W,,AH,AWAY,-0.25,1.925,43,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
+2026-12-01,Türkiye Kupası,Karabük İdman Yurdu,Konyaspor,,OU,UNDER,1.5,1.75,55,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Karabük İdman Yurdu,Konyaspor,,1X2,DRAW,0,2.75,56,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Reddis,Racing Santander,,OU,UNDER,3.5,2.15,45,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Reddis,Racing Santander,,OU,UNDER,3.5,2.15,45,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,AH,AWAY,0.25,2.49,46,1-1,oddsflow_handicap_sniper,NOVA88,15,WON,22.35
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,AH,AWAY,0.25,2.49,46,1-1,oddsflow_active_trader,NOVA88,15,WON,22.35
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,1.25,1.85,45,1-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,1.25,1.85,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,1.25,1.85,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,1,1.925,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Karabük İdman Yurdu,Konyaspor,,AH,HOME,0.5,2.025,60,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,1,1.92,45,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,1,1.925,45,1-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,1,1.92,45,1-1,oddsflow_beta,NOVA88,15,LOST,-15
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,1,1.925,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Karabük İdman Yurdu,Konyaspor,,AH,HOME,0.5,2.025,60,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,1,1.92,45,1-1,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,1X2,AWAY,0,1.5,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,25
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,AH,AWAY,0.25,2.6,56,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,AH,AWAY,0.25,2.6,56,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,80
+2026-12-01,Türkiye Kupası,Karabük İdman Yurdu,Konyaspor,,AH,HOME,0.25,2.075,74,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Türkiye Kupası,Karabük İdman Yurdu,Konyaspor,,AH,HOME,0.25,2.075,74,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,AWAY,0.25,2.025,35,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,AWAY,0.25,2.01,35,1-1,oddsflow_handicap_sniper,NOVA88,24,WON,24.24
+2026-12-01,Copa del Rey,Huesca,Girona,,1X2,AWAY,0,2.49,35,1-1,oddsflow_handicap_sniper,NOVA88,24,WON,35.76
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,AWAY,0.25,2.025,35,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,1X2,DRAW,0,2.2,61,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,60
+2026-12-01,Copa del Rey,Huesca,Girona,,OU,OVER,3.5,1.85,35,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,AWAY,0.25,2.01,35,1-1,oddsflow_active_trader,NOVA88,24,WON,24.24
+2026-12-01,Copa del Rey,Huesca,Girona,,1X2,AWAY,0,2.49,35,1-1,oddsflow_active_trader,NOVA88,15,WON,22.35
+2026-12-01,Copa del Rey,Huesca,Girona,,OU,OVER,3.5,1.9,35,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45
+2026-12-01,World Cup - Women - Qualification Europe,Switzerland W,Austria W,,1X2,DRAW,0,2.3,48,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Huesca,Girona,,1X2,AWAY,0,2.4,36,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,70
+2026-12-01,Copa del Rey,Huesca,Girona,,1X2,AWAY,0,2.4,36,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,70
+2026-12-01,Copa del Rey,Antequera,Levante,,AH,HOME,1,2.025,51,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,Copa del Rey,Antequera,Levante,,AH,HOME,1,2.025,51,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,Copa del Rey,Antequera,Levante,,AH,HOME,1.25,1.825,51,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.25
+2026-12-01,Copa del Rey,Antequera,Levante,,AH,HOME,1.25,1.825,51,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,41.25
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,0,2.6,64,1-1,oddsflow_beta,APIFOOTBALL,50,VOID,0
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,0,2.6,65,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Ligat Ha'al,Maccabi Petah Tikva,Hapoel Petah Tikva,,AH,AWAY,0,2.6,65,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,1X2,DRAW,0,1.909,67,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,1X2,DRAW,0,1.909,67,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Switzerland W,Austria W,,AH,AWAY,-1.25,2,52,0-1,oddsflow_beta,APIFOOTBALL,50,WON,50
+2026-12-01,World Cup - Women - Qualification Europe,Switzerland W,Austria W,,1X2,AWAY,0,1.615,52,0-1,oddsflow_beta,APIFOOTBALL,50,WON,30.75
+2026-12-01,World Cup - Women - Qualification Europe,Switzerland W,Austria W,,AH,AWAY,-1.25,2,52,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
+2026-12-01,World Cup - Women - Qualification Europe,Switzerland W,Austria W,,1X2,AWAY,0,1.615,52,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,30.75
+2026-12-01,World Cup - Women - Qualification Europe,Switzerland W,Austria W,,AH,AWAY,-1.25,2,52,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,50
+2026-12-01,World Cup - Women - Qualification Europe,Switzerland W,Austria W,,1X2,AWAY,0,1.615,52,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,30.75
+2026-12-01,Copa del Rey,Antequera,Levante,,OU,OVER,2,1.75,55,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Copa del Rey,Antequera,Levante,,OU,OVER,2,1.75,55,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,AWAY,-1,1.7,42,1-2,oddsflow_active_trader,APIFOOTBALL,50,WON,35
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,AWAY,-1,1.7,42,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,35
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,OU,OVER,2.5,1.725,69,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,AWAY,-0.75,2.05,42,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,AWAY,-0.75,2.05,42,1-2,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
+2026-12-01,KNVB Beker,Waalwijk,Cambuur,,OU,OVER,2.5,1.725,69,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,0.75,2,54,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,0.75,2.02,54,1-1,oddsflow_handicap_sniper,NOVA88,16,LOST,-16
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,0.75,2,54,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,0.75,2.02,54,1-1,oddsflow_active_trader,NOVA88,16,LOST,-16
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,OU,UNDER,3.5,2,55,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Antequera,Levante,,OU,OVER,1.75,1.725,63,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,18.13
+2026-12-01,Copa del Rey,Antequera,Levante,,OU,OVER,1.75,1.725,63,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.13
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,AWAY,-0.5,1.8,60,1-2,oddsflow_beta,APIFOOTBALL,50,WON,40
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,AWAY,-0.5,1.8,60,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,40
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,AWAY,-0.5,1.8,60,1-2,oddsflow_active_trader,APIFOOTBALL,50,WON,40
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,0.5,1.95,62,1-3,oddsflow_beta,NOVA88,46,WON,43.7
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,0.5,1.95,62,1-3,oddsflow_handicap_sniper,NOVA88,48,WON,45.6
+2026-12-01,Ligat Ha'al,Ironi Kiryat Shmona,Maccabi Tel Aviv,,AH,HOME,0.5,1.95,62,1-3,oddsflow_active_trader,NOVA88,48,WON,45.6
+2026-12-01,Copa del Rey,Antequera,Levante,,OU,OVER,2.5,1.85,73,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Antequera,Levante,,OU,OVER,2.5,1.85,73,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Antequera,Levante,,OU,OVER,2.5,1.98,73,2-0,oddsflow_handicap_sniper,NOVA88,47,LOST,-47
+2026-12-01,Copa del Rey,Antequera,Levante,,OU,OVER,2.5,1.98,73,2-0,oddsflow_active_trader,NOVA88,47,LOST,-47
+2026-12-01,Bolivian Primera División,Real Oruro,ABB,,AH,HOME,0.75,1.9,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Bolivian Primera División,Real Oruro,ABB,,AH,HOME,0.75,1.9,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,AWAY,-0.5,2.5,48,1-2,oddsflow_active_trader,APIFOOTBALL,50,WON,75
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,AWAY,-0.5,2.5,48,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,75
+2026-12-01,League One,Leyton Orient,Peterborough,,AH,HOME,1,1.85,37,1-0,oddsflow_beta,APIFOOTBALL,50,WON,42.5
+2026-12-01,League One,Leyton Orient,Peterborough,,AH,HOME,1,1.85,37,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
+2026-12-01,League One,Leyton Orient,Peterborough,,AH,HOME,1,1.85,37,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
+2026-12-01,World Cup - Women - Qualification Europe,South Africa W,Ecuador W,,1X2,DRAW,0,2.6,39,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Leyton Orient,Peterborough,,AH,AWAY,0,1.98,40,1-0,oddsflow_handicap_sniper,NOVA88,15,VOID,0
+2026-12-01,League One,Leyton Orient,Peterborough,,AH,AWAY,0,1.98,41,1-0,oddsflow_active_trader,NOVA88,15,VOID,0
+2026-12-01,League One,Leyton Orient,Peterborough,,AH,AWAY,0,1.98,41,1-0,oddsflow_beta,NOVA88,15,VOID,0
+2026-12-01,League One,Leyton Orient,Peterborough,,AH,HOME,0.75,2.3,42,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,65
+2026-12-01,League One,Leyton Orient,Peterborough,,AH,HOME,0.75,2.3,42,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,65
+2026-12-01,League One,Leyton Orient,Peterborough,,AH,HOME,0.75,2.3,42,1-0,oddsflow_beta,APIFOOTBALL,50,WON,65
+2026-12-01,League One,Leyton Orient,Peterborough,,OU,OVER,2.5,1.775,42,1-0,oddsflow_beta,APIFOOTBALL,50,WON,38.75
+2026-12-01,KNVB Beker,Willem II,Excelsior,,AH,HOME,1.25,2.05,38,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,26.25
+2026-12-01,League One,Leyton Orient,Peterborough,,OU,OVER,2.5,1.85,42,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
+2026-12-01,KNVB Beker,Willem II,Excelsior,,AH,HOME,1.25,2.05,38,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.25
+2026-12-01,League One,Leyton Orient,Peterborough,,OU,OVER,2.5,1.85,42,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
+2026-12-01,CAF Confederation Cup,CR Belouizdad,AC Douane,,AH,HOME,1,1.775,45,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,CAF Confederation Cup,CR Belouizdad,AC Douane,,AH,HOME,1,1.775,45,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-12-01,CAF Confederation Cup,CR Belouizdad,AC Douane,,OU,UNDER,3.5,2.05,45,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Huesca,Girona,,1X2,DRAW,0,2,63,2-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,CAF Confederation Cup,CR Belouizdad,AC Douane,,OU,UNDER,3.5,2.05,45,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Huesca,Girona,,1X2,DRAW,0,1.909,65,2-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Huesca,Girona,,OU,OVER,4.5,1.775,69,2-2,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,Copa del Rey,Huesca,Girona,,OU,OVER,4.5,1.775,69,2-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-12-01,KNVB Beker,Willem II,Excelsior,,AH,HOME,1,2.5,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,KNVB Beker,Willem II,Excelsior,,AH,HOME,1,2.5,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,HOME,0,2.1,76,2-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Huesca,Girona,,AH,HOME,0,2.1,77,2-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,South Africa W,Ecuador W,,AH,HOME,1,1.95,49,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,47.5
+2026-12-01,World Cup - Women - Qualification Europe,South Africa W,Ecuador W,,AH,HOME,1,1.95,49,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,47.5
+2026-12-01,CAF Confederation Cup,CR Belouizdad,AC Douane,,AH,HOME,1.25,1.75,48,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,CAF Confederation Cup,CR Belouizdad,AC Douane,,AH,HOME,1.25,1.75,48,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,World Cup - Women - Qualification Europe,South Africa W,Ecuador W,,OU,OVER,1.75,1.725,52,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,South Africa W,Ecuador W,,OU,OVER,1.75,1.725,52,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,KNVB Beker,Willem II,Excelsior,,1X2,HOME,0,1.666,48,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,KNVB Beker,Willem II,Excelsior,,1X2,HOME,0,1.666,50,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Leyton Orient,Peterborough,,AH,AWAY,0.25,2.59,63,1-0,oddsflow_handicap_sniper,NOVA88,15,HALF_LOST,-7.5
+2026-12-01,World Cup - Women - Qualification Europe,South Africa W,Ecuador W,,OU,OVER,1.5,1.775,66,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,South Africa W,Ecuador W,,OU,OVER,1.5,1.775,66,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,KNVB Beker,Willem II,Excelsior,,1X2,DRAW,0,1.952,64,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,47.6
+2026-12-01,KNVB Beker,Willem II,Excelsior,,AH,HOME,0,2.3,64,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,KNVB Beker,Willem II,Excelsior,,1X2,DRAW,0,1.952,64,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,47.6
+2026-12-01,KNVB Beker,Willem II,Excelsior,,AH,HOME,0,2.25,71,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,AH,HOME,0.25,1.925,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,23.13
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,AH,HOME,0.25,1.93,35,0-0,oddsflow_active_trader,NOVA88,32,HALF_WON,14.88
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,AH,HOME,0.25,1.925,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,23.13
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,AH,HOME,0.25,1.93,35,0-0,oddsflow_handicap_sniper,NOVA88,32,HALF_WON,14.88
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,1X2,HOME,0,3.7,35,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Copa del Rey,Albacete,Las Palmas,,AH,HOME,0.75,1.825,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,41.25
+2026-12-01,Copa del Rey,Albacete,Las Palmas,,AH,HOME,0.75,1.825,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.25
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,AH,AWAY,-1.25,1.85,37,0-0,oddsflow_beta,APIFOOTBALL,50,WON,42.5
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,AH,AWAY,-1.25,1.85,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,AH,AWAY,-1.25,1.85,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,1X2,HOME,0,4.5,38,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,1X2,HOME,0,3.8,38,0-0,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,1X2,HOME,0,4.5,38,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,AH,AWAY,-1,2,40,0-0,oddsflow_beta,APIFOOTBALL,50,WON,50
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,AH,AWAY,-1,2,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,AH,AWAY,-1,2,40,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,50
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,1X2,HOME,0,1.5,41,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Albacete,Las Palmas,,AH,AWAY,-0.25,1.84,41,1-0,oddsflow_active_trader,NOVA88,26,HALF_WON,10.92
+2026-12-01,Copa del Rey,Albacete,Las Palmas,,OU,UNDER,2.5,2,41,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Albacete,Las Palmas,,OU,UNDER,2.5,2,42,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,AH,HOME,0,2.675,44,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,AH,HOME,0,2.675,44,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Copa del Rey,Albacete,Las Palmas,,AH,AWAY,-0.25,1.81,45,2-0,oddsflow_handicap_sniper,NOVA88,39,WON,31.59
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,AH,AWAY,-0.75,2.025,45,0-0,oddsflow_beta,APIFOOTBALL,50,WON,51.25
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,AH,AWAY,-0.75,2.025,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,AH,AWAY,-0.75,2.025,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,World Cup - Women - Qualification Europe,Wales W,Norway W,,OU,OVER,2.5,1.9,44,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45
+2026-12-01,World Cup - Women - Qualification Europe,Wales W,Norway W,,1X2,AWAY,0,3.2,44,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,110
+2026-12-01,World Cup - Women - Qualification Europe,Wales W,Norway W,,1X2,AWAY,0,3.2,44,1-0,oddsflow_handicap_sniper,NOVA88,15,WON,33
+2026-12-01,World Cup - Women - Qualification Europe,Wales W,Norway W,,OU,OVER,2.5,1.9,44,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,45
+2026-12-01,World Cup - Women - Qualification Europe,Wales W,Norway W,,1X2,AWAY,0,3.2,44,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,110
+2026-12-01,World Cup - Women - Qualification Europe,Wales W,Norway W,,1X2,AWAY,0,3.2,44,1-0,oddsflow_active_trader,NOVA88,15,WON,33
+2026-12-01,World Cup - Women - Qualification Europe,Wales W,Norway W,,AH,AWAY,0.75,2.05,45,1-0,oddsflow_active_trader,NOVA88,34,WON,35.7
+2026-12-01,World Cup - Women - Qualification Europe,Wales W,Norway W,,AH,AWAY,0.75,1.98,45,1-0,oddsflow_handicap_sniper,NOVA88,33,WON,32.34
+2026-12-01,World Cup - Women - Qualification Europe,Scotland W,Sweden W,,AH,AWAY,0.25,1.925,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
+2026-12-01,World Cup - Women - Qualification Europe,Scotland W,Sweden W,,AH,AWAY,0.25,1.925,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
+2026-12-01,Bosnian Premijer Liga,Zeljeznicar Sarajevo,Sloga Doboj,,AH,AWAY,-1.25,1.825,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,41.25
+2026-12-01,Bosnian Premijer Liga,Zeljeznicar Sarajevo,Sloga Doboj,,AH,AWAY,-1.25,1.825,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.25
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,OU,OVER,0.75,1.675,50,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,OU,OVER,1,2.16,50,0-0,oddsflow_active_trader,NOVA88,50,LOST,-50
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,,OU,OVER,0.75,1.675,50,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,World Cup - Women - Qualification Europe,Scotland W,Sweden W,,AH,AWAY,-0.75,2.075,44,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,53.75
+2026-12-01,World Cup - Women - Qualification Europe,Scotland W,Sweden W,,AH,AWAY,-0.75,2.075,44,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,53.75
+2026-12-01,Bosnian Premijer Liga,Zeljeznicar Sarajevo,Sloga Doboj,,1X2,AWAY,0,1.571,40,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,28.55
+2026-12-01,Bosnian Premijer Liga,Zeljeznicar Sarajevo,Sloga Doboj,,1X2,AWAY,0,1.571,40,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,28.55
+2026-12-01,Bosnian Premijer Liga,Zeljeznicar Sarajevo,Sloga Doboj,,AH,AWAY,-1,2.425,43,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,71.25
+2026-12-01,Bosnian Premijer Liga,Zeljeznicar Sarajevo,Sloga Doboj,,AH,AWAY,-1,2.425,43,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,71.25
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,1X2,AWAY,0,2.25,55,0-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Notts County,AFC Wimbledon,,AH,HOME,0.5,2.25,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,AWAY,-1.25,2.025,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Plymouth,Bromley,,AH,HOME,1.25,1.825,35,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,AWAY,-1.25,2.025,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Notts County,AFC Wimbledon,,AH,HOME,0.5,2.25,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Plymouth,Bromley,,AH,HOME,1.25,1.825,35,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Accrington ST,Crewe,,AH,AWAY,-1.25,1.975,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,48.75
+2026-12-01,League One,Bradford,Milton Keynes Dons,,AH,HOME,1,1.9,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,League Two,Cheltenham,Rochdale,,AH,AWAY,-1.25,2.025,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,League One,Huddersfield,Stevenage,,AH,AWAY,-0.75,2.05,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,League One,Huddersfield,Stevenage,,AH,AWAY,-0.75,2.04,35,0-0,oddsflow_handicap_sniper,NOVA88,15,HALF_LOST,-7.5
+2026-12-01,League One,Bradford,Milton Keynes Dons,,AH,HOME,1,1.9,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,League One,Huddersfield,Stevenage,,AH,AWAY,-0.75,2.05,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,League Two,Cheltenham,Rochdale,,AH,AWAY,-1.25,2.025,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,League Two,Accrington ST,Crewe,,AH,AWAY,-1.25,1.975,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,48.75
+2026-12-01,League One,Huddersfield,Stevenage,,AH,AWAY,-0.75,2.04,35,0-0,oddsflow_active_trader,NOVA88,15,HALF_LOST,-7.5
+2026-12-01,League One,Burton Albion,Wigan,,OU,OVER,1.5,1.85,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,1X2,HOME,0,1.727,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,1X2,AWAY,0,1.8,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Accrington ST,Crewe,,AH,AWAY,-1,2.425,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,71.25
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,1X2,HOME,0,1.727,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Burton Albion,Wigan,,OU,OVER,1.5,1.85,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
+2026-12-01,League Two,Accrington ST,Crewe,,AH,AWAY,-1,2.425,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,71.25
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,HOME,0.25,1.725,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,HOME,0.25,1.725,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,HOME,0.25,1.73,35,0-0,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,HOME,0.25,1.73,35,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,League Two,Northampton,Fleetwood Town,,1X2,HOME,0,3.45,35,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,League One,Notts County,AFC Wimbledon,,AH,HOME,0.75,1.9,36,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,League Two,Cheltenham,Rochdale,,1X2,AWAY,0,1.666,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,33.3
+2026-12-01,League One,Notts County,AFC Wimbledon,,AH,HOME,0.75,1.9,36,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,League Two,Grimsby,Colchester,,1X2,AWAY,0,2.45,36,0-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,League One,Huddersfield,Stevenage,,AH,AWAY,-0.75,2.025,36,0-0,oddsflow_beta,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,League One,Huddersfield,Stevenage,,AH,AWAY,-0.75,2.02,36,0-0,oddsflow_beta,NOVA88,15,HALF_LOST,-7.5
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,AH,HOME,0,2.025,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,AH,HOME,0,2.025,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,League One,Plymouth,Bromley,,AH,AWAY,-0.75,1.99,37,2-0,oddsflow_handicap_sniper,NOVA88,46,WON,45.54
+2026-12-01,League One,Blackpool,Luton,,AH,HOME,0.25,2.04,37,0-2,oddsflow_handicap_sniper,NOVA88,31,HALF_WON,16.12
+2026-12-01,League Two,Gillingham,Swindon Town,,OU,OVER,1.5,1.85,37,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,HOME,0,2.25,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,AH,HOME,0.25,1.75,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,18.75
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,AH,HOME,0.25,1.75,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.75
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,HOME,0,2.25,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Northampton,Fleetwood Town,,1X2,HOME,0,3.6,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,HOME,0,2.27,36,0-0,oddsflow_handicap_sniper,NOVA88,24,LOST,-24
+2026-12-01,League One,Plymouth,Bromley,,AH,AWAY,-0.75,1.99,37,2-0,oddsflow_active_trader,NOVA88,48,WON,47.52
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,HOME,0,2.27,36,0-0,oddsflow_active_trader,NOVA88,23,LOST,-23
+2026-12-01,League One,Bradford,Milton Keynes Dons,,AH,HOME,0.5,2.675,38,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Gillingham,Swindon Town,,OU,OVER,1.5,1.925,38,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Bradford,Milton Keynes Dons,,AH,HOME,0.5,2.675,38,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Blackpool,Luton,,AH,HOME,0.25,2.03,39,0-2,oddsflow_active_trader,NOVA88,30,HALF_WON,15.45
+2026-12-01,League One,Blackpool,Luton,,AH,AWAY,-1.25,2.5,39,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,75
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,AWAY,-1,2.75,40,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Blackpool,Luton,,AH,AWAY,-1.25,2.5,39,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,75
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,AWAY,-1,2.75,40,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,York,Shrewsbury,,AH,HOME,0.75,2.1,40,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,55
+2026-12-01,League Two,York,Shrewsbury,,AH,HOME,0.75,2.1,40,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,55
+2026-12-01,League Two,York,Shrewsbury,,AH,HOME,1,1.75,40,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,League Two,York,Shrewsbury,,AH,HOME,1,1.75,40,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,OU,OVER,1.5,1.775,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,OU,OVER,1.5,1.775,41,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,League One,Barnsley,Wycombe,,AH,HOME,1,2.05,38,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,League One,Barnsley,Wycombe,,AH,HOME,1,2.05,38,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,League One,Barnsley,Wycombe,,1X2,HOME,0,1.5,38,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Huddersfield,Stevenage,,AH,HOME,0.25,1.925,42,1-0,oddsflow_beta,APIFOOTBALL,50,HALF_WON,23.13
+2026-12-01,League One,Huddersfield,Stevenage,,AH,HOME,0.25,1.925,42,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,23.13
+2026-12-01,League One,Huddersfield,Stevenage,,AH,HOME,0.25,1.925,42,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,23.13
+2026-12-01,League Two,Grimsby,Colchester,,AH,AWAY,-0.75,2.05,42,0-1,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,League Two,Gillingham,Swindon Town,,AH,AWAY,0,2.5,42,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Barnet,Rotherham,,AH,HOME,0.75,1.75,43,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,League Two,Accrington ST,Crewe,,OU,UNDER,2.5,2.025,43,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,League Two,Barnet,Rotherham,,AH,HOME,0.5,2.025,43,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,League Two,Accrington ST,Crewe,,OU,UNDER,2.5,2.025,43,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,League Two,Barnet,Rotherham,,AH,HOME,0.5,2.025,43,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,AWAY,-0.25,1.93,44,1-1,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,OU,UNDER,2.5,2,42,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
+2026-12-01,League Two,York,Shrewsbury,,OU,UNDER,3.5,1.775,44,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,OU,UNDER,2.5,2,42,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,50
+2026-12-01,League Two,York,Shrewsbury,,OU,UNDER,3.5,1.775,44,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Cheltenham,Rochdale,,OU,UNDER,3.5,2,45,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,50
+2026-12-01,League Two,Cheltenham,Rochdale,,AH,HOME,-0.25,1.91,45,0-2,oddsflow_active_trader,NOVA88,15,WON,13.65
+2026-12-01,League One,Huddersfield,Stevenage,,AH,HOME,0.5,1.75,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,League One,Huddersfield,Stevenage,,AH,HOME,0.5,1.75,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,League One,Huddersfield,Stevenage,,AH,HOME,0.5,1.75,45,1-0,oddsflow_beta,APIFOOTBALL,50,WON,37.5
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,HOME,1,1.925,45,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
+2026-12-01,World Cup - Women - Qualification Europe,Scotland W,Sweden W,,AH,AWAY,-1,1.7,49,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,35
+2026-12-01,World Cup - Women - Qualification Europe,Scotland W,Sweden W,,AH,AWAY,-1,1.7,49,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,35
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,AWAY,-1,1.98,45,3-1,oddsflow_handicap_sniper,NOVA88,17,LOST,-17
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,AWAY,-1,1.98,45,3-1,oddsflow_active_trader,NOVA88,19,LOST,-19
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,AWAY,-1,1.98,45,3-1,oddsflow_beta,NOVA88,20,LOST,-20
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,HOME,1,1.9,45,3-1,oddsflow_active_trader,APIFOOTBALL,50,WON,45
+2026-12-01,League One,Plymouth,Bromley,,OU,UNDER,3.5,2.075,45,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,HOME,1,1.9,45,3-1,oddsflow_beta,APIFOOTBALL,50,WON,45
+2026-12-01,League One,Plymouth,Bromley,,OU,UNDER,3.5,2.075,45,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Barnet,Rotherham,,AH,HOME,0.5,2.1,45,1-0,oddsflow_beta,APIFOOTBALL,50,WON,55
+2026-12-01,League One,Barnsley,Wycombe,,AH,HOME,0.75,2.5,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,League One,Barnsley,Wycombe,,AH,HOME,0.75,2.5,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,League One,Reading,Doncaster,,AH,AWAY,-0.75,2,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,50
+2026-12-01,League One,Reading,Doncaster,,AH,AWAY,-0.75,1.96,35,0-0,oddsflow_active_trader,NOVA88,15,WON,14.4
+2026-12-01,League One,Reading,Doncaster,,AH,AWAY,-0.75,2,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
+2026-12-01,League One,Reading,Doncaster,,AH,AWAY,-0.75,1.96,35,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,14.4
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,1X2,AWAY,0,1.727,74,1-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,KNVB Beker,AFC Amsterdam,Purmersteijn,,1X2,AWAY,0,1.727,74,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Barnsley,Wycombe,,AH,HOME,1,2.05,45,1-0,oddsflow_beta,APIFOOTBALL,50,VOID,0
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,AH,HOME,1.25,1.8,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,AH,HOME,1.25,1.8,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Huddersfield,Stevenage,,AH,AWAY,-0.5,2.04,45,1-0,oddsflow_beta,NOVA88,32,WON,33.28
+2026-12-01,League One,Huddersfield,Stevenage,,AH,AWAY,-0.5,2.04,45,1-0,oddsflow_active_trader,NOVA88,33,WON,34.32
+2026-12-01,League One,Huddersfield,Stevenage,,AH,AWAY,-0.5,2.04,45,1-0,oddsflow_handicap_sniper,NOVA88,28,WON,29.12
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0,1.95,35,1-0,oddsflow_beta,APIFOOTBALL,50,VOID,0
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0,1.95,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,League Two,Grimsby,Colchester,,1X2,AWAY,0,2.2,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0,1.95,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,League Two,Cheltenham,Rochdale,,AH,HOME,-0.25,1.94,45,0-2,oddsflow_handicap_sniper,NOVA88,15,WON,14.1
+2026-12-01,League Two,Grimsby,Colchester,,1X2,AWAY,0,2.2,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,1.25,1.75,36,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,AH,AWAY,-0.5,1.975,36,1-2,oddsflow_active_trader,APIFOOTBALL,52,LOST,-52
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,1.25,1.75,36,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,AH,AWAY,-0.5,1.975,36,1-2,oddsflow_handicap_sniper,APIFOOTBALL,51,LOST,-51
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,1.25,1.75,36,1-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,1,2,37,1-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Barnet,Rotherham,,AH,AWAY,-0.25,2.06,45,1-0,oddsflow_beta,NOVA88,15,LOST,-15
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,1,2.01,37,1-1,oddsflow_beta,NOVA88,15,LOST,-15
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,1,2,37,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,1,2,37,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Barnet,Rotherham,,AH,AWAY,-0.25,2.06,45,1-0,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,1,2.01,37,1-1,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,League Two,Barnet,Rotherham,,AH,AWAY,-0.25,2.06,45,1-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,1,2.01,37,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,AH,AWAY,0,1.775,37,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,League One,Bradford,Milton Keynes Dons,,1X2,DRAW,0,2.75,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,87.5
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,AH,AWAY,0,1.775,37,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-12-01,League One,Bradford,Milton Keynes Dons,,1X2,DRAW,0,2.67,45,1-1,oddsflow_handicap_sniper,NOVA88,15,WON,25.05
+2026-12-01,League One,Barnsley,Wycombe,,AH,AWAY,0,1.82,45,1-0,oddsflow_beta,NOVA88,15,WON,12.3
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,1X2,AWAY,0,1.5,38,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,25
+2026-12-01,League One,Barnsley,Wycombe,,AH,AWAY,0,1.82,45,1-0,oddsflow_active_trader,NOVA88,15,WON,12.3
+2026-12-01,League One,Barnsley,Wycombe,,AH,AWAY,0,1.82,45,1-0,oddsflow_handicap_sniper,NOVA88,15,WON,12.3
+2026-12-01,League One,Barnsley,Wycombe,,AH,AWAY,0.25,2.2,45,1-0,oddsflow_beta,NOVA88,15,WON,18
+2026-12-01,League One,Barnsley,Wycombe,,AH,AWAY,0.25,2.2,45,1-0,oddsflow_active_trader,NOVA88,15,WON,18
+2026-12-01,League One,Barnsley,Wycombe,,AH,AWAY,0.25,2.2,45,1-0,oddsflow_handicap_sniper,NOVA88,15,WON,18
+2026-12-01,League Two,Grimsby,Colchester,,OU,OVER,2.25,1.55,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,27.5
+2026-12-01,League Two,Grimsby,Colchester,,OU,OVER,2.25,1.55,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,27.5
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,AH,AWAY,-0.75,1.8,39,1-2,oddsflow_active_trader,APIFOOTBALL,63,HALF_LOST,-31.5
+2026-12-01,League Two,Grimsby,Colchester,,AH,AWAY,-1.25,2.675,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,AH,AWAY,0.25,2.3,39,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,65
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0.25,1.75,39,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.75
+2026-12-01,League Two,Grimsby,Colchester,,AH,AWAY,-1.25,2.675,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,AH,AWAY,-0.75,1.8,39,1-2,oddsflow_handicap_sniper,APIFOOTBALL,62,HALF_LOST,-31
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0.25,1.75,39,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,18.75
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,AH,AWAY,0.25,2.3,39,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,65
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0.25,1.75,39,1-0,oddsflow_beta,APIFOOTBALL,50,HALF_WON,18.75
+2026-12-01,League One,Barnsley,Wycombe,,OU,OVER,2.5,1.875,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,43.75
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,AWAY,0,2,44,1-0,oddsflow_active_trader,NOVA88,25,LOST,-25
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,AWAY,0,2,44,1-0,oddsflow_handicap_sniper,NOVA88,24,LOST,-24
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,AWAY,0,2,44,1-0,oddsflow_beta,NOVA88,25,LOST,-25
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,AH,AWAY,-0.25,1.825,44,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.25
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,AH,AWAY,-0.25,1.825,44,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,41.25
+2026-12-01,League One,Barnsley,Wycombe,,AH,HOME,1.25,1.7,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,17.5
+2026-12-01,League One,Reading,Doncaster,,AH,AWAY,-0.5,2.15,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,57.5
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,HOME,1,1.85,45,1-0,oddsflow_active_trader,APIFOOTBALL,100,WON,85
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,-0.25,2.75,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,League One,Reading,Doncaster,,AH,AWAY,-0.5,2.15,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,57.5
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,-0.25,2.75,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,HOME,1,1.85,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,85
+2026-12-01,League One,Barnsley,Wycombe,,AH,HOME,1.25,1.7,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,17.5
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,HOME,1,1.85,45,1-0,oddsflow_beta,APIFOOTBALL,100,WON,85
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,-0.25,2.75,45,1-0,oddsflow_beta,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,League Two,York,Shrewsbury,,AH,AWAY,-0.25,1.73,47,2-0,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,League Two,York,Shrewsbury,,AH,AWAY,-0.25,1.73,47,2-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,AH,AWAY,-0.25,1.825,35,0-2,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,20.63
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,AH,AWAY,-0.25,1.825,35,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,20.63
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,HOME,1.25,1.75,46,3-1,oddsflow_beta,APIFOOTBALL,50,WON,37.5
+2026-12-01,League Two,Barnet,Rotherham,,AH,AWAY,-0.5,1.79,47,1-0,oddsflow_beta,NOVA88,18,LOST,-18
+2026-12-01,League Two,Barnet,Rotherham,,AH,AWAY,-0.5,1.79,47,1-0,oddsflow_handicap_sniper,NOVA88,21,LOST,-21
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,HOME,1.25,1.75,46,3-1,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,HOME,1.25,1.75,46,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,League Two,Northampton,Fleetwood Town,,OU,OVER,0.75,1.525,47,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,13.12
+2026-12-01,League Two,Northampton,Fleetwood Town,,OU,OVER,0.75,1.525,47,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,13.12
+2026-12-01,League Two,Grimsby,Colchester,,OU,OVER,2.5,1.95,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,47.5
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,0.75,2.19,45,1-1,oddsflow_beta,NOVA88,17,LOST,-17
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,0.75,2.19,45,1-1,oddsflow_active_trader,NOVA88,16,LOST,-16
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,0.75,2.19,45,1-1,oddsflow_handicap_sniper,NOVA88,16,LOST,-16
+2026-12-01,Sammarinese Campionato,San Giovanni,Juvenes / Dogana,,AH,HOME,0.5,1.9,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,45
+2026-12-01,Sammarinese Campionato,San Giovanni,Juvenes / Dogana,,AH,HOME,0.5,1.9,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,AWAY,0.25,2.37,45,1-0,oddsflow_active_trader,NOVA88,21,LOST,-21
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,AWAY,0.25,2.37,45,1-0,oddsflow_handicap_sniper,NOVA88,22,LOST,-22
+2026-12-01,League Two,Barnet,Rotherham,,AH,AWAY,-0.5,1.78,50,1-0,oddsflow_active_trader,NOVA88,23,LOST,-23
+2026-12-01,League Two,Barnet,Rotherham,,AH,HOME,0.75,1.775,50,1-0,oddsflow_beta,APIFOOTBALL,50,WON,38.75
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,AH,AWAY,-0.5,1.775,39,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,League Two,Barnet,Rotherham,,AH,HOME,0.75,1.775,50,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,AH,AWAY,-0.5,1.775,39,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,HOME,0.75,2.6,51,3-1,oddsflow_active_trader,APIFOOTBALL,50,WON,80
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,HOME,0.75,2.6,51,3-1,oddsflow_beta,APIFOOTBALL,50,WON,80
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,AH,HOME,0.75,2.6,51,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
+2026-12-01,League Two,Cheltenham,Rochdale,,1X2,AWAY,0,1.571,52,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,28.55
+2026-12-01,League One,Plymouth,Bromley,,AH,AWAY,-0.5,1.94,53,2-0,oddsflow_handicap_sniper,NOVA88,43,WON,40.42
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,AWAY,-0.75,2.25,54,0-1,oddsflow_beta,APIFOOTBALL,50,WON,62.5
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,AWAY,-1,1.8,54,0-1,oddsflow_beta,APIFOOTBALL,50,WON,40
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,AWAY,-1,1.8,54,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,40
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,AWAY,-1,1.8,54,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,40
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,AWAY,-0.75,1.96,45,1-0,oddsflow_active_trader,NOVA88,15,WON,14.4
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,AWAY,0,2.6,54,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,AWAY,0,2.6,54,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,AH,HOME,0.5,1.775,55,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,League Two,Accrington ST,Crewe,,1X2,AWAY,0,1.571,55,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,28.55
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,AH,HOME,0.5,1.775,55,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-12-01,League Two,Accrington ST,Crewe,,1X2,AWAY,0,1.571,55,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,28.55
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,AWAY,-0.25,1.85,55,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,AH,HOME,0.25,2,45,1-2,oddsflow_active_trader,NOVA88,15,WON,15
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,AWAY,-0.75,2.425,57,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,71.25
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,AWAY,-0.75,2.425,57,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,71.25
+2026-12-01,League Two,Gillingham,Swindon Town,,OU,OVER,0.75,1.675,58,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,16.88
+2026-12-01,League One,Mansfield Town,Stockport County,,1X2,DRAW,0,2.25,59,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Northampton,Fleetwood Town,,AH,HOME,0,2.15,58,0-1,oddsflow_beta,NOVA88,28,VOID,0
+2026-12-01,League One,Huddersfield,Stevenage,,AH,HOME,0.75,1.75,60,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,Sammarinese Campionato,Murata,Fiorentino,,AH,HOME,1.25,2.25,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,62.5
+2026-12-01,League One,Huddersfield,Stevenage,,AH,HOME,0.75,1.75,60,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,League One,Huddersfield,Stevenage,,AH,HOME,0.75,1.75,60,1-0,oddsflow_beta,APIFOOTBALL,50,WON,37.5
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,AWAY,-0.75,1.98,45,1-0,oddsflow_beta,NOVA88,15,WON,14.7
+2026-12-01,Sammarinese Campionato,Murata,Fiorentino,,AH,HOME,1.25,2.25,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,62.5
+2026-12-01,League Two,Gillingham,Swindon Town,,AH,HOME,-0.25,2.35,61,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,67.5
+2026-12-01,Sammarinese Campionato,San Giovanni,Juvenes / Dogana,,OU,UNDER,1.5,1.775,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,OU,UNDER,5.5,2,59,3-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,OU,UNDER,5.5,2,60,3-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha BSC,,OU,UNDER,5.5,2,60,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,HOME,0.75,2.125,60,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,56.25
+2026-12-01,League Two,Cheltenham,Rochdale,,AH,AWAY,-1,2.35,60,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,67.5
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,HOME,1,1.7,61,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,35
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,0.75,2.15,46,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Cheltenham,Rochdale,,AH,AWAY,-1,2.35,60,1-2,oddsflow_active_trader,APIFOOTBALL,50,WON,67.5
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,0.75,2.15,46,1-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Oxford United,Sheffield Wednesday,,AH,HOME,1,1.7,61,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,35
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,0.75,2.15,46,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Mansfield Town,Stockport County,,1X2,DRAW,0,2.1,63,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Burton Albion,Wigan,,1X2,DRAW,0,1.952,63,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,47.6
+2026-12-01,League One,Burton Albion,Wigan,,AH,AWAY,0.25,2.675,63,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,League One,Huddersfield,Stevenage,,AH,AWAY,-0.25,2.01,64,1-0,oddsflow_beta,NOVA88,21,HALF_WON,10.6
+2026-12-01,League Two,Gillingham,Swindon Town,,1X2,DRAW,0,1.909,65,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Gillingham,Swindon Town,,1X2,DRAW,0,1.909,65,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Gillingham,Swindon Town,,AH,HOME,-0.25,2.5,65,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,75
+2026-12-01,League One,Burton Albion,Wigan,,1X2,DRAW,0,1.909,65,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,45.45
+2026-12-01,League One,Mansfield Town,Stockport County,,AH,AWAY,-0.75,2.2,66,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,60
+2026-12-01,League One,Mansfield Town,Stockport County,,AH,AWAY,-0.75,2.2,66,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,60
+2026-12-01,League One,Mansfield Town,Stockport County,,AH,AWAY,-1,1.7,66,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,35
+2026-12-01,League One,Mansfield Town,Stockport County,,AH,AWAY,-1,1.7,66,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,35
+2026-12-01,League One,Plymouth,Bromley,,AH,HOME,0.5,2.125,65,2-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Plymouth,Bromley,,AH,HOME,0.5,2.125,66,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Plymouth,Bromley,,AH,HOME,0.75,1.8,67,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,AH,AWAY,-0.75,1.875,45,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,43.75
+2026-12-01,League Two,Gillingham,Swindon Town,,OU,OVER,0.5,1.725,68,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,AH,AWAY,-0.75,1.875,45,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,43.75
+2026-12-01,League Two,Gillingham,Swindon Town,,OU,OVER,0.5,1.725,68,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
+2026-12-01,League One,Plymouth,Bromley,,AH,HOME,0.75,1.8,67,2-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,OU,UNDER,2.5,2.025,51,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,OU,UNDER,2.5,2.025,51,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-01,League One,Burton Albion,Wigan,,OU,OVER,0.5,1.775,68,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-12-01,League One,Burton Albion,Wigan,,OU,OVER,0.5,1.775,68,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,OU,UNDER,4.5,1.775,51,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,OU,UNDER,4.5,1.775,51,1-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Barnsley,Wycombe,,AH,AWAY,-1,2.1,66,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,AH,HOME,0.75,1.7,68,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,35
+2026-12-01,League One,Bradford,Milton Keynes Dons,,AH,AWAY,0,2.35,56,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,League One,Barnsley,Wycombe,,AH,AWAY,-1,2.1,67,1-2,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,League One,Bradford,Milton Keynes Dons,,AH,AWAY,0,2.35,56,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,AH,HOME,0.75,1.7,68,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,35
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,AH,HOME,0.75,1.9,68,2-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,AH,HOME,0.75,1.9,68,2-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,AH,HOME,0.75,1.9,68,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0.5,1.775,54,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,OU,UNDER,3.5,2.025,54,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0.5,1.775,54,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,OU,UNDER,3.5,2.025,54,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,AH,AWAY,-0.25,1.89,70,2-1,oddsflow_beta,NOVA88,15,WON,13.35
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,AH,AWAY,-0.25,1.89,70,2-1,oddsflow_active_trader,NOVA88,15,WON,13.35
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,AH,AWAY,-0.25,1.89,70,2-1,oddsflow_handicap_sniper,NOVA88,15,WON,13.35
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,HOME,0.75,2.5,54,1-0,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,150
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,HOME,0.75,2.5,54,1-0,oddsflow_beta,APIFOOTBALL,100,WON,150
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,HOME,0.75,2.5,54,1-0,oddsflow_active_trader,APIFOOTBALL,100,WON,150
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,AH,AWAY,-0.5,1.725,54,0-1,oddsflow_handicap_sniper,APIFOOTBALL,51,WON,36.98
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alaves,,AH,AWAY,-0.5,1.725,54,0-1,oddsflow_active_trader,APIFOOTBALL,53,WON,38.43
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,AH,AWAY,-0.25,1.975,71,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,48.75
+2026-12-01,League One,Burton Albion,Wigan,,AH,AWAY,-1,2.1,72,0-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,AH,AWAY,-0.25,1.975,71,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,48.75
+2026-12-01,League One,Burton Albion,Wigan,,AH,AWAY,-1,2.1,72,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,1X2,DRAW,0,1.909,71,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,AH,AWAY,-0.25,1.975,71,1-1,oddsflow_beta,APIFOOTBALL,50,WON,48.75
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,1X2,DRAW,0,1.909,71,1-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Gillingham,Swindon Town,,AH,AWAY,0,2.2,74,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Gillingham,Swindon Town,,AH,AWAY,0,2.25,74,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,OU,OVER,2.5,1.725,73,1-1,oddsflow_beta,APIFOOTBALL,50,WON,36.25
+2026-12-01,League One,Plymouth,Bromley,,AH,AWAY,-0.25,1.81,73,2-1,oddsflow_handicap_sniper,NOVA88,18,WON,14.58
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,OU,OVER,2.5,1.725,73,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
+2026-12-01,League One,Bradford,Milton Keynes Dons,,1X2,DRAW,0,2.1,61,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,55
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,OU,OVER,2.5,1.725,73,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-12-01,League One,Reading,Doncaster,,1X2,DRAW,0,2.5,60,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,,1X2,DRAW,0,1.833,74,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Oldham,Bristol Rovers,,1X2,DRAW,0,1.5,78,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,25
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,1X2,DRAW,0,2.53,61,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-12-01,League Two,Oldham,Bristol Rovers,,AH,AWAY,0,2.45,79,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,0.5,2.2,61,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,League Two,Oldham,Bristol Rovers,,AH,AWAY,0,2.45,79,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,Copa del Rey,Extremadura 1924,Real Betis,,AH,HOME,0.5,2.2,61,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,League One,Notts County,AFC Wimbledon,,AH,AWAY,0,2.2,77,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,League One,Notts County,AFC Wimbledon,,1X2,DRAW,0,1.571,77,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,28.55
+2026-12-01,League One,Notts County,AFC Wimbledon,,AH,AWAY,0,2.2,78,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,League One,Notts County,AFC Wimbledon,,AH,AWAY,0,2.61,78,1-1,oddsflow_handicap_sniper,NOVA88,29,VOID,0
+2026-12-01,League One,Notts County,AFC Wimbledon,,1X2,DRAW,0,1.571,78,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,28.55
+2026-12-01,Sammarinese Campionato,San Giovanni,Juvenes / Dogana,,AH,HOME,0.25,2.05,50,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.25
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,AH,AWAY,-0.25,1.71,79,1-0,oddsflow_handicap_sniper,NOVA88,24,HALF_WON,8.52
+2026-12-01,Sammarinese Campionato,San Giovanni,Juvenes / Dogana,,AH,HOME,0.25,2.05,50,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,26.25
+2026-12-01,Scottish Championship,Dunfermline,Arbroath,,AH,AWAY,-0.25,1.71,79,1-0,oddsflow_active_trader,NOVA88,24,HALF_WON,8.52
+2026-12-01,Sammarinese Campionato,San Giovanni,Juvenes / Dogana,,1X2,DRAW,0,2.5,51,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,75
+2026-12-01,League Two,Grimsby,Colchester,,OU,OVER,1.5,1.825,74,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.25
+2026-12-01,League Two,Grimsby,Colchester,,OU,OVER,1.5,1.825,74,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,41.25
+2026-12-01,Sammarinese Campionato,San Giovanni,Juvenes / Dogana,,1X2,DRAW,0,2.5,51,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,75
+2026-12-01,Sammarinese Campionato,Murata,Fiorentino,,OU,UNDER,2.5,1.75,56,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,Sammarinese Campionato,Murata,Fiorentino,,OU,UNDER,2.5,1.75,57,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,AH,AWAY,-1,1.75,57,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,AH,AWAY,-1,1.75,57,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0.75,1.725,68,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0.75,1.725,68,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
+2026-12-01,Coppa Italia,Inter Milan,Genoa,,AH,HOME,0.75,1.75,69,1-0,oddsflow_beta,APIFOOTBALL,50,WON,37.5
+2026-12-01,Sammarinese Campionato,Murata,Fiorentino,,1X2,HOME,0,1.833,60,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,41.65
+2026-12-01,Sammarinese Campionato,Murata,Fiorentino,,1X2,HOME,0,1.833,60,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,41.65
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,OU,UNDER,3.5,1.75,63,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,OU,UNDER,3.5,1.75,63,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,AH,AWAY,-1.25,1.7,63,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,35
+2026-12-01,Sammarinese Campionato,Faetano,Folgore,,AH,AWAY,-1.25,1.7,63,0-2,oddsflow_active_trader,APIFOOTBALL,50,WON,35
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,1X2,DRAW,0,1.571,79,3-3,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,28.55
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,1X2,DRAW,0,1.571,79,3-3,oddsflow_active_trader,APIFOOTBALL,50,WON,28.55
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,AH,HOME,0,2.675,80,3-3,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Copa del Rey,Europa Fc,Rayo Vallecano,,AH,HOME,0,2.675,80,3-3,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,HOME,0,2.22,82,1-0,oddsflow_handicap_sniper,NOVA88,15,WON,18.3
+2026-12-01,Premier League,Coventry City,Ipswich Town,,AH,HOME,0,2.22,82,1-0,oddsflow_beta,NOVA88,15,WON,18.3
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,AH,HOME,-0.25,2.22,37,0-0,oddsflow_active_trader,NOVA88,15,HALF_LOST,-7.5
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,AH,HOME,-0.25,2.22,37,0-0,oddsflow_handicap_sniper,NOVA88,15,HALF_LOST,-7.5
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,OU,OVER,1.5,1.875,43,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,OU,OVER,1.5,1.875,44,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,OU,OVER,1.25,1.625,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,OU,OVER,1.5,1.96,45,0-0,oddsflow_active_trader,NOVA88,46,LOST,-46
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,OU,OVER,1.25,1.625,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,OU,OVER,1.5,1.96,45,0-0,oddsflow_handicap_sniper,NOVA88,46,LOST,-46
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,AH,AWAY,0,2.33,45,0-0,oddsflow_active_trader,NOVA88,15,VOID,0
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,AH,AWAY,0,2.33,45,0-0,oddsflow_handicap_sniper,NOVA88,15,VOID,0
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,AH,AWAY,0,2.35,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,AH,AWAY,0,2.35,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,1X2,DRAW,0,2.2,62,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,60
+2026-12-01,Bolivian Primera División,Real Tomayapo,Guabirá,,1X2,DRAW,0,2.05,67,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
+2026-12-01,Colombian Primera A,Bucaramanga,Deportivo Cali,,AH,HOME,0.75,2.375,36,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,68.75
+2026-12-01,Colombian Primera A,Bucaramanga,Deportivo Cali,,AH,HOME,0.75,2.375,36,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,68.75
+2026-12-01,Colombian Primera A,Bucaramanga,Deportivo Cali,,AH,HOME,1,1.925,37,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
+2026-12-01,Colombian Primera A,Bucaramanga,Deportivo Cali,,AH,HOME,1,1.925,37,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,AH,HOME,-0.25,1.75,35,0-0,oddsflow_active_trader,NOVA88,21,LOST,-21
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,AH,HOME,-0.25,1.75,35,0-0,oddsflow_handicap_sniper,NOVA88,23,LOST,-23
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,1X2,HOME,0,2.07,35,0-0,oddsflow_handicap_sniper,NOVA88,18,LOST,-18
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,OU,OVER,1.75,1.94,36,0-0,oddsflow_active_trader,NOVA88,46,LOST,-46
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,OU,OVER,1.75,1.94,36,0-0,oddsflow_handicap_sniper,NOVA88,46,LOST,-46
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,AH,HOME,-0.5,2.09,38,0-0,oddsflow_active_trader,NOVA88,26,LOST,-26
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,OU,OVER,1.5,1.78,38,0-0,oddsflow_active_trader,NOVA88,50,LOST,-50
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,AH,HOME,-0.5,2.09,38,0-0,oddsflow_handicap_sniper,NOVA88,25,LOST,-25
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,OU,OVER,1.5,1.78,38,0-0,oddsflow_handicap_sniper,NOVA88,50,LOST,-50
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,1X2,HOME,0,2.35,45,0-0,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,OU,OVER,2.25,1.95,54,0-1,oddsflow_handicap_sniper,NOVA88,46,LOST,-46
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,OU,OVER,2.25,1.98,54,0-1,oddsflow_active_trader,NOVA88,47,LOST,-47
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,OU,OVER,2,1.95,62,0-1,oddsflow_handicap_sniper,NOVA88,46,LOST,-46
+2026-12-01,Bolivian Primera División,Real Potosí,Universitario de Vinto,,OU,OVER,2,1.95,62,0-1,oddsflow_active_trader,NOVA88,46,LOST,-46
