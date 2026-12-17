@@ -67,18 +67,18 @@ is why the two reconcile; expect this file to sit slightly below it, because of
 the 7-day publication delay.
 
 <!--SNAPSHOT:START-->
-**Settled-predictions dataset (latest settled match: 2026-12-09):**
+**Settled-predictions dataset (latest settled match: 2026-12-10):**
 
 | Metric | Value |
 |--------|-------|
-| Settled bets | 150,423 |
-| Won / Lost | 58643 / 60769 |
-| Half-won / Half-lost | 10521 / 6183 |
-| Push / Void | 0 / 14307 |
-| Total staked | 12,285,891.07 units |
-| **Net profit/loss** | **+708,365 units** |
+| Settled bets | 150,800 |
+| Won / Lost | 58818 / 60923 |
+| Half-won / Half-lost | 10542 / 6197 |
+| Push / Void | 0 / 14320 |
+| Total staked | 12,304,990.37 units |
+| **Net profit/loss** | **+708,583 units** |
 | **ROI** | **+5.8%** |
-| Matches / Competitions | 14447 / 216 |
+| Matches / Competitions | 14488 / 216 |
 
 *One row per model × source: the same decision taken by two engines, or placed
 at two brokers, is more than one row — `model_key` and `source` are published so
