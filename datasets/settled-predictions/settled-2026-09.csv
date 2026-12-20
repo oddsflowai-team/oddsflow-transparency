@@ -32188,6 +32188,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Tweede Divisie,Kloetinge,ROHDA Raalte,,AH,AWAY,-0.25,1.825,74,2-2,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,20.63
 2026-09-26,Tweede Divisie,Kloetinge,ROHDA Raalte,,1X2,DRAW,0,1.952,74,2-2,oddsflow_active_trader,APIFOOTBALL,50,WON,47.6
 2026-09-26,Tweede Divisie,Kozakken Boys,Koninklijke HFC,,AH,AWAY,-0.25,2.05,64,1-1,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,26.25
+2026-09-26,National League,Scunthorpe,Hartlepool,,1X2,DRAW,0,3.05,36,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-09-26,League Two,Fleetwood Town,Rochdale,,AH,HOME,-0.5,2.05,37,1-2,oddsflow_beta,APIFOOTBALL,50,LOST,-50
 2026-09-26,Tweede Divisie,Kozakken Boys,Koninklijke HFC,,AH,AWAY,-0.25,2.05,64,1-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,26.25
 2026-09-26,Tweede Divisie,Kozakken Boys,Koninklijke HFC,,AH,AWAY,-0.25,2.05,64,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.25
@@ -32280,6 +32281,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,League One,Cambridge United,AFC Wimbledon,,AH,AWAY,-0.5,2.03,45,0-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-09-26,Damallsvenskan,Norrköping W,Häcken W,,OU,UNDER,3.5,2,45,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-26,Damallsvenskan,Norrköping W,Häcken W,,OU,UNDER,3.5,2,45,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-26,National League,Scunthorpe,Hartlepool,,AH,AWAY,-0.25,1.99,45,1-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-09-26,League One,Wycombe,Reading,,AH,HOME,0,2.3,45,0-0,oddsflow_beta,APIFOOTBALL,50,VOID,0
 2026-09-26,Welsh Premier League,Trefelin,The New Saints,,AH,HOME,1,2.025,59,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-09-26,Welsh Premier League,Colwyn Bay,Haverfordwest County AFC,,AH,AWAY,-0.25,2.025,61,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -32291,6 +32293,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Northern Ireland Premiership,Glentoran,Carrick Rangers,,AH,AWAY,0,2.425,45,2-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-09-26,Northern Ireland Premiership,Glentoran,Carrick Rangers,,AH,AWAY,0,2.425,45,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-09-26,Northern Ireland Premiership,Glentoran,Carrick Rangers,,AH,AWAY,0,2.425,45,2-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
+2026-09-26,National League,Scunthorpe,Hartlepool,,AH,AWAY,-0.25,2,45,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-09-26,Northern Ireland Premiership,Limavady United,Cliftonville FC,,AH,AWAY,0.5,2.2,45,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,Northern Ireland Premiership,Limavady United,Cliftonville FC,,AH,AWAY,0.5,2.2,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-26,Welsh Premier League,Colwyn Bay,Haverfordwest County AFC,,AH,AWAY,-0.25,2.05,62,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -32361,8 +32364,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,League Two,Cheltenham,Chesterfield,,1X2,HOME,0,1.98,51,2-1,oddsflow_beta,NOVA88,25,WON,24.5
 2026-09-26,League One,Stockport County,Peterborough,,AH,AWAY,-0.75,1.85,52,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,42.5
 2026-09-26,League Two,Fleetwood Town,Rochdale,,1X2,AWAY,0,1.615,54,1-2,oddsflow_beta,APIFOOTBALL,50,WON,30.75
-2026-09-26,League One,Stockport County,Peterborough,,AH,AWAY,-0.75,1.85,52,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
 2026-09-26,League Two,Swindon Town,Accrington ST,,AH,HOME,0,1.925,51,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-09-26,League One,Stockport County,Peterborough,,AH,AWAY,-0.75,1.85,52,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
 2026-09-26,League Two,Swindon Town,Accrington ST,,1X2,DRAW,0,2.6,51,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
 2026-09-26,League One,Stockport County,Peterborough,,AH,AWAY,-0.5,2.05,52,1-0,oddsflow_active_trader,NOVA88,22,WON,23.1
 2026-09-26,Northern Ireland Premiership,Glentoran,Carrick Rangers,,OU,UNDER,3.5,1.75,53,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
@@ -32393,6 +32396,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,League Two,Shrewsbury,Colchester,,AH,AWAY,0,2.35,52,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-09-26,League Two,Shrewsbury,Colchester,,AH,AWAY,0,2.35,52,1-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-26,League Two,Shrewsbury,Colchester,,AH,AWAY,0,2.35,52,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-09-26,National League,Scunthorpe,Hartlepool,,AH,AWAY,0,2.1,49,3-1,oddsflow_handicap_sniper,NOVA88,21,LOST,-21
+2026-09-26,National League,Scunthorpe,Hartlepool,,AH,AWAY,0,2.1,49,3-1,oddsflow_active_trader,NOVA88,18,LOST,-18
 2026-09-26,League One,Plymouth,Burton Albion,,AH,AWAY,-0.5,1.85,56,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
 2026-09-26,League One,Plymouth,Burton Albion,,AH,AWAY,-0.5,1.85,56,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
 2026-09-26,League One,Plymouth,Burton Albion,,AH,AWAY,-0.5,1.86,56,0-0,oddsflow_handicap_sniper,NOVA88,18,WON,15.48
@@ -32508,7 +32513,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,National League,Wealdstone,Gateshead,,AH,AWAY,-0.25,2.01,35,2-0,oddsflow_handicap_sniper,NOVA88,24,LOST,-24
 2026-09-26,Segunda División,Granada CF,FC Andorra,,AH,AWAY,-0.5,2.025,21,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
 2026-09-26,Club Friendlies,Bohemians,Bohemians 1905,,1X2,HOME,0,4.75,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-26,National League,Scunthorpe,Hartlepool,,1X2,DRAW,0,3.05,36,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-09-26,Spanish Tercera División RFEF - Group 15,Beti Onak,San Juan,,1X2,DRAW,0,2.625,39,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,81.25
 2026-09-26,Ykkönen,VJS,KPV-j,,AH,AWAY,-1.25,1.9,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-26,Ykkönen,VJS,KPV-j,,AH,AWAY,-1.25,1.9,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -32540,8 +32544,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Friendlies,Hungary U19,Bulgaria U19,,1X2,DRAW,0,2.75,44,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,87.5
 2026-09-26,National League,Solihull Moors,Boreham Wood,,AH,HOME,0.25,2.06,45,0-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-09-26,National League,Solihull Moors,Boreham Wood,,AH,HOME,0.25,2.06,45,0-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
-2026-09-26,National League,Scunthorpe,Hartlepool,,AH,AWAY,-0.25,1.99,45,1-1,oddsflow_active_trader,NOVA88,15,LOST,-15
-2026-09-26,National League,Scunthorpe,Hartlepool,,AH,AWAY,-0.25,2,45,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-09-26,Spanish Primera División RFEF - Group 1,Cultural Leonesa,CD Coria,,AH,AWAY,-0.5,1.95,17,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,47.5
 2026-09-26,Eerste Divisie,Heracles,Vitesse,,AH,AWAY,-0.5,2.2,18,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,Segunda División,Granada CF,FC Andorra,,OU,UNDER,3.5,2.025,36,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -32627,8 +32629,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Ykkönen,VJS,KPV-j,,AH,AWAY,-0.75,2.075,56,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-26,Uruguayan Primera División - Apertura,Progreso,Racing Montevideo,,1X2,DRAW,0,2.05,57,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-26,Uruguayan Primera División - Apertura,Progreso,Racing Montevideo,,1X2,DRAW,0,2.05,57,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-26,National League,Scunthorpe,Hartlepool,,AH,AWAY,0,2.1,49,3-1,oddsflow_handicap_sniper,NOVA88,21,LOST,-21
-2026-09-26,National League,Scunthorpe,Hartlepool,,AH,AWAY,0,2.1,49,3-1,oddsflow_active_trader,NOVA88,18,LOST,-18
 2026-09-26,Ettan Södra,Utsikten,Jonkopings Sodra,,AH,HOME,1,2.425,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,71.25
 2026-09-26,Spanish Tercera División RFEF - Group 15,Beti Onak,San Juan,,OU,OVER,2,2.025,58,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-26,Club Friendlies,Bohemians,Bohemians 1905,,OU,OVER,1,2.05,61,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
@@ -33184,14 +33184,18 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Eerste Divisie,FC Volendam,VVV Venlo,,AH,AWAY,0,2,12,2-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
 2026-09-26,Primera B Metropolitana,Brown DE Adrogue,Deportivo Camioneros,,AH,AWAY,0.25,2.28,12,1-0,oddsflow_core_strategy,NOVA88,26,LOST,-26
 2026-09-26,Eerste Divisie,FC Volendam,VVV Venlo,,AH,AWAY,0,2.06,12,2-0,oddsflow_core_strategy,NOVA88,15,WON,15.9
+2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,AWAY,0.5,2,15,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
 2026-09-26,Primera B Metropolitana,Brown DE Adrogue,Deportivo Camioneros,,AH,AWAY,0,1.8,14,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,Botola Pro,Difaa EL Jadida,CODM Meknès,,AH,HOME,0.75,1.775,11,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,Eerste Divisie,Roda,Waalwijk,,AH,AWAY,0.25,2.35,14,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,AWAY,0.75,2.35,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,67.5
 2026-09-26,Primera B Metropolitana,Arsenal Sarandi,Liniers,,AH,AWAY,-0.75,2.05,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,Primera B Metropolitana,Arsenal Sarandi,Liniers,,AH,AWAY,-0.75,2.05,16,0-0,oddsflow_core_strategy,NOVA88,23,LOST,-23
 2026-09-26,Botola Pro,Difaa EL Jadida,CODM Meknès,,AH,HOME,-0.25,2,13,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,Botola Pro,Difaa EL Jadida,CODM Meknès,,AH,HOME,-0.25,2.04,13,0-1,oddsflow_core_strategy,NOVA88,23,LOST,-23
 2026-09-26,Belgian First Amateur Division,Meux,Onhaye,,AH,AWAY,0,2.55,19,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,AWAY,0.25,1.75,20,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,37.5
+2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,AWAY,0.25,1.84,20,0-0,oddsflow_core_strategy,NOVA88,15,WON,12.6
 2026-09-26,Eerste Divisie,FC Volendam,VVV Venlo,,AH,HOME,0,1.9,21,2-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-26,Ecuadorian Serie B,9 de Octubre,San Antonio,,AH,AWAY,-1,1.85,20,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,Ecuadorian Serie B,9 de Octubre,San Antonio,,AH,AWAY,-1,1.78,20,1-0,oddsflow_core_strategy,NOVA88,50,LOST,-50
@@ -33316,11 +33320,15 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Eerste Divisie,FC Volendam,VVV Venlo,,OU,UNDER,5.5,2,55,3-1,oddsflow_beta,APIFOOTBALL,50,WON,50
 2026-09-26,Eerste Divisie,NAC Breda,FC Eindhoven,,OU,UNDER,2.5,2,52,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-26,Eerste Divisie,FC Volendam,VVV Venlo,,OU,UNDER,5.5,2,55,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
+2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,HOME,0,2.25,56,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,OU,OVER,2,2.025,56,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-26,Belgian First Amateur Division,Tubize,Union Saint-Gilloise II,,1X2,DRAW,0,2.375,55,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,68.75
 2026-09-26,Primera B Metropolitana,Argentino de Merlo,Villa San Carlos,,OU,OVER,0.75,2.025,57,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,25.62
 2026-09-26,Eerste Divisie,Emmen,FC OSS,,AH,AWAY,-0.25,2,60,1-0,oddsflow_beta,APIFOOTBALL,50,HALF_WON,25
 2026-09-26,Liga de Expansión MX,Cruz Azul Hidalgo,Leones Negros UDG,,1X2,DRAW,0,2.4,56,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-26,Liga de Expansión MX,Cruz Azul Hidalgo,Leones Negros UDG,,1X2,DRAW,0,2.4,56,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,HOME,0,2.075,59,0-2,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,HOME,0,2.15,59,0-2,oddsflow_active_trader,NOVA88,15,VOID,0
 2026-09-26,Primera B Metropolitana,Argentino de Merlo,Villa San Carlos,,OU,OVER,0.5,1.775,60,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-09-26,Primera B Metropolitana,Argentino de Merlo,Villa San Carlos,,OU,OVER,0.5,1.775,60,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
 2026-09-26,Primera B Metropolitana,Argentino de Merlo,Villa San Carlos,,1X2,DRAW,0,1.8,60,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -33372,12 +33380,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Primera B Metropolitana,Argentino de Merlo,Villa San Carlos,,AH,AWAY,0,2.05,82,0-1,oddsflow_core_strategy,APIFOOTBALL,35,VOID,0
 2026-09-26,Ecuadorian Serie B,9 de Octubre,San Antonio,,AH,AWAY,-1,2.025,77,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-09-26,Ecuadorian Serie B,9 de Octubre,San Antonio,,AH,AWAY,-1,2.025,77,2-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,AWAY,0,2.05,85,0-2,oddsflow_core_strategy,APIFOOTBALL,35,VOID,0
 2026-09-26,Liga de Expansión MX,Cruz Azul Hidalgo,Leones Negros UDG,,AH,HOME,0,2.5,83,1-1,oddsflow_core_strategy,APIFOOTBALL,35,LOST,-35
 2026-09-26,Liga de Expansión MX,Cruz Azul Hidalgo,Leones Negros UDG,,AH,HOME,0,2.61,83,1-1,oddsflow_core_strategy,NOVA88,29,LOST,-29
-2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,AWAY,0.5,2,15,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
-2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,AWAY,0.75,2.35,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,67.5
-2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,AWAY,0.25,1.75,20,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,37.5
-2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,AWAY,0.25,1.84,20,0-0,oddsflow_core_strategy,NOVA88,15,WON,12.6
 2026-09-26,Serie C - Girone A,Cittadella,Lecco,,AH,HOME,-0.5,1.9,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,45
 2026-09-26,Serie C - Girone A,Cittadella,Lecco,,AH,HOME,-0.5,1.91,10,0-0,oddsflow_core_strategy,NOVA88,15,WON,13.65
 2026-09-26,Serie C - Girone C,Cavese,Savoia,,AH,HOME,-0.25,2,13,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
@@ -33427,10 +33432,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Primera B Metropolitana,Deportivo Armenio,Deportivo Merlo,,AH,AWAY,-0.25,2,42,1-0,oddsflow_handicap_sniper,NOVA88,20,HALF_WON,10
 2026-09-26,Primera B Metropolitana,Deportivo Armenio,Deportivo Merlo,,AH,AWAY,-0.25,1.95,42,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,23.75
 2026-09-26,Primera B Metropolitana,Deportivo Armenio,Deportivo Merlo,,AH,AWAY,-0.25,2,42,1-0,oddsflow_active_trader,NOVA88,20,HALF_WON,10
-2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,HOME,0,2.25,56,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,OU,OVER,2,2.025,56,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
-2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,HOME,0,2.075,59,0-2,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
-2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,HOME,0,2.15,59,0-2,oddsflow_active_trader,NOVA88,15,VOID,0
 2026-09-26,Serie C - Girone B,Sambenedettese,Campobasso FC,,1X2,DRAW,0,4,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-26,Serie C - Girone B,Sambenedettese,Campobasso FC,,1X2,AWAY,0,1.5,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,25
 2026-09-26,French National 1,Fleury 91,Aubagne,,AH,AWAY,-0.25,2.15,30,1-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,57.5
@@ -33612,7 +33613,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Primera Nacional,CA Estudiantes,San Miguel,,1X2,DRAW,0,2.74,49,0-0,oddsflow_handicap_sniper,NOVA88,25,LOST,-25
 2026-09-26,Primera Nacional,CA Estudiantes,San Miguel,,1X2,DRAW,0,2.74,49,0-0,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-09-26,Primera Nacional,All Boys,Colon Santa Fe,,AH,AWAY,-0.25,1.7,41,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,17.5
-2026-09-26,Uruguayan Primera División - Apertura,Cerro Largo,Club Nacional,,AH,AWAY,0,2.05,85,0-2,oddsflow_core_strategy,APIFOOTBALL,35,VOID,0
 2026-09-26,Primera Nacional,All Boys,Colon Santa Fe,,AH,AWAY,-0.25,1.7,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,17.5
 2026-09-26,Primera Nacional,All Boys,Colon Santa Fe,,AH,AWAY,-0.25,1.7,41,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,17.5
 2026-09-26,Serie C - Girone B,Sambenedettese,Campobasso FC,,AH,AWAY,0,2.05,53,1-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
@@ -33998,6 +33998,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,USL Championship,Indy Eleven,Miami FC,,AH,HOME,-0.5,1.925,18,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,USL Championship,Indy Eleven,Miami FC,,AH,HOME,-0.75,1.85,19,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,USL Championship,Indy Eleven,Miami FC,,AH,HOME,-0.75,1.86,19,0-1,oddsflow_core_strategy,NOVA88,15,LOST,-15
+2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,AWAY,0,1.8,11,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-26,Primera Nacional,Deportivo Madryn,Central Norte,,OU,OVER,0.5,1.725,64,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-26,Primera Nacional,Deportivo Madryn,Central Norte,,OU,OVER,0.5,1.725,65,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-26,Copa Rio,Boavista SC,Nova Iguaçu,,AH,HOME,0,2.2,63,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,60
@@ -34038,15 +34039,23 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,NWSL Women,Washington Spirit W,Angel City W,,1X2,DRAW,0,2.25,58,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-26,Liga de Expansión MX,Venados FC,Monarcas,,AH,AWAY,0.25,2,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-26,NWSL Women,Washington Spirit W,Angel City W,,OU,OVER,1,2,61,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
+2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.43,38,1-0,oddsflow_active_trader,NOVA88,15,VOID,0
 2026-09-26,Friendlies,Canada,Chile,,AH,AWAY,-0.5,1.83,35,1-0,oddsflow_handicap_sniper,NOVA88,18,WON,14.94
 2026-09-26,Friendlies,Canada,Chile,,AH,AWAY,-0.5,1.83,35,1-0,oddsflow_beta,NOVA88,22,WON,18.26
 2026-09-26,Friendlies,Canada,Chile,,AH,AWAY,-0.5,1.83,35,1-0,oddsflow_active_trader,NOVA88,22,WON,18.26
+2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.35,40,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-09-26,Friendlies,Canada,Chile,,AH,AWAY,-0.5,1.775,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
+2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.45,40,1-0,oddsflow_handicap_sniper,NOVA88,15,VOID,0
 2026-09-26,Friendlies,Canada,Chile,,OU,UNDER,2.5,2.025,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
 2026-09-26,Friendlies,Canada,Chile,,AH,AWAY,-0.5,1.775,35,1-0,oddsflow_beta,APIFOOTBALL,50,WON,38.75
 2026-09-26,Friendlies,Canada,Chile,,OU,UNDER,2.5,2.025,35,1-0,oddsflow_beta,APIFOOTBALL,50,WON,51.25
+2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.35,40,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
+2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.45,40,1-0,oddsflow_core_strategy,NOVA88,15,VOID,0
+2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.35,40,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-09-26,Friendlies,Canada,Chile,,AH,AWAY,-0.5,1.775,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-09-26,Friendlies,Canada,Chile,,OU,UNDER,2.5,2.025,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-09-26,Colombian Primera A,Cucuta,Llaneros,,1X2,HOME,0,1.533,43,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,26.65
+2026-09-26,Colombian Primera A,Cucuta,Llaneros,,1X2,HOME,0,1.533,43,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,26.65
 2026-09-26,Brazilian Serie C,Inter De Limeira,Paysandu,,OU,OVER,2.75,2.025,69,2-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,Liga MX,Cruz Azul,Toluca,,AH,HOME,0,2.16,57,2-2,oddsflow_active_trader,NOVA88,15,VOID,0
 2026-09-26,Liga MX,Cruz Azul,Toluca,,AH,HOME,0,2.16,57,2-2,oddsflow_handicap_sniper,NOVA88,15,VOID,0
@@ -34084,17 +34093,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Canadian Premier League,Vancouver FC,Forge,,AH,HOME,0.75,2.25,79,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,62.5
 2026-09-26,USL Championship,Indy Eleven,Miami FC,,AH,AWAY,0,2.6,83,0-2,oddsflow_core_strategy,APIFOOTBALL,35,VOID,0
 2026-09-26,Canadian Premier League,Vancouver FC,Forge,,AH,HOME,0,2.05,79,1-1,oddsflow_core_strategy,APIFOOTBALL,35,VOID,0
-2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,AWAY,0,1.8,11,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-26,Major League Soccer,Atlanta United FC,New York City FC,,AH,HOME,-0.25,1.975,10,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,48.75
 2026-09-26,Major League Soccer,Atlanta United FC,New York City FC,,AH,HOME,-0.25,1.96,10,0-1,oddsflow_core_strategy,NOVA88,17,WON,16.32
-2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.43,38,1-0,oddsflow_active_trader,NOVA88,15,VOID,0
-2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.35,40,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
-2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.45,40,1-0,oddsflow_handicap_sniper,NOVA88,15,VOID,0
-2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.35,40,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
-2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.45,40,1-0,oddsflow_core_strategy,NOVA88,15,VOID,0
-2026-09-26,Colombian Primera A,Cucuta,Llaneros,,AH,HOME,0,2.35,40,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
-2026-09-26,Colombian Primera A,Cucuta,Llaneros,,1X2,HOME,0,1.533,43,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,26.65
-2026-09-26,Colombian Primera A,Cucuta,Llaneros,,1X2,HOME,0,1.533,43,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,26.65
 2026-09-26,Liga Panameña de Fútbol,Deportivo Universitario,UMECIT,,1X2,DRAW,0,2.4,44,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-26,Major League Soccer,Charlotte,Chicago Fire,,AH,HOME,-0.25,2.05,21,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-26,Major League Soccer,CF Montreal,FC Cincinnati,,AH,HOME,0,2.15,20,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,57.5
@@ -34106,8 +34106,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-26,Major League Soccer,Charlotte,Chicago Fire,,AH,HOME,0,1.9,35,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-09-26,Major League Soccer,Charlotte,Chicago Fire,,1X2,HOME,0,2.625,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-26,Major League Soccer,Charlotte,Chicago Fire,,AH,HOME,0,1.925,35,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
-2026-09-26,Major League Soccer,Charlotte,Chicago Fire,,AH,HOME,0,1.9,35,0-0,oddsflow_beta,NOVA88,15,LOST,-15
 2026-09-26,Major League Soccer,Charlotte,Chicago Fire,,1X2,HOME,0,2.625,35,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-09-26,Major League Soccer,Charlotte,Chicago Fire,,AH,HOME,0,1.9,35,0-0,oddsflow_beta,NOVA88,15,LOST,-15
 2026-09-26,Major League Soccer,Charlotte,Chicago Fire,,AH,HOME,0,1.925,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-26,Major League Soccer,Charlotte,Chicago Fire,,AH,HOME,0,1.9,35,0-0,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-09-26,Major League Soccer,CF Montreal,FC Cincinnati,,1X2,HOME,0,1.9,35,1-0,oddsflow_handicap_sniper,NOVA88,17,WON,15.3
@@ -34753,8 +34753,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Damallsvenskan,Brommapojkarna W,Malmö FF W,,AH,HOME,0.25,2.11,79,2-1,oddsflow_handicap_sniper,NOVA88,47,WON,52.17
 2026-09-27,FA WSL,Manchester United W,West Ham W,,AH,AWAY,-0.5,1.86,35,1-0,oddsflow_active_trader,NOVA88,15,WON,12.9
 2026-09-27,Damallsvenskan,Brommapojkarna W,Malmö FF W,,AH,HOME,0.25,2.15,79,2-1,oddsflow_core_strategy,APIFOOTBALL,35,WON,40.25
-2026-09-27,Ettan Norra,Arlanda,Enköping,,AH,AWAY,0,2.32,77,1-0,oddsflow_handicap_sniper,NOVA88,18,LOST,-18
 2026-09-27,Friendlies,China,New Zealand,,AH,HOME,-0.25,2.59,45,0-2,oddsflow_handicap_sniper,NOVA88,23,LOST,-23
+2026-09-27,Ettan Norra,Arlanda,Enköping,,AH,AWAY,0,2.32,77,1-0,oddsflow_handicap_sniper,NOVA88,18,LOST,-18
 2026-09-27,Ettan Norra,Arlanda,Enköping,,AH,AWAY,0,2.32,77,1-0,oddsflow_active_trader,NOVA88,19,LOST,-19
 2026-09-27,Friendlies,China,New Zealand,,AH,HOME,-0.25,2.59,45,0-2,oddsflow_active_trader,NOVA88,25,LOST,-25
 2026-09-27,Ettan Norra,Arlanda,Enköping,,AH,AWAY,0,2.375,78,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -34766,6 +34766,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Segunda División,Valladolid,Cordoba,,1X2,AWAY,0,1.727,37,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Segunda División,Valladolid,Cordoba,,1X2,AWAY,0,1.727,37,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Segunda División,Valladolid,Cordoba,,1X2,DRAW,0,2.875,40,1-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,AH,AWAY,-0.25,1.85,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,21.25
 2026-09-27,Segunda División,Valladolid,Cordoba,,1X2,DRAW,0,2.875,40,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Eerste Divisie,De Graafschap,Den Bosch,,AH,HOME,0,1.8,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,40
 2026-09-27,FA WSL,Manchester United W,West Ham W,,AH,AWAY,-0.25,2,43,1-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,25
@@ -34779,8 +34780,10 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Segunda División,Valladolid,Cordoba,,AH,AWAY,0,2.3,45,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,FA WSL,Manchester United W,West Ham W,,OU,OVER,2.5,2.025,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
 2026-09-27,FA WSL,Manchester United W,West Ham W,,OU,OVER,2.5,2.025,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,AH,HOME,0.75,1.825,33,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-09-27,Segunda División,Valladolid,Cordoba,,AH,AWAY,0,2.3,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Segunda División,Valladolid,Cordoba,,AH,AWAY,0,2.35,45,1-1,oddsflow_active_trader,NOVA88,15,LOST,-15
+2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,1X2,DRAW,0,3,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,100
 2026-09-27,Eerste Divisie,De Graafschap,Den Bosch,,AH,AWAY,-0.5,1.7,33,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,35
 2026-09-27,Eerste Divisie,De Graafschap,Den Bosch,,AH,AWAY,-0.5,1.71,33,1-0,oddsflow_core_strategy,NOVA88,23,WON,16.33
 2026-09-27,Eerste Divisie,De Graafschap,Den Bosch,,AH,AWAY,-0.25,1.9,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,22.5
@@ -34791,6 +34794,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Eerste Divisie,De Graafschap,Den Bosch,,AH,AWAY,-0.25,1.91,35,1-0,oddsflow_active_trader,NOVA88,20,HALF_WON,9.1
 2026-09-27,Segunda División,Valladolid,Cordoba,,AH,AWAY,0,2.3,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Club Friendlies,Shanghai Shenhua,Zenit,,AH,HOME,0.75,2.03,47,0-0,oddsflow_active_trader,NOVA88,15,WON,15.45
+2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,1X2,DRAW,0,3,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,100
 2026-09-27,FA WSL,Manchester United W,West Ham W,,AH,AWAY,-0.5,1.725,52,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
 2026-09-27,FA WSL,Manchester United W,West Ham W,,AH,AWAY,-0.5,1.75,52,1-0,oddsflow_handicap_sniper,NOVA88,21,WON,15.75
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,AH,AWAY,-1,1.98,35,0-0,oddsflow_active_trader,NOVA88,15,WON,14.7
@@ -34801,6 +34805,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,1X2,HOME,0,1.5,38,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,1X2,HOME,0,1.5,38,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,AH,AWAY,-1,1.9,38,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45
+2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,OU,UNDER,1.5,2,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,OU,UNDER,1.5,2,41,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Segunda División,Valladolid,Cordoba,,1X2,DRAW,0,2.5,50,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,OU,UNDER,1.5,2.025,40,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,OU,UNDER,1.5,2.025,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -34834,6 +34840,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Eerste Divisie,De Graafschap,Den Bosch,,AH,AWAY,0,2.1,49,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-27,Eerste Divisie,De Graafschap,Den Bosch,,AH,AWAY,0,2.1,49,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-09-27,Eerste Divisie,De Graafschap,Den Bosch,,AH,AWAY,0,2.1,49,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,AH,AWAY,0,2.15,52,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
+2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,AH,AWAY,0,2.15,52,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,AH,AWAY,0,2.15,52,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,AH,AWAY,-0.5,2,55,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,AH,AWAY,-0.5,2.03,55,1-0,oddsflow_handicap_sniper,NOVA88,29,WON,29.87
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,AH,AWAY,-0.5,2,55,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
@@ -34851,25 +34860,19 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,AH,AWAY,-0.25,1.96,77,1-1,oddsflow_core_strategy,NOVA88,42,HALF_WON,20.16
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,AH,AWAY,-0.25,1.975,78,1-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,24.38
 2026-09-27,Serie C - Girone A,Union Brescia,Dolomiti Bellunesi,,AH,AWAY,-0.25,1.96,78,1-1,oddsflow_active_trader,NOVA88,42,HALF_WON,20.16
-2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,AH,AWAY,-0.25,1.85,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,21.25
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-1,2,12,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-1.25,1.775,12,1-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,19.37
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-0.5,2.425,32,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,AH,HOME,0.75,1.825,33,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
-2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,1X2,DRAW,0,3,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,100
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-0.75,2.05,34,1-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-0.75,2.09,34,1-0,oddsflow_core_strategy,NOVA88,16,HALF_LOST,-8
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-0.75,2.05,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-0.75,2.09,35,1-0,oddsflow_handicap_sniper,NOVA88,17,HALF_LOST,-8.5
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-0.75,2.05,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-0.75,2.09,35,1-0,oddsflow_active_trader,NOVA88,16,HALF_LOST,-8
-2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,1X2,DRAW,0,3,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,100
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-0.5,2.35,38,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,AH,AWAY,-0.5,2.35,38,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,FA WSL,Liverpool W,Everton W,,AH,AWAY,-0.5,1.85,10,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Belgian First Amateur Division,Oud-Heverlee Leuven II,Lyra-Lierse Berlaar,,AH,HOME,-0.5,1.925,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,46.25
-2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,OU,UNDER,1.5,2,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,OU,UNDER,1.5,2,41,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,FA WSL,Birmingham City W,Crystal Palace W,,AH,AWAY,-0.5,1.875,12,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,43.75
 2026-09-27,UEFA Nations League,Lithuania,Azerbaijan,,AH,AWAY,0,1.95,14,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,47.5
 2026-09-27,UEFA Nations League,Lithuania,Azerbaijan,,AH,AWAY,0,2.01,14,1-0,oddsflow_core_strategy,NOVA88,26,WON,26.26
@@ -34929,9 +34932,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,FA WSL,Tottenham Hotspur W,Aston Villa W,,AH,AWAY,-0.5,2.35,43,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,FA WSL,Tottenham Hotspur W,Aston Villa W,,AH,AWAY,-0.5,2.35,44,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,FA WSL,Tottenham Hotspur W,Aston Villa W,,AH,AWAY,-0.5,2.35,44,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
-2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,AH,AWAY,0,2.15,52,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
-2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,AH,AWAY,0,2.15,52,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
-2026-09-27,Serie C - Girone B,Ostia Mare,Forli,,AH,AWAY,0,2.15,52,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-09-27,UEFA Nations League,Lithuania,Azerbaijan,,AH,AWAY,0,2.675,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-09-27,UEFA Nations League,Lithuania,Azerbaijan,,AH,AWAY,0,2.675,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-09-27,Serie C - Girone B,Ravenna,Gubbio,,OU,OVER,3,2,64,2-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
@@ -34950,10 +34950,10 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Ettan Norra,Gefle IF,Vasalund,,AH,AWAY,-0.5,1.875,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,43.75
 2026-09-27,Ettan Norra,Gefle IF,Vasalund,,AH,AWAY,-0.5,1.91,10,0-0,oddsflow_core_strategy,NOVA88,22,WON,20.02
 2026-09-27,Belgian First Amateur Division,Cercle Brugge II,Tienen,,OU,OVER,1,1.725,53,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
-2026-09-27,Primera División Femenina,Sevilla W,Eibar W,,AH,AWAY,-0.75,1.925,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,46.25
 2026-09-27,Spanish Primera División RFEF - Group 1,Mirandes,Unionistas de Salamanca,,AH,AWAY,-1,1.95,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
-2026-09-27,Ettan Norra,IF Karlstad,Karlberg,,AH,AWAY,-1,1.875,10,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,43.75
+2026-09-27,Primera División Femenina,Sevilla W,Eibar W,,AH,AWAY,-0.75,1.925,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,46.25
 2026-09-27,Taça de Portugal,Camacha,Florgrade,,AH,HOME,0,1.9,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-27,Ettan Norra,IF Karlstad,Karlberg,,AH,AWAY,-1,1.875,10,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,43.75
 2026-09-27,Spanish Primera División RFEF - Group 1,Mirandes,Unionistas de Salamanca,,AH,AWAY,-1,2.01,10,0-0,oddsflow_core_strategy,NOVA88,26,VOID,0
 2026-09-27,Primera División Femenina,Sevilla W,Eibar W,,AH,AWAY,-0.75,1.97,10,0-0,oddsflow_core_strategy,NOVA88,24,WON,23.28
 2026-09-27,Ettan Norra,IF Karlstad,Karlberg,,AH,AWAY,-1,1.82,10,1-0,oddsflow_core_strategy,NOVA88,32,WON,26.24
@@ -35376,11 +35376,13 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Segunda División,Eibar,Las Palmas,,AH,AWAY,0,2.5,78,3-1,oddsflow_beta,APIFOOTBALL,50,WON,75
 2026-09-27,Segunda División,Eibar,Las Palmas,,AH,AWAY,0,2.59,78,3-1,oddsflow_beta,NOVA88,27,WON,42.93
 2026-09-27,Spanish Primera División RFEF - Group 2,Teruel,Huesca,,OU,OVER,2,2.075,50,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.5,2.025,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,AH,HOME,-0.75,2.025,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,AH,HOME,-0.5,1.825,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,AH,HOME,-0.5,1.79,10,0-0,oddsflow_core_strategy,NOVA88,25,LOST,-25
 2026-09-27,Friendlies,Jordan,Syria,,1X2,DRAW,0,2.375,55,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,68.75
 2026-09-27,Friendlies,Jordan,Syria,,OU,OVER,3,2.05,57,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.75,1.775,15,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-27,Spanish Primera División RFEF - Group 2,Teruel,Huesca,,OU,OVER,1.5,1.75,62,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
 2026-09-27,Spanish Primera División RFEF - Group 2,Teruel,Huesca,,OU,OVER,1.5,1.75,62,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
 2026-09-27,Friendlies,Jordan,Syria,,AH,AWAY,-0.25,2.05,63,1-1,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,26.25
@@ -35408,6 +35410,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,OU,OVER,1,1.7,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,OU,OVER,1.25,2.11,35,0-0,oddsflow_handicap_sniper,NOVA88,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,OU,OVER,1.25,2.11,35,0-0,oddsflow_active_trader,NOVA88,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.5,1.85,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.5,1.85,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,AH,HOME,-0.5,2.2,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,AH,HOME,-0.5,2.2,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,1X2,HOME,0,2.17,35,0-0,oddsflow_handicap_sniper,NOVA88,19,LOST,-19
@@ -35419,24 +35423,43 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,1X2,HOME,0,2.25,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,1X2,HOME,0,2.2,35,0-0,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-09-27,Liga MX,Pumas UNAM,Atlético San Luis,,1X2,AWAY,0,1.99,44,0-1,oddsflow_handicap_sniper,NOVA88,15,WON,14.85
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,1,1.725,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,1,1.725,40,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
 2026-09-27,Liga MX,Pumas UNAM,Atlético San Luis,,AH,AWAY,-0.5,2.01,45,0-1,oddsflow_handicap_sniper,NOVA88,15,WON,15.15
 2026-09-27,Liga MX,Pumas UNAM,Atlético San Luis,,AH,AWAY,-0.5,2.01,45,0-1,oddsflow_active_trader,NOVA88,15,WON,15.15
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,OU,OVER,0.75,1.7,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,OU,OVER,1,2.15,45,0-0,oddsflow_active_trader,NOVA88,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,OU,OVER,0.75,1.7,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,OU,OVER,1,2.15,45,0-0,oddsflow_handicap_sniper,NOVA88,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.25,2.05,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.25,2.05,45,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.25,2.05,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,0.75,1.725,46,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,0.75,1.725,46,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,OU,OVER,1,2.05,50,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,2,2,50,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,1X2,AWAY,0,1.833,50,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,1X2,AWAY,0,1.833,50,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,AH,AWAY,0.25,2.675,52,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,AH,AWAY,0.25,2.675,52,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,AH,AWAY,0.25,2.675,52,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-27,Liga MX,Pumas UNAM,Atlético San Luis,,AH,AWAY,-0.25,1.98,54,1-1,oddsflow_active_trader,NOVA88,15,WON,14.7
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,1.75,1.7,53,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,35
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,1.75,1.7,53,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,35
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,OU,OVER,0.5,1.725,57,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,OU,OVER,0.5,1.725,57,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,OU,OVER,0.5,1.75,61,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-1.25,1.725,58,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-1.25,1.725,58,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,UNDER,2.5,2.025,58,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,UNDER,2.5,2.025,58,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-1.25,1.725,58,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,OU,OVER,0.5,1.75,61,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,OU,OVER,0.5,1.75,61,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,OU,OVER,0.75,2.09,61,0-0,oddsflow_handicap_sniper,NOVA88,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,OU,OVER,0.75,2.09,61,0-0,oddsflow_active_trader,NOVA88,50,LOST,-50
 2026-09-27,Primera B Metropolitana,Argentino Quilmes,Comunicaciones,,1X2,DRAW,0,1.727,62,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.35
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,1X2,DRAW,0,2,61,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,1X2,DRAW,0,2,61,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Liga MX,Pumas UNAM,Atlético San Luis,,AH,AWAY,-0.25,2.04,64,1-2,oddsflow_beta,NOVA88,15,HALF_WON,7.8
 2026-09-27,Liga MX,Pumas UNAM,Atlético San Luis,,1X2,AWAY,0,1.63,65,1-2,oddsflow_beta,NOVA88,15,WON,9.45
 2026-09-27,Liga MX,Pumas UNAM,Atlético San Luis,,AH,AWAY,-0.25,2.01,66,1-2,oddsflow_handicap_sniper,NOVA88,15,HALF_WON,7.57
@@ -35445,12 +35468,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,AH,AWAY,0,2.75,67,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,AH,AWAY,0,2.75,67,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-09-27,Primera B Metropolitana,Villa Dalmine,UAI Urquiza,,1X2,DRAW,0,1.615,70,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,30.75
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.5,2.025,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.75,1.775,15,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
+2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,0,2.6,82,2-1,oddsflow_core_strategy,APIFOOTBALL,35,VOID,0
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,AH,AWAY,-0.5,1.9,35,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,45
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,AH,AWAY,-0.5,1.9,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,45
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.5,1.85,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.5,1.85,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Serie C - Girone A,Albinoleffe,Alcione,,AH,HOME,-0.25,2.025,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-27,Primera Nacional,Defensores De Belgrano,Ferro Carril Oeste,,AH,HOME,0,2,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,AH,AWAY,-0.5,1.9,39,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45
@@ -35458,8 +35478,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Serie C - Girone B,Pescara,Spezia,,AH,AWAY,0,1.775,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-09-27,Spanish Primera División RFEF - Group 2,Real Madrid II,Alcorcon,,AH,AWAY,-1,1.825,11,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-09-27,Spanish Primera División RFEF - Group 2,Real Madrid II,Alcorcon,,AH,AWAY,0,1.975,13,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,48.75
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,1,1.725,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,1,1.725,40,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,AH,AWAY,-0.25,2.3,44,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,32.5
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,AH,AWAY,-0.25,2.3,44,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,32.5
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,AH,AWAY,-0.25,2.3,45,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,32.5
@@ -35470,9 +35488,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Serie C - Girone B,Pescara,Spezia,,AH,AWAY,0.25,2.05,18,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
 2026-09-27,Torneo Federal A,Olimpo Bahia Blanca,Gimnasia Chivilcoy,,AH,HOME,-0.5,1.775,15,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-09-27,Torneo Federal A,Olimpo Bahia Blanca,Gimnasia Chivilcoy,,AH,HOME,-0.75,2.025,15,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,25.62
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.25,2.05,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.25,2.05,45,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-0.25,2.05,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Spanish Primera División RFEF - Group 2,Real Madrid II,Alcorcon,,AH,AWAY,-0.25,1.7,25,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,35
 2026-09-27,UEFA Nations League,Norway,Portugal,,AH,AWAY,-0.25,1.825,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-09-27,UEFA Nations League,Norway,Portugal,,AH,AWAY,0,2.05,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
@@ -35496,9 +35511,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Primera Nacional,Los Andes,Deportivo Moron,,1X2,AWAY,0,1.5,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera Nacional,Los Andes,Deportivo Moron,,1X2,AWAY,0,1.5,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Colombian Primera B,Envigado,Depor FC,,AH,AWAY,-1.25,1.85,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,0.75,1.725,46,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
 2026-09-27,Spanish Primera División RFEF - Group 2,Real Madrid II,Alcorcon,,1X2,DRAW,0,2.75,40,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,0.75,1.725,46,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
 2026-09-27,Serie C - Girone B,Pescara,Spezia,,OU,UNDER,1.5,2,41,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Serie C - Girone B,Pescara,Spezia,,OU,UNDER,1.5,2,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Torneo Federal A,Defensores de Belgrano VR,Alvarado,,AH,HOME,0,1.875,36,1-2,oddsflow_active_trader,APIFOOTBALL,50,WON,43.75
@@ -35507,11 +35520,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Torneo Federal A,Defensores de Belgrano VR,Alvarado,,AH,HOME,0,1.92,37,1-2,oddsflow_handicap_sniper,NOVA88,15,WON,13.8
 2026-09-27,Colombian Primera B,Envigado,Depor FC,,AH,AWAY,-1,1.975,12,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,OU,OVER,1,2.05,55,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,2,2,50,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
 2026-09-27,Primera Nacional,Almagro,Nueva Chicago,,1X2,AWAY,0,1.727,38,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,36.35
 2026-09-27,Primera Nacional,Almagro,Nueva Chicago,,1X2,AWAY,0,1.727,38,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.35
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,1X2,AWAY,0,1.833,50,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,1X2,AWAY,0,1.833,50,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera Nacional,Los Andes,Deportivo Moron,,AH,AWAY,-0.25,1.9,41,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Torneo Federal A,Olimpo Bahia Blanca,Gimnasia Chivilcoy,,OU,OVER,0.75,1.8,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,40
 2026-09-27,Torneo Federal A,Olimpo Bahia Blanca,Gimnasia Chivilcoy,,OU,OVER,0.75,1.8,40,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,40
@@ -35521,8 +35531,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Primera Nacional,Patronato,San Martin S.J.,,AH,AWAY,0,1.875,10,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Serie C - Girone B,Pescara,Spezia,,1X2,DRAW,0,2.625,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,1X2,DRAW,0,2.1,58,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,55
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,1.75,1.7,53,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,35
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,OVER,1.75,1.7,53,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,35
 2026-09-27,Uruguayan Segunda División,Cerrito,La Luz,,AH,HOME,-0.25,2.075,15,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Spanish Primera División RFEF - Group 2,Real Madrid II,Alcorcon,,AH,HOME,0,1.8,45,1-2,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-27,Spanish Primera División RFEF - Group 2,Real Madrid II,Alcorcon,,AH,HOME,0,1.8,45,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
@@ -35538,20 +35546,13 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Torneo Federal A,Olimpo Bahia Blanca,Gimnasia Chivilcoy,,AH,HOME,-0.25,1.83,45,0-0,oddsflow_core_strategy,NOVA88,15,WON,12.45
 2026-09-27,UEFA Nations League,Norway,Portugal,,AH,AWAY,-0.25,2,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,25
 2026-09-27,UEFA Nations League,Norway,Portugal,,AH,AWAY,-0.25,2.06,36,0-1,oddsflow_active_trader,NOVA88,15,HALF_WON,7.95
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-1.25,1.725,58,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Torneo Federal A,Olimpo Bahia Blanca,Gimnasia Chivilcoy,,AH,HOME,-0.25,1.8,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,40
 2026-09-27,Torneo Federal A,Olimpo Bahia Blanca,Gimnasia Chivilcoy,,OU,OVER,0.5,1.725,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-1.25,1.725,58,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Torneo Federal A,Olimpo Bahia Blanca,Gimnasia Chivilcoy,,OU,OVER,0.5,1.725,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,UNDER,2.5,2.025,58,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,OU,UNDER,2.5,2.025,58,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,-1.25,1.725,58,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,OU,OVER,0.5,1.75,65,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,OU,OVER,0.5,1.75,65,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,OU,OVER,0.75,2.09,65,0-0,oddsflow_active_trader,NOVA88,50,LOST,-50
 2026-09-27,Uruguayan Primera División - Apertura,Juventud,Cerro,,OU,OVER,0.75,2.09,65,0-0,oddsflow_handicap_sniper,NOVA88,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,1X2,DRAW,0,2,61,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,1X2,DRAW,0,2,61,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-27,UEFA Nations League,Norway,Portugal,,AH,AWAY,-0.5,1.77,42,0-1,oddsflow_handicap_sniper,NOVA88,19,WON,14.63
 2026-09-27,UEFA Nations League,Norway,Portugal,,AH,AWAY,-0.5,1.77,42,0-1,oddsflow_active_trader,NOVA88,20,WON,15.4
 2026-09-27,Colombian Primera B,Envigado,Depor FC,,AH,AWAY,-0.75,2.4,27,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
@@ -35624,7 +35625,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-27,Primera Nacional,Defensores De Belgrano,Ferro Carril Oeste,,AH,AWAY,0,2.2,58,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-27,Primera Nacional,Defensores De Belgrano,Ferro Carril Oeste,,OU,OVER,1.75,2,58,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera Nacional,Atletico Mitre,San Telmo,,AH,AWAY,-0.5,1.9,44,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,45
-2026-09-27,Botola Pro,Maghreb Fès,CR Khemis Zemamra,,AH,AWAY,0,2.6,82,2-1,oddsflow_core_strategy,APIFOOTBALL,35,VOID,0
 2026-09-27,Serie C - Girone C,Foggia,Sorrento,,OU,OVER,1.75,2.025,63,1-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,25.62
 2026-09-27,Primera Nacional,Midland,Tristan Suarez,,AH,HOME,-0.25,2.05,15,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-27,Primera Nacional,Midland,Tristan Suarez,,AH,HOME,-0.25,2.11,15,0-0,oddsflow_core_strategy,NOVA88,15,LOST,-15
@@ -36093,13 +36093,26 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-0.75,2.075,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-0.75,2.2,36,0-0,oddsflow_handicap_sniper,NOVA88,15,HALF_LOST,-7.5
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-1,1.75,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,0,2.05,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-0.75,2.025,42,0-0,oddsflow_beta,APIFOOTBALL,50,HALF_LOST,-25
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-0.75,2.14,42,0-0,oddsflow_beta,NOVA88,20,HALF_LOST,-10
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.25,2.05,18,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-1,1.775,48,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-28,Friendlies,Japan,Venezuela,,1X2,AWAY,0,2.5,49,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-28,Friendlies,Japan,Venezuela,,1X2,AWAY,0,2.5,49,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,0,1.8,35,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,0,1.87,35,0-2,oddsflow_handicap_sniper,NOVA88,37,LOST,-37
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,0,1.8,35,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,0,1.87,35,0-2,oddsflow_active_trader,NOVA88,36,LOST,-36
 2026-09-28,Friendlies,Japan,Venezuela,,1X2,DRAW,0,2.75,50,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-28,Friendlies,Japan,Venezuela,,1X2,DRAW,0,2.6,50,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.25,2.25,35,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.25,2.25,35,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.5,2.675,37,0-2,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.5,2.675,37,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.5,2.675,37,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-28,Friendlies,South Korea,Uruguay,,OU,UNDER,3.5,1.75,43,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-28,Friendlies,South Korea,Uruguay,,OU,UNDER,3.5,1.75,43,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-28,Friendlies,Japan,Venezuela,,1X2,DRAW,0,2.3,62,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-0.5,1.875,63,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-0.5,1.875,63,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
@@ -36113,19 +36126,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-0.25,2.06,75,1-1,oddsflow_core_strategy,NOVA88,46,LOST,-46
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-0.25,2,75,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-28,Friendlies,Japan,Venezuela,,AH,AWAY,-0.25,2.06,75,1-1,oddsflow_active_trader,NOVA88,45,LOST,-45
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,0,2.05,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.25,2.05,18,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,0,1.8,35,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,0,1.87,35,0-2,oddsflow_handicap_sniper,NOVA88,37,LOST,-37
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,0,1.8,35,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,0,1.87,35,0-2,oddsflow_active_trader,NOVA88,36,LOST,-36
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.25,2.25,35,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.25,2.25,35,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.5,2.675,37,0-2,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.5,2.675,37,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,South Korea,Uruguay,,AH,HOME,-0.5,2.675,37,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,South Korea,Uruguay,,OU,UNDER,3.5,1.75,43,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,South Korea,Uruguay,,OU,UNDER,3.5,1.75,43,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-28,FIFA Asean Cup,Malaysia,Indonesia,,AH,HOME,1,1.775,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-09-28,FIFA Asean Cup,Malaysia,Indonesia,,AH,HOME,0.75,2,13,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
 2026-09-28,FIFA Asean Cup,Malaysia,Indonesia,,AH,HOME,0.5,1.95,17,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,47.5
@@ -36208,8 +36208,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-28,UEFA Nations League,Armenia,Montenegro,,AH,HOME,0.25,1.75,36,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-28,Friendlies,Slovakia U19,Poland U19,,1X2,DRAW,0,1.666,78,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-28,UEFA Nations League,Armenia,Montenegro,,1X2,DRAW,0,2.75,36,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-28,Friendlies,Slovakia U19,Poland U19,,1X2,DRAW,0,1.666,78,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-28,UEFA Nations League,Armenia,Montenegro,,AH,HOME,0.25,1.75,36,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-28,Friendlies,Slovakia U19,Poland U19,,1X2,DRAW,0,1.666,78,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-28,UEFA Nations League,Armenia,Montenegro,,1X2,DRAW,0,2.75,36,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-28,Africa Cup of Nations - Qualification,Equatorial Guinea,Sierra Leone,,AH,HOME,0,2.15,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-09-28,Friendlies,Slovakia U19,Poland U19,,AH,HOME,0,2.675,79,1-1,oddsflow_core_strategy,APIFOOTBALL,35,LOST,-35
@@ -37485,6 +37485,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-30,Belgian First Amateur Division,Zelzate,Knokke,,1X2,DRAW,0,2.375,63,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,68.75
 2026-09-30,National League,Tamworth,Sutton Utd,,AH,HOME,0,2.1,35,0-0,oddsflow_active_trader,NOVA88,15,WON,16.5
 2026-09-30,National League,Tamworth,Sutton Utd,,AH,HOME,0.25,1.76,35,0-0,oddsflow_active_trader,NOVA88,15,WON,11.4
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1,2.5,20,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-30,Belgian First Amateur Division,Merelbeke,Dessel Sport,,OU,OVER,1,2.025,64,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
 2026-09-30,UEFA Europa Cup - Women,Rangers W,Hammarby W,,OU,UNDER,3,1.85,65,0-2,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,AH,HOME,-0.75,1.975,20,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
@@ -37497,6 +37498,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-30,National League,Eastleigh,Southend,,AH,HOME,0.5,1.78,39,0-1,oddsflow_active_trader,NOVA88,24,WON,18.72
 2026-09-30,UEFA Europa Cup - Women,Sporting CP W,Brøndby W,,OU,OVER,2.5,1.75,39,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
 2026-09-30,UEFA Europa Cup - Women,Sporting CP W,Brøndby W,,OU,OVER,2.5,1.75,39,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.95,23,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.98,23,0-0,oddsflow_core_strategy,NOVA88,15,LOST,-15
 2026-09-30,UEFA Europa Cup - Women,Sporting CP W,Brøndby W,,AH,AWAY,0,2.3,39,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,65
 2026-09-30,UEFA Europa Cup - Women,Sporting CP W,Brøndby W,,AH,AWAY,0,2.3,39,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,65
 2026-09-30,Belgian First Amateur Division,RWDM,Rochefort,,1X2,DRAW,0,2.2,61,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,60
@@ -37526,22 +37529,53 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-30,Belgian First Amateur Division,Spouwen-Mopertingen,Heist,,AH,HOME,0.25,1.7,73,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,17.5
 2026-09-30,Belgian First Amateur Division,Spouwen-Mopertingen,Heist,,AH,HOME,0.25,1.75,74,3-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.75
 2026-09-30,Belgian First Amateur Division,RWDM,Rochefort,,OU,OVER,2.5,1.75,71,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.85,35,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.82,35,0-0,oddsflow_beta,NOVA88,18,LOST,-18
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.85,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.82,35,0-0,oddsflow_active_trader,NOVA88,16,LOST,-16
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.85,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.82,35,0-0,oddsflow_handicap_sniper,NOVA88,17,LOST,-17
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1,2.025,39,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1,2.09,39,0-0,oddsflow_active_trader,NOVA88,25,LOST,-25
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1,2.025,40,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1,2.025,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-30,Belgian First Amateur Division,Spouwen-Mopertingen,Heist,,AH,HOME,0,2.25,82,3-1,oddsflow_core_strategy,APIFOOTBALL,35,VOID,0
 2026-09-30,Belgian First Amateur Division,Harelbeke,Hoogstraten,,1X2,DRAW,0,2.625,56,2-2,oddsflow_active_trader,APIFOOTBALL,50,WON,81.25
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,1X2,HOME,0,1.909,42,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.5,2.75,43,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.5,2.75,44,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.5,2.75,44,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.5,2.75,44,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-30,Belgian First Amateur Division,Harelbeke,Hoogstraten,,OU,UNDER,6.5,1.75,58,2-3,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
 2026-09-30,Belgian First Amateur Division,Harelbeke,Hoogstraten,,OU,UNDER,6.5,1.75,58,2-3,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,1X2,HOME,0,2,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-30,National League,Tamworth,Sutton Utd,,AH,AWAY,0,1.82,54,2-0,oddsflow_active_trader,NOVA88,15,VOID,0
 2026-09-30,National League,Tamworth,Sutton Utd,,AH,AWAY,0,1.82,54,2-0,oddsflow_handicap_sniper,NOVA88,15,VOID,0
 2026-09-30,National League,Tamworth,Sutton Utd,,OU,OVER,3,1.95,59,2-0,oddsflow_active_trader,NOVA88,46,LOST,-46
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,1X2,DRAW,0,3.4,47,0-0,oddsflow_beta,NOVA88,15,LOST,-15
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,1X2,DRAW,0,3.5,49,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,1X2,DRAW,0,3.2,49,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-09-30,UEFA Europa Cup - Women,Sporting CP W,Brøndby W,,OU,OVER,4,2.075,65,2-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,OU,UNDER,1.5,2,51,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,OU,UNDER,1.5,2,52,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,AH,HOME,-0.25,1.89,52,0-0,oddsflow_active_trader,NOVA88,15,HALF_LOST,-7.5
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,AH,HOME,-0.25,1.89,52,0-0,oddsflow_handicap_sniper,NOVA88,15,HALF_LOST,-7.5
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,OU,UNDER,1.5,1.775,58,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,1X2,DRAW,0,3.1,58,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.075,58,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.1,58,0-0,oddsflow_handicap_sniper,NOVA88,38,LOST,-38
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.075,59,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.1,59,0-0,oddsflow_core_strategy,NOVA88,38,LOST,-38
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.075,59,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.075,59,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.1,59,0-0,oddsflow_active_trader,NOVA88,38,LOST,-38
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.1,59,0-0,oddsflow_beta,NOVA88,35,LOST,-35
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,1X2,DRAW,0,2.25,62,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,62.5
 2026-09-30,National League,Eastleigh,Southend,,AH,HOME,0,2.37,78,0-1,oddsflow_handicap_sniper,NOVA88,21,WON,28.77
 2026-09-30,National League,Eastleigh,Southend,,AH,HOME,0,2.37,78,0-1,oddsflow_active_trader,NOVA88,20,WON,27.4
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,1X2,DRAW,0,2.75,63,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,1X2,DRAW,0,2.25,63,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,62.5
+2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,OU,UNDER,1.25,1.75,65,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,AH,AWAY,-0.25,1.8,71,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,20
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,AH,AWAY,-0.25,1.775,72,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,19.37
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,AH,AWAY,-0.25,1.77,73,0-0,oddsflow_handicap_sniper,NOVA88,15,HALF_WON,5.78
@@ -37554,55 +37588,21 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,AH,HOME,0.5,2.05,75,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,OU,UNDER,1.5,2,75,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
 2026-09-30,UEFA Champions League Women,Lyon W,Chelsea W,,OU,UNDER,0.75,1.78,75,0-0,oddsflow_handicap_sniper,NOVA88,50,WON,39
-2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-1,1.95,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,47.5
-2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-1,1.92,10,0-0,oddsflow_core_strategy,NOVA88,40,WON,36.8
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1,2.5,20,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-1.25,2.05,22,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.95,23,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.98,23,0-0,oddsflow_core_strategy,NOVA88,15,LOST,-15
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.85,35,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.82,35,0-0,oddsflow_beta,NOVA88,18,LOST,-18
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.85,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.82,35,0-0,oddsflow_active_trader,NOVA88,16,LOST,-16
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.85,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1.25,1.82,35,0-0,oddsflow_handicap_sniper,NOVA88,17,LOST,-17
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1,2.025,39,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1,2.09,39,0-0,oddsflow_active_trader,NOVA88,25,LOST,-25
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1,2.025,40,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,1,2.025,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.5,2.75,43,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.5,2.75,44,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.5,2.75,44,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.5,2.75,44,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-0.5,1.925,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
-2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-0.5,1.925,45,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,46.25
-2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-0.5,1.925,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,1X2,DRAW,0,3.4,47,0-0,oddsflow_beta,NOVA88,15,LOST,-15
-2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,AWAY,-0.5,1.9,50,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,AWAY,-0.5,1.9,50,2-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,AWAY,-0.5,1.9,50,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,1X2,DRAW,0,3.5,49,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,1X2,DRAW,0,3.2,49,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,OU,UNDER,1.5,2,51,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,OU,UNDER,1.5,2,52,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-30,Peruvian Primera División,Cienciano,Club Deportivo Los Chankas,,AH,HOME,-1.25,1.9,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,OU,UNDER,1.5,1.775,58,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,1X2,DRAW,0,3.1,58,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.075,58,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.1,58,0-0,oddsflow_handicap_sniper,NOVA88,38,LOST,-38
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.075,59,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.1,59,0-0,oddsflow_core_strategy,NOVA88,38,LOST,-38
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.075,59,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.075,59,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.1,59,0-0,oddsflow_active_trader,NOVA88,38,LOST,-38
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.75,2.1,59,0-0,oddsflow_beta,NOVA88,35,LOST,-35
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,1X2,DRAW,0,2.75,63,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,OU,UNDER,1.25,1.75,65,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.25,2.1,76,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.25,2.1,76,0-1,oddsflow_core_strategy,APIFOOTBALL,35,LOST,-35
 2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.25,2.1,76,0-1,oddsflow_beta,APIFOOTBALL,50,LOST,-50
 2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.25,2.1,76,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-09-30,UEFA Champions League Women,SL Benfica W,Bayern Munich W,,AH,HOME,0.25,2.06,76,0-1,oddsflow_active_trader,NOVA88,46,LOST,-46
+2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-1,1.95,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,47.5
+2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-1,1.92,10,0-0,oddsflow_core_strategy,NOVA88,40,WON,36.8
+2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-1.25,2.05,22,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
+2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-0.5,1.925,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
+2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-0.5,1.925,45,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,46.25
+2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,HOME,-0.5,1.925,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
+2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,AWAY,-0.5,1.9,50,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,AWAY,-0.5,1.9,50,2-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,AWAY,-0.5,1.9,50,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-09-30,Peruvian Primera División,Cienciano,Club Deportivo Los Chankas,,AH,HOME,-1.25,1.9,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,AWAY,-0.25,1.725,79,3-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,AWAY,-0.25,1.71,79,3-1,oddsflow_handicap_sniper,NOVA88,25,LOST,-25
 2026-09-30,UEFA Europa Cup - Women,Torreense W,Metalist 1925 W,,AH,AWAY,-0.25,1.725,79,3-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
