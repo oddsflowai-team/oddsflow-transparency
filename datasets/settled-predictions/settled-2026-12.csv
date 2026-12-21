@@ -12571,3 +12571,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-13,Eredivisie,Ajax,Cambuur,,AH,AWAY,-1.75,1.97,0,0-0,oddsflow_prematch_edge,NOVA88,10,WON,9.7
 2026-12-13,Serie A,Napoli,AC Milan,,AH,AWAY,-0.25,1.96,0,0-0,oddsflow_prematch_edge,NOVA88,10,HALF_WON,4.8
 2026-12-13,Primeira Liga,FC Porto,Estrela,,AH,AWAY,-2,1.98,0,0-0,oddsflow_prematch_edge,NOVA88,10,WON,9.8
+2026-12-14,Süper Lig,Gaziantep FK,Besiktas,,OU,UNDER,3,2.01,0,0-0,oddsflow_prematch_edge,NOVA88,10,LOST,-10
+2026-12-14,Premier League,Hull City,Tottenham Hotspur,,AH,HOME,0.5,1.97,0,0-0,oddsflow_prematch_edge,NOVA88,10,WON,9.7
+2026-12-14,Primeira Liga,Benfica,SC Braga,,AH,AWAY,-1.25,2.11,0,0-0,oddsflow_prematch_edge,NOVA88,10,HALF_WON,5.55
