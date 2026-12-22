@@ -1413,6 +1413,14 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-02,Scottish Premiership,Falkirk,Motherwell,,AH,HOME,0.25,1.75,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.75
 2026-12-02,KNVB Beker,FC Eindhoven,Quick Boys,,AH,HOME,0.75,2.6,56,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,80
 2026-12-02,Scottish Premiership,Falkirk,Motherwell,,AH,HOME,0.25,1.77,35,0-0,oddsflow_active_trader,NOVA88,23,HALF_WON,8.86
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,0.25,2.05,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,0.25,2.09,35,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,16.35
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,1X2,AWAY,0,2.4,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,70
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,1X2,AWAY,0,2.42,35,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,21.3
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,0.25,2.05,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,0.25,2.09,35,0-0,oddsflow_active_trader,NOVA88,15,WON,16.35
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,1X2,AWAY,0,2.4,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,70
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,1X2,AWAY,0,2.42,35,0-0,oddsflow_active_trader,NOVA88,15,WON,21.3
 2026-12-02,Scottish Premiership,Falkirk,Motherwell,,OU,OVER,1.5,1.85,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
 2026-12-02,Scottish Premiership,Falkirk,Motherwell,,AH,HOME,0,2.2,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-12-02,Scottish Premiership,Falkirk,Motherwell,,OU,OVER,1.5,1.85,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
@@ -1427,6 +1435,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-02,Copa del Rey,Mirandes,Leganes,,AH,HOME,0,2.3,60,3-3,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-12-02,Copa del Rey,Mirandes,Leganes,,1X2,DRAW,0,2.1,60,3-3,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,55
 2026-12-02,Copa del Rey,Mirandes,Leganes,,1X2,DRAW,0,2.1,60,3-3,oddsflow_handicap_sniper,NOVA88,15,WON,16.5
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,OU,OVER,1.5,1.85,40,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,OU,OVER,1.5,1.85,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
 2026-12-02,Scottish Premiership,Falkirk,Motherwell,,AH,HOME,0.25,1.75,43,0-0,oddsflow_beta,APIFOOTBALL,50,HALF_WON,18.75
 2026-12-02,Scottish Premiership,Falkirk,Motherwell,,1X2,HOME,0,3.4,43,0-0,oddsflow_beta,APIFOOTBALL,50,LOST,-50
 2026-12-02,Scottish Premiership,Falkirk,Motherwell,,1X2,HOME,0,3.1,43,0-0,oddsflow_beta,NOVA88,15,LOST,-15
@@ -1452,6 +1462,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-02,Scottish Premiership,Heart of Midlothian,Aberdeen,,AH,AWAY,-0.5,2.08,45,3-1,oddsflow_active_trader,NOVA88,50,LOST,-50
 2026-12-02,Scottish Premiership,Heart of Midlothian,Aberdeen,,AH,AWAY,-0.5,2.08,45,3-1,oddsflow_handicap_sniper,NOVA88,48,LOST,-48
 2026-12-02,Premier League,Hull City,Nottingham Forest,,1X2,DRAW,0,2.33,52,1-1,oddsflow_handicap_sniper,NOVA88,15,WON,19.95
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,-1,1.85,50,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
+2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,-1,1.85,50,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
 2026-12-02,Premier League,Hull City,Nottingham Forest,,AH,HOME,0.25,1.95,56,1-1,oddsflow_beta,APIFOOTBALL,100,HALF_WON,47.5
 2026-12-02,Premier League,Hull City,Nottingham Forest,,AH,HOME,0.25,1.95,56,1-1,oddsflow_handicap_sniper,APIFOOTBALL,100,HALF_WON,47.5
 2026-12-02,Scottish Premiership,Heart of Midlothian,Aberdeen,,AH,HOME,1,2.675,49,3-1,oddsflow_active_trader,APIFOOTBALL,50,WON,83.75
@@ -1479,18 +1491,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-02,Bosnian Premijer Liga,Zrinjski,Borac Banja Luka,,1X2,DRAW,0,1.571,76,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,28.55
 2026-12-02,Premier League,Bournemouth,Brighton,,AH,AWAY,-0.25,1.86,0,0-0,oddsflow_prematch_edge,NOVA88,10,HALF_WON,4.3
 2026-12-02,Premier League,Brentford,Arsenal,,AH,HOME,0.5,1.91,0,0-0,oddsflow_prematch_edge,NOVA88,10,WON,9.1
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,0.25,2.05,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,0.25,2.09,35,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,16.35
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,1X2,AWAY,0,2.4,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,70
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,1X2,AWAY,0,2.42,35,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,21.3
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,0.25,2.05,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,0.25,2.09,35,0-0,oddsflow_active_trader,NOVA88,15,WON,16.35
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,1X2,AWAY,0,2.4,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,70
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,1X2,AWAY,0,2.42,35,0-0,oddsflow_active_trader,NOVA88,15,WON,21.3
 2026-12-02,La Liga,Barcelona,Atletico Madrid,,AH,AWAY,-1.25,2.12,0,0-0,oddsflow_prematch_edge,NOVA88,10,HALF_WON,5.6
 2026-12-02,DFB-Pokal,Eintracht Frankfurt,Borussia Dortmund,,AH,AWAY,0.5,2,39,1-0,oddsflow_beta,NOVA88,15,LOST,-15
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,OU,OVER,1.5,1.85,40,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,OU,OVER,1.5,1.85,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
 2026-12-02,DFB-Pokal,VfL Bochum,Augsburg,,AH,HOME,1.25,2.025,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-02,Scottish Premiership,Rangers,Dundee United,,AH,AWAY,-1,2.1,39,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-02,DFB-Pokal,VfL Bochum,Augsburg,,AH,HOME,1.25,2.025,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -1550,9 +1552,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-02,Sammarinese Campionato,Domagnano,San Marino Academy,,OU,UNDER,2.5,2,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,50
 2026-12-02,Sammarinese Campionato,Cailungo,Cosmos,,AH,AWAY,-0.25,1.775,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-02,Sammarinese Campionato,Cailungo,Cosmos,,AH,AWAY,-0.25,1.775,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,-1,1.85,50,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
 2026-12-02,Premier League,Newcastle United,Manchester United,,AH,HOME,1,2.05,36,1-0,oddsflow_active_trader,APIFOOTBALL,100,WON,105
-2026-12-02,Scottish Premiership,Kilmarnock,Hibernian,,AH,AWAY,-1,1.85,50,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
 2026-12-02,Premier League,Newcastle United,Manchester United,,AH,HOME,1,2.05,36,1-0,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,105
 2026-12-02,Polish Cup,Polonia Warszawa,Raków Częstochowa,,AH,AWAY,0.5,2.19,45,3-1,oddsflow_active_trader,NOVA88,19,WON,22.61
 2026-12-02,Sammarinese Campionato,Tre Fiori,Libertas,,AH,HOME,0.75,1.825,35,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,41.25
@@ -2049,6 +2049,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-03,Uzbekistan Super League,Navbahor,Kokand-1912,,AH,AWAY,-1,1.76,35,1-0,oddsflow_active_trader,NOVA88,15,WON,11.4
 2026-12-03,Uzbekistan Super League,Dinamo Samarqand,Surkhon,,AH,AWAY,-0.5,2.04,36,1-1,oddsflow_handicap_sniper,NOVA88,33,WON,34.32
 2026-12-03,Uzbekistan Super League,Navbahor,Kokand-1912,,AH,AWAY,-1,1.76,35,1-0,oddsflow_handicap_sniper,NOVA88,15,WON,11.4
+2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,AWAY,0.25,2.02,35,0-0,oddsflow_active_trader,NOVA88,15,WON,15.3
+2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,AWAY,0.25,2.04,36,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,15.6
 2026-12-03,Uzbekistan Super League,Navbahor,Kokand-1912,,AH,AWAY,-0.75,2.09,36,1-0,oddsflow_handicap_sniper,NOVA88,15,WON,16.35
 2026-12-03,Uzbekistan Super League,Navbahor,Kokand-1912,,AH,AWAY,-0.75,2.09,36,1-0,oddsflow_active_trader,NOVA88,15,WON,16.35
 2026-12-03,Uzbekistan Super League,Olmaliq,Andijan,,AH,AWAY,0,2.32,38,1-0,oddsflow_active_trader,NOVA88,34,LOST,-34
@@ -2062,10 +2064,14 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-03,Spanish Tercera División RFEF - Group 15,Avance Ezcabarte,Bidezarra,,1X2,DRAW,0,2.25,59,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-03,Spanish Tercera División RFEF - Group 15,Avance Ezcabarte,Bidezarra,,AH,AWAY,0,2.475,63,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-03,Spanish Tercera División RFEF - Group 15,Avance Ezcabarte,Bidezarra,,AH,AWAY,0,2.475,63,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,HOME,0,2.08,45,0-2,oddsflow_active_trader,NOVA88,15,VOID,0
 2026-12-03,Polish Cup,Górnik Łęczna,Wisla Plock,,OU,OVER,2,2,60,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
+2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,HOME,0,2.08,45,0-2,oddsflow_handicap_sniper,NOVA88,15,VOID,0
 2026-12-03,Uzbekistan Super League,Dinamo Samarqand,Surkhon,,AH,AWAY,-0.25,2.18,48,1-1,oddsflow_active_trader,NOVA88,23,HALF_WON,13.57
 2026-12-03,Uzbekistan Super League,Dinamo Samarqand,Surkhon,,AH,AWAY,-0.25,2.18,48,1-1,oddsflow_handicap_sniper,NOVA88,24,HALF_WON,14.16
 2026-12-03,Spanish Tercera División RFEF - Group 15,Avance Ezcabarte,Bidezarra,,OU,OVER,2.75,2.025,68,1-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
+2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,HOME,0.25,1.7,46,0-2,oddsflow_active_trader,NOVA88,15,HALF_WON,5.25
+2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,HOME,0.25,1.7,47,0-2,oddsflow_handicap_sniper,NOVA88,15,HALF_WON,5.25
 2026-12-03,Uzbekistan Super League,Lokomotiv,Buxoro,,AH,AWAY,-0.75,1.98,50,1-2,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-12-03,Uzbekistan Super League,Bunyodkor,Qizilqum,,AH,HOME,0,2.08,53,1-1,oddsflow_active_trader,NOVA88,15,LOST,-15
 2026-12-03,Uzbekistan Super League,Bunyodkor,Qizilqum,,AH,HOME,0,2.15,53,1-1,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
@@ -2082,12 +2088,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-03,Uzbekistan Super League,Navbahor,Kokand-1912,,AH,AWAY,-0.25,2.18,71,1-1,oddsflow_handicap_sniper,NOVA88,25,LOST,-25
 2026-12-03,Uzbekistan Super League,Lokomotiv,Buxoro,,AH,AWAY,-0.25,2.06,67,2-2,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-12-03,Uzbekistan Super League,Lokomotiv,Buxoro,,AH,AWAY,-0.25,2.12,67,2-2,oddsflow_active_trader,NOVA88,18,LOST,-18
-2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,AWAY,0.25,2.02,35,0-0,oddsflow_active_trader,NOVA88,15,WON,15.3
-2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,AWAY,0.25,2.04,36,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,15.6
-2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,HOME,0,2.08,45,0-2,oddsflow_active_trader,NOVA88,15,VOID,0
-2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,HOME,0,2.08,45,0-2,oddsflow_handicap_sniper,NOVA88,15,VOID,0
-2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,HOME,0.25,1.7,46,0-2,oddsflow_active_trader,NOVA88,15,HALF_WON,5.25
-2026-12-03,Uzbekistan Super League,Xorazm,Nasaf,,AH,HOME,0.25,1.7,47,0-2,oddsflow_handicap_sniper,NOVA88,15,HALF_WON,5.25
 2026-12-03,AFC Champions League Two,Phnom Penh Crown,Gangwon FC,,AH,HOME,1,1.9,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-03,AFC Champions League Two,Phnom Penh Crown,Gangwon FC,,AH,HOME,1.25,1.725,13,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-03,AFC Champions League Two,Kitchee,Kuching FA,,AH,AWAY,-0.25,1.975,23,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
@@ -2645,8 +2645,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-03,Coppa Italia,Juventus,Sassuolo,,AH,HOME,0.75,1.725,57,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
 2026-12-03,Coppa Italia,Juventus,Sassuolo,,AH,HOME,0.75,1.725,57,2-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,36.25
 2026-12-03,Copa del Rey,CD Coria,Malaga,,OU,OVER,2,2.025,61,0-1,oddsflow_core_strategy,APIFOOTBALL,500,VOID,0
-2026-12-03,Coppa Italia,Juventus,Sassuolo,,AH,HOME,0.75,1.725,57,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
 2026-12-03,Premier League,Tottenham Hotspur,Fulham,,AH,AWAY,-1,2.75,59,0-1,oddsflow_handicap_sniper,APIFOOTBALL,100,VOID,0
+2026-12-03,Coppa Italia,Juventus,Sassuolo,,AH,HOME,0.75,1.725,57,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
 2026-12-03,Premier League,Tottenham Hotspur,Fulham,,1X2,DRAW,0,2.2,61,1-1,oddsflow_active_trader,APIFOOTBALL,100,WON,120
 2026-12-03,Premier League,Tottenham Hotspur,Fulham,,1X2,DRAW,0,2.2,62,1-1,oddsflow_handicap_sniper,APIFOOTBALL,100,WON,120
 2026-12-03,Coppa Italia,Juventus,Sassuolo,,OU,OVER,4,2.05,63,2-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
@@ -3206,9 +3206,12 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-04,2. Bundesliga,Energie Cottbus,VfL Osnabrück,,AH,AWAY,0,1.95,45,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-04,Algerian Ligue 1,ES Setif,JS El Biar,,AH,AWAY,0,2.75,73,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-04,Algerian Ligue 1,ES Setif,JS El Biar,,AH,AWAY,0,2.75,73,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-04,Portuguese Segunda Liga,Leixoes,Feirense,,AH,AWAY,-1,2,20,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
 2026-12-04,Austrian 2. Liga,FC Liefering,SKU Amstetten,,AH,HOME,0.25,1.82,45,0-1,oddsflow_active_trader,NOVA88,18,HALF_WON,7.38
 2026-12-04,Austrian 2. Liga,FC Liefering,SKU Amstetten,,AH,HOME,0.25,1.82,45,0-1,oddsflow_handicap_sniper,NOVA88,20,HALF_WON,8.2
 2026-12-04,Ekstraklasa,Wieczysta Kraków,Korona Kielce,,OU,UNDER,4,1.85,65,2-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-12-04,Portuguese Segunda Liga,Leixoes,Feirense,,AH,AWAY,-0.75,2.05,23,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
+2026-12-04,Portuguese Segunda Liga,Leixoes,Feirense,,AH,AWAY,-0.75,2.08,23,0-0,oddsflow_core_strategy,NOVA88,15,WON,16.2
 2026-12-04,Eliteserien,Molde,Viking,,AH,AWAY,0.25,2,27,1-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
 2026-12-04,2. Bundesliga,Arminia Bielefeld,Dynamo Dresden,,AH,AWAY,-0.25,2.075,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,26.88
 2026-12-04,Austrian 2. Liga,FC Liefering,SKU Amstetten,,AH,HOME,0,2.16,45,0-1,oddsflow_handicap_sniper,NOVA88,17,VOID,0
@@ -3314,9 +3317,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-04,Liga I,Farul Constanta,FCSB,,AH,AWAY,-1,1.7,78,0-1,oddsflow_beta,APIFOOTBALL,50,WON,35
 2026-12-04,3. Liga,MSV Duisburg,Waldhof Mannheim,,AH,HOME,-0.5,1.9,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,45
 2026-12-04,3. Liga,MSV Duisburg,Waldhof Mannheim,,AH,HOME,-0.5,1.92,10,0-0,oddsflow_core_strategy,NOVA88,15,WON,13.8
-2026-12-04,Portuguese Segunda Liga,Leixoes,Feirense,,AH,AWAY,-1,2,20,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
-2026-12-04,Portuguese Segunda Liga,Leixoes,Feirense,,AH,AWAY,-0.75,2.05,23,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
-2026-12-04,Portuguese Segunda Liga,Leixoes,Feirense,,AH,AWAY,-0.75,2.08,23,0-0,oddsflow_core_strategy,NOVA88,15,WON,16.2
 2026-12-04,3. Liga,MSV Duisburg,Waldhof Mannheim,,AH,HOME,0.75,1.875,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,43.75
 2026-12-04,3. Liga,MSV Duisburg,Waldhof Mannheim,,AH,HOME,0.75,1.875,45,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,43.75
 2026-12-04,3. Liga,MSV Duisburg,Waldhof Mannheim,,AH,HOME,0.75,1.875,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,43.75
@@ -3722,12 +3722,13 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,J1 League,JEF United Chiba,Kashima Antlers,,AH,AWAY,-0.75,2,43,0-1,oddsflow_handicap_sniper,APIFOOTBALL,62,LOST,-62
 2026-12-05,J1 League,JEF United Chiba,Kashima Antlers,,AH,AWAY,-0.75,2,43,0-1,oddsflow_core_strategy,APIFOOTBALL,62,LOST,-62
 2026-12-05,J1 League,JEF United Chiba,Kashima Antlers,,AH,AWAY,0.5,2.41,45,1-1,oddsflow_active_trader,NOVA88,15,LOST,-15
-2026-12-05,K League 1,Gimcheon Sangmu FC,Pohang Steelers,,AH,AWAY,-0.25,1.825,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-05,K League 1,FC Anyang,Gwangju FC,,AH,HOME,-0.75,1.9,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,22.5
-2026-12-05,K League 1,Gimcheon Sangmu FC,Pohang Steelers,,AH,AWAY,-0.25,1.84,10,0-0,oddsflow_core_strategy,NOVA88,15,LOST,-15
 2026-12-05,J1 League,JEF United Chiba,Kashima Antlers,,AH,HOME,1.25,1.875,51,2-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,43.75
 2026-12-05,J1 League,JEF United Chiba,Kashima Antlers,,AH,HOME,1.25,1.875,51,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,43.75
 2026-12-05,J1 League,JEF United Chiba,Kashima Antlers,,AH,HOME,1.25,1.875,51,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,43.75
+2026-12-05,J1 League,JEF United Chiba,Kashima Antlers,,OU,OVER,4,2.025,65,2-1,oddsflow_core_strategy,APIFOOTBALL,500,WON,512.5
+2026-12-05,K League 1,Gimcheon Sangmu FC,Pohang Steelers,,AH,AWAY,-0.25,1.825,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-12-05,K League 1,FC Anyang,Gwangju FC,,AH,HOME,-0.75,1.9,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,22.5
+2026-12-05,K League 1,Gimcheon Sangmu FC,Pohang Steelers,,AH,AWAY,-0.25,1.84,10,0-0,oddsflow_core_strategy,NOVA88,15,LOST,-15
 2026-12-05,J2 League,Consadole Sapporo,Albirex Niigata,,AH,HOME,0,1.975,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,J3 League,Kitakyushu,Tochigi SC,,AH,AWAY,0,1.875,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,43.75
 2026-12-05,J2 League,Consadole Sapporo,Albirex Niigata,,AH,HOME,0,2,10,0-0,oddsflow_core_strategy,NOVA88,16,LOST,-16
@@ -3742,7 +3743,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,K League 1,FC Anyang,Gwangju FC,,AH,HOME,-0.5,1.775,22,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-12-05,J3 League,Matsumoto Yamaga,Kochi United,,AH,HOME,-0.25,1.825,19,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-12-05,K League 1,FC Anyang,Gwangju FC,,AH,HOME,-0.5,1.83,22,0-0,oddsflow_core_strategy,NOVA88,15,WON,12.45
-2026-12-05,J1 League,JEF United Chiba,Kashima Antlers,,OU,OVER,4,2.025,65,2-1,oddsflow_core_strategy,APIFOOTBALL,500,WON,512.5
 2026-12-05,J2 League,Tokushima Vortis,Jubilo Iwata,,AH,HOME,1,2.5,22,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,J3 League,FC Gifu,Biwako Shiga,,AH,AWAY,-0.75,1.975,25,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,48.75
 2026-12-05,J3 League,FC Gifu,Biwako Shiga,,AH,AWAY,-0.75,2.08,25,0-0,oddsflow_core_strategy,NOVA88,16,WON,17.28
@@ -4042,8 +4042,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Serie B,Mantova,Ascoli,,1X2,DRAW,0,2.3,57,2-2,oddsflow_beta,APIFOOTBALL,50,WON,65
 2026-12-05,Polish I Liga,Pogoń Grod. Mazowiecki,Odra Opole,,AH,HOME,1,2.2,45,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,French National 1,Thionville Lusitanos,Quevilly,,AH,AWAY,0,2.375,69,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-12-05,French National 1,Fleury 91,Bastia,,AH,AWAY,0,2.25,69,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,French National 1,Thionville Lusitanos,Quevilly,,AH,AWAY,0,2.375,69,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-12-05,French National 1,Fleury 91,Bastia,,AH,AWAY,0,2.25,69,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Indian Super League,Inter Kashi,ATK Mohun Bagan,,AH,HOME,0.75,1.925,58,1-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,46.25
 2026-12-05,Polish I Liga,Pogoń Grod. Mazowiecki,Odra Opole,,AH,HOME,1,2.2,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Indian Super League,Inter Kashi,ATK Mohun Bagan,,AH,HOME,0.75,1.925,58,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
@@ -4116,27 +4116,36 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Bundesliga,Augsburg,1. FC Köln,,AH,AWAY,0,2.375,45,0-0,oddsflow_core_strategy,APIFOOTBALL,60,LOST,-60
 2026-12-05,Bundesliga,Augsburg,1. FC Köln,,AH,AWAY,0,2.56,45,0-0,oddsflow_core_strategy,NOVA88,24,LOST,-24
 2026-12-05,Tweede Divisie,Barendrecht,ROHDA Raalte,,OU,UNDER,3.25,1.8,65,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,HOME,0,1.8,43,1-3,oddsflow_active_trader,NOVA88,36,LOST,-36
 2026-12-05,Czech Liga,Slovan Liberec,Zbrojovka Brno,,1X2,DRAW,0,1.727,70,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.35
 2026-12-05,Czech Liga,Slovan Liberec,Zbrojovka Brno,,1X2,DRAW,0,1.727,70,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.35
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,HOME,0,1.8,44,1-3,oddsflow_handicap_sniper,NOVA88,34,LOST,-34
 2026-12-05,Austrian 2. Liga,Austria Salzburg,Rapid Wien II,,AH,AWAY,-0.75,1.75,45,0-0,oddsflow_active_trader,NOVA88,20,WON,15
 2026-12-05,Bundesliga,RB Leipzig,Mainz 05,,AH,AWAY,0,2.75,45,1-1,oddsflow_core_strategy,APIFOOTBALL,60,WON,105
 2026-12-05,Tweede Divisie,Sparta Rotterdam II,Kloetinge,,AH,AWAY,-1,2.15,68,0-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-05,Bundesliga,RB Leipzig,Mainz 05,,AH,AWAY,0,2.75,45,1-1,oddsflow_active_trader,APIFOOTBALL,60,WON,105
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,OU,UNDER,5.5,2,45,1-3,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Tweede Divisie,Sparta Rotterdam II,Kloetinge,,AH,AWAY,-1,2.15,68,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,Tweede Divisie,Sparta Rotterdam II,Kloetinge,,OU,UNDER,2.25,1.75,68,0-1,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,18.75
 2026-12-05,Tweede Divisie,Sparta Rotterdam II,Kloetinge,,AH,AWAY,-1,2.15,68,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,OU,UNDER,5.5,2,45,1-3,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-05,Indian Super League,Inter Kashi,ATK Mohun Bagan,,AH,HOME,0.25,2.075,69,1-1,oddsflow_beta,APIFOOTBALL,50,HALF_WON,26.88
 2026-12-05,French National 1,Rouen,La Roche VF,,AH,AWAY,-1,2.425,77,1-2,oddsflow_active_trader,APIFOOTBALL,50,WON,71.25
 2026-12-05,French National 1,Rouen,La Roche VF,,AH,AWAY,-1,2.425,77,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,71.25
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-1,2.1,45,2-3,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,55
 2026-12-05,Tweede Divisie,Barendrecht,ROHDA Raalte,,AH,AWAY,-0.25,2.075,71,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-1,2.1,45,2-3,oddsflow_core_strategy,APIFOOTBALL,50,WON,55
 2026-12-05,Indian Super League,Inter Kashi,ATK Mohun Bagan,,AH,AWAY,-0.75,1.75,72,1-2,oddsflow_beta,APIFOOTBALL,82,HALF_LOST,-41
 2026-12-05,Tweede Divisie,Barendrecht,ROHDA Raalte,,AH,AWAY,-0.25,2.075,71,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Indian Super League,Inter Kashi,ATK Mohun Bagan,,AH,AWAY,-0.75,1.75,72,1-2,oddsflow_core_strategy,APIFOOTBALL,81,HALF_LOST,-40.5
 2026-12-05,Tweede Divisie,Barendrecht,ROHDA Raalte,,AH,AWAY,-0.25,2.075,71,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Indian Super League,Inter Kashi,ATK Mohun Bagan,,AH,AWAY,-0.75,1.75,72,1-2,oddsflow_active_trader,APIFOOTBALL,82,HALF_LOST,-41
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-1,2.1,45,2-3,oddsflow_active_trader,APIFOOTBALL,50,WON,55
 2026-12-05,Tweede Divisie,Barendrecht,ROHDA Raalte,,1X2,DRAW,0,2.25,71,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Czech Liga,Sigma Olomouc,Artis,,OU,UNDER,3.5,2.025,71,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,HOME,-0.25,2.18,45,2-3,oddsflow_handicap_sniper,NOVA88,17,LOST,-17
 2026-12-05,Czech Liga,Sigma Olomouc,Artis,,OU,UNDER,3.5,2.025,71,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,HOME,-0.25,2.18,45,2-3,oddsflow_active_trader,NOVA88,21,LOST,-21
 2026-12-05,French National 1,Rouen,La Roche VF,,AH,AWAY,0,2.52,80,1-2,oddsflow_handicap_sniper,NOVA88,25,WON,38
 2026-12-05,Slovak Super Liga,Zemplín Michalovce,Slovan Bratislava,,AH,HOME,0.75,1.98,46,0-1,oddsflow_active_trader,NOVA88,40,WON,39.2
 2026-12-05,Austrian 2. Liga,Wacker Innsbruck,WSPG Wels,,OU,UNDER,3.5,1.75,47,2-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -4199,14 +4208,17 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Bundesliga,RB Leipzig,Mainz 05,,1X2,DRAW,0,2.5,62,1-1,oddsflow_active_trader,APIFOOTBALL,60,LOST,-60
 2026-12-05,Bundesliga,SC Freiburg,Hoffenheim,,1X2,DRAW,0,2.3,62,1-1,oddsflow_beta,APIFOOTBALL,60,WON,78
 2026-12-05,Bundesliga,SC Freiburg,Hoffenheim,,AH,AWAY,0,2.675,63,1-1,oddsflow_active_trader,APIFOOTBALL,60,VOID,0
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-0.75,2.675,48,2-3,oddsflow_active_trader,APIFOOTBALL,50,WON,83.75
 2026-12-05,Bundesliga,Augsburg,1. FC Köln,,1X2,DRAW,0,2.2,64,0-0,oddsflow_active_trader,APIFOOTBALL,60,LOST,-60
 2026-12-05,Polish II Liga - East,Zawisza Bydgoszcz,Rekord Bielsko-Biała,,AH,AWAY,-1.25,2.05,65,1-2,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
 2026-12-05,Austrian 2. Liga,Austria Salzburg,Rapid Wien II,,1X2,DRAW,0,3.4,63,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Polish II Liga - East,Zawisza Bydgoszcz,Rekord Bielsko-Biała,,AH,AWAY,-1.25,2.05,65,1-2,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-0.75,2.675,48,2-3,oddsflow_core_strategy,APIFOOTBALL,50,WON,83.75
 2026-12-05,Polish II Liga - East,Zawisza Bydgoszcz,Rekord Bielsko-Biała,,OU,UNDER,4,2.1,65,1-2,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,Bundesliga,SC Freiburg,Hoffenheim,,AH,AWAY,0,2.675,63,1-1,oddsflow_beta,APIFOOTBALL,60,VOID,0
 2026-12-05,Bundesliga,SC Freiburg,Hoffenheim,,AH,AWAY,0,2.675,63,1-1,oddsflow_core_strategy,APIFOOTBALL,60,VOID,0
 2026-12-05,Bundesliga,Augsburg,1. FC Köln,,OU,OVER,1,2.025,64,0-0,oddsflow_core_strategy,APIFOOTBALL,500,WON,512.5
+2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-0.75,2.675,48,2-3,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,83.75
 2026-12-05,Bundesliga,SC Freiburg,Hoffenheim,,AH,AWAY,0,2.675,63,1-1,oddsflow_handicap_sniper,APIFOOTBALL,60,VOID,0
 2026-12-05,Bundesliga,SC Freiburg,Hoffenheim,,AH,AWAY,-0.25,1.825,64,1-1,oddsflow_core_strategy,APIFOOTBALL,60,HALF_WON,24.75
 2026-12-05,Bundesliga,SC Freiburg,Hoffenheim,,AH,AWAY,-0.25,1.84,64,1-1,oddsflow_core_strategy,NOVA88,15,HALF_WON,6.3
@@ -4276,24 +4288,15 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Championship,Stoke City,QPR,,AH,HOME,1,1.925,24,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,46.25
 2026-12-05,Scottish Premiership,Dundee,Falkirk,,AH,AWAY,0,2.05,24,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Scottish Premiership,Dundee,Falkirk,,AH,AWAY,0,2.1,24,0-0,oddsflow_core_strategy,NOVA88,15,LOST,-15
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,HOME,0,1.8,43,1-3,oddsflow_active_trader,NOVA88,36,LOST,-36
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,HOME,0,1.8,44,1-3,oddsflow_handicap_sniper,NOVA88,34,LOST,-34
 2026-12-05,Portuguese Liga Revelação U23,Torreense U23,Sporting CP U23,,AH,HOME,0,2.1,26,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,OU,UNDER,5.5,2,45,1-3,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Northern Ireland Premiership,Dungannon Swifts,Glentoran,,AH,HOME,0.75,1.95,25,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,47.5
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,OU,UNDER,5.5,2,45,1-3,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-05,Scottish League Two,Elgin City,Annan Athletic,,AH,AWAY,0,2.75,26,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Scottish League One,Airdrie United,Peterhead,,AH,AWAY,-0.25,1.875,27,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Scottish Premiership,Dundee,Falkirk,,AH,AWAY,-0.25,1.775,29,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Challenger Pro League,K. Lierse S.K.,Sporting Hasselt,,AH,AWAY,-0.5,1.925,29,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-1,2.1,45,2-3,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,55
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-1,2.1,45,2-3,oddsflow_core_strategy,APIFOOTBALL,50,WON,55
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-1,2.1,45,2-3,oddsflow_active_trader,APIFOOTBALL,50,WON,55
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,HOME,-0.25,2.18,45,2-3,oddsflow_handicap_sniper,NOVA88,17,LOST,-17
 2026-12-05,Championship,Charlton,Birmingham,,AH,AWAY,-0.75,1.95,32,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Serbian SuperLiga,Red Star Belgrade,Železničar Pančevo,,AH,HOME,1.25,1.775,27,2-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-12-05,Challenger Pro League,K. Lierse S.K.,Sporting Hasselt,,AH,AWAY,-0.75,1.775,30,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,HOME,-0.25,2.18,45,2-3,oddsflow_active_trader,NOVA88,21,LOST,-21
 2026-12-05,Northern Ireland Premiership,Carrick Rangers,Ballymena United,,AH,AWAY,-0.25,1.975,28,1-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,48.75
 2026-12-05,League Two,Tranmere,Salford City,,AH,HOME,1.25,1.725,33,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,36.25
 2026-12-05,Scottish Premiership,Aberdeen,Dundee United,,AH,HOME,0.75,2.25,32,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
@@ -4314,8 +4317,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Championship,Portsmouth,West Brom,,AH,AWAY,-1,2.125,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,56.25
 2026-12-05,Scottish Premiership,Aberdeen,Dundee United,,AH,HOME,1,1.95,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,League One,Peterborough,Oxford United,,AH,AWAY,-1,1.95,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
-2026-12-05,Scottish Premiership,Dundee,Falkirk,,AH,AWAY,0,2.15,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Portuguese Liga Revelação U23,Torreense U23,Sporting CP U23,,AH,HOME,0.25,1.775,35,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-05,Scottish Premiership,Dundee,Falkirk,,AH,AWAY,0,2.15,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Portuguese Liga Revelação U23,Torreense U23,Sporting CP U23,,AH,HOME,0.25,1.79,35,1-1,oddsflow_active_trader,NOVA88,20,LOST,-20
 2026-12-05,League One,Peterborough,Oxford United,,AH,AWAY,-1,1.95,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-12-05,Scottish Premiership,Aberdeen,Dundee United,,AH,HOME,1,1.95,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
@@ -4451,10 +4454,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Serbian SuperLiga,Red Star Belgrade,Železničar Pančevo,,OU,UNDER,3.5,2.025,45,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
 2026-12-05,Scottish League One,Ross County,East Fife,,AH,HOME,-0.25,1.775,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-12-05,Serbian SuperLiga,Red Star Belgrade,Železničar Pančevo,,AH,AWAY,-0.5,1.96,45,2-0,oddsflow_active_trader,NOVA88,29,LOST,-29
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-0.75,2.675,48,2-3,oddsflow_active_trader,APIFOOTBALL,50,WON,83.75
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-0.75,2.675,48,2-3,oddsflow_core_strategy,APIFOOTBALL,50,WON,83.75
 2026-12-05,Challenger Pro League,KRC Genk II,Francs Borains,,AH,AWAY,0,1.95,45,2-2,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
-2026-12-05,Saudi Pro League,Al Riyadh,Al-Hazm,,AH,AWAY,-0.75,2.675,48,2-3,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,83.75
 2026-12-05,Challenger Pro League,KRC Genk II,Francs Borains,,1X2,DRAW,0,2.875,45,2-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,93.75
 2026-12-05,Northern Ireland Premiership,Dungannon Swifts,Glentoran,,AH,HOME,1.25,1.725,45,1-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,18.13
 2026-12-05,Northern Ireland Premiership,Dungannon Swifts,Glentoran,,AH,HOME,1.25,1.725,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.13
@@ -4475,8 +4475,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Scottish Championship,Morton,Inverness CT,,AH,AWAY,-0.5,2.05,47,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
 2026-12-05,Scottish League Two,Forfar Athletic,Clyde,,OU,UNDER,5.5,2.025,47,1-3,oddsflow_active_trader,APIFOOTBALL,50,WON,51.25
 2026-12-05,Scottish Championship,Morton,Inverness CT,,AH,AWAY,-0.5,2.05,47,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
-2026-12-05,Scottish Premiership,Aberdeen,Dundee United,,AH,HOME,0.75,2.5,49,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-05,Scottish Premiership,Motherwell,Kilmarnock,,AH,AWAY,-1,2.5,49,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,75
+2026-12-05,Scottish Premiership,Aberdeen,Dundee United,,AH,HOME,0.75,2.5,49,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-05,Scottish League Two,Forfar Athletic,Clyde,,OU,UNDER,5.5,2,48,1-3,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
 2026-12-05,Scottish Championship,Morton,Inverness CT,,AH,AWAY,-0.25,2.5,49,0-1,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,37.5
 2026-12-05,Scottish League Two,Kelty Hearts,Spartans,,OU,OVER,1.5,2.025,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
@@ -5075,6 +5075,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Swiss Super League,FC Thun,FC Luzern,,AH,HOME,0.75,2.25,26,1-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-05,Algerian Ligue 1,ASO Chlef,Olympique Akbou,,AH,AWAY,0,2.375,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,68.75
 2026-12-05,Algerian Ligue 1,ASO Chlef,Olympique Akbou,,AH,AWAY,0,2.45,40,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,21.75
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,0.5,1.775,11,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-12-05,Challenge League,Stade Lausanne-Ouchy,FC Winterthur,,AH,HOME,0,1.825,25,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Slovak Super Liga,Žilina,Spartak Trnava,,AH,AWAY,-0.5,1.8,27,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,40
 2026-12-05,Russian Premier League,Akhmat,Lokomotiv,,AH,AWAY,-0.25,2.37,41,0-1,oddsflow_handicap_sniper,NOVA88,18,LOST,-18
@@ -5082,6 +5083,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Russian Premier League,Akhmat,Lokomotiv,,AH,AWAY,-0.25,2.37,42,0-1,oddsflow_active_trader,NOVA88,19,LOST,-19
 2026-12-05,Swiss Super League,FC Vaduz,Young Boys,,AH,AWAY,-0.25,1.775,28,0-1,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,19.37
 2026-12-05,CAF Champions League,Club Africain,Young Africans,,AH,HOME,1,1.775,73,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,0.25,2.1,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,27.5
 2026-12-05,Slovak Super Liga,Žilina,Spartak Trnava,,AH,AWAY,0,2.425,32,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,Czech Liga,Sparta Prague,Mlada Boleslav,,AH,HOME,-0.5,1.775,31,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Swiss Super League,FC Vaduz,Young Boys,,AH,AWAY,-0.5,1.8,32,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,40
@@ -5141,6 +5143,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Swiss Super League,FC Thun,FC Luzern,,OU,UNDER,5.5,2,42,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-05,Swiss Super League,FC Thun,FC Luzern,,1X2,HOME,0,1.666,42,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-05,Swiss Super League,FC Thun,FC Luzern,,AH,HOME,1.25,1.875,42,2-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,21.88
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,0,2.75,27,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,Swiss Super League,FC Thun,FC Luzern,,AH,HOME,1.25,1.875,42,2-1,oddsflow_core_strategy,APIFOOTBALL,51,HALF_WON,22.31
 2026-12-05,Swiss Super League,FC Thun,FC Luzern,,OU,UNDER,5.5,2,42,2-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Swiss Super League,FC Thun,FC Luzern,,1X2,HOME,0,1.666,42,2-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -5205,6 +5208,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Serie C - Girone C,Savoia,Barletta,,AH,HOME,0.75,2.425,59,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,71.25
 2026-12-05,Welsh Premier League,Ammanford AFC,Flint Town United,,AH,HOME,1,1.775,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-05,Welsh Premier League,Ammanford AFC,Flint Town United,,AH,HOME,1,1.775,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,0.25,2.05,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.25
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,0.25,2.05,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,26.25
 2026-12-05,Slovak Super Liga,Žilina,Spartak Trnava,,AH,AWAY,-0.25,1.92,45,1-0,oddsflow_active_trader,NOVA88,25,WON,23
 2026-12-05,Czech Liga,Sparta Prague,Mlada Boleslav,,AH,HOME,0.5,2.025,45,2-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Serie C - Girone B,Forli,Spezia,,AH,HOME,1.25,2.075,64,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,53.75
@@ -5230,6 +5235,11 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Serie C - Girone B,Forli,Spezia,,AH,HOME,0.25,1.97,70,1-0,oddsflow_active_trader,NOVA88,20,HALF_WON,9.7
 2026-12-05,Welsh Premier League,Airbus UK,Briton Ferry,,AH,AWAY,-0.25,2.05,39,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.25
 2026-12-05,Serie C - Girone B,Forli,Spezia,,AH,HOME,0.25,1.97,70,1-0,oddsflow_handicap_sniper,NOVA88,19,HALF_WON,9.22
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,1.25,1.725,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,1X2,DRAW,0,4.333,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,166.65
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,1.25,1.725,41,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,1X2,DRAW,0,4.333,41,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,166.65
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,1.25,1.725,41,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,36.25
 2026-12-05,Algerian Ligue 1,ASO Chlef,Olympique Akbou,,AH,AWAY,-0.25,1.775,52,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
 2026-12-05,Welsh Premier League,Airbus UK,Briton Ferry,,AH,AWAY,-1.25,1.75,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
 2026-12-05,Welsh Premier League,Airbus UK,Briton Ferry,,OU,UNDER,2.5,2.025,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
@@ -5317,9 +5327,13 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,World Cup - Women - Qualification Europe,South Africa W,Uzbekistan W,,AH,AWAY,-0.25,2.09,75,0-0,oddsflow_core_strategy,NOVA88,43,LOST,-43
 2026-12-05,World Cup - Women - Qualification Europe,South Africa W,Uzbekistan W,,AH,AWAY,-0.25,2.09,75,0-0,oddsflow_active_trader,NOVA88,41,LOST,-41
 2026-12-05,Welsh Premier League,Airbus UK,Briton Ferry,,AH,HOME,1,1.7,53,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,AWAY,-0.75,2.075,53,0-1,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-05,Welsh Premier League,Airbus UK,Briton Ferry,,AH,HOME,1,1.7,53,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,AWAY,-0.75,2.075,53,0-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-05,Czech Liga,Sparta Prague,Mlada Boleslav,,OU,OVER,4.5,1.775,74,2-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,AWAY,-1,1.8,56,0-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-05,World Cup - Women - Qualification Europe,South Africa W,Uzbekistan W,,AH,HOME,0.75,1.875,79,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,43.75
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,AWAY,-1,1.8,56,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,World Cup - Women - Qualification Europe,South Africa W,Uzbekistan W,,AH,HOME,0.75,1.875,79,1-0,oddsflow_core_strategy,APIFOOTBALL,35,WON,30.63
 2026-12-05,Welsh Premier League,Ammanford AFC,Flint Town United,,OU,UNDER,1,1.875,65,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,Swiss Super League,FC Thun,FC Luzern,,AH,AWAY,-1,1.925,77,2-3,oddsflow_beta,APIFOOTBALL,50,VOID,0
@@ -5327,6 +5341,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Eliteserien,Valerenga,Rosenborg,,AH,HOME,0.25,1.71,72,1-3,oddsflow_active_trader,NOVA88,15,WON,10.65
 2026-12-05,Swiss Super League,FC Thun,FC Luzern,,AH,AWAY,-1,2.05,78,2-3,oddsflow_core_strategy,APIFOOTBALL,51.1,VOID,0
 2026-12-05,Welsh Premier League,Ammanford AFC,Flint Town United,,1X2,DRAW,0,2.25,66,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,OU,OVER,2,2.025,58,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,Slovak Super Liga,Žilina,Spartak Trnava,,1X2,DRAW,0,1.571,80,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,28.55
 2026-12-05,Welsh Premier League,Airbus UK,Briton Ferry,,AH,AWAY,0,2.35,60,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-05,Belgian First Amateur Division,Roeselare Daisel,Cercle Brugge II,,AH,HOME,0.75,2,78,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,50
@@ -5338,14 +5353,11 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Welsh Premier League,Ammanford AFC,Flint Town United,,AH,AWAY,-0.75,1.95,76,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,47.5
 2026-12-05,Welsh Premier League,Ammanford AFC,Flint Town United,,AH,AWAY,-0.75,2.025,77,0-1,oddsflow_core_strategy,APIFOOTBALL,35,WON,35.88
 2026-12-05,La Liga,Villarreal,Real Sociedad,,OU,UNDER,3.25,2.02,0,0-0,oddsflow_prematch_edge,NOVA88,10,LOST,-10
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,0.5,1.775,11,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,0.25,2.1,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,27.5
 2026-12-05,Welsh Premier League,The New Saints,Penybont,,AH,HOME,-0.5,1.9,18,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,45
 2026-12-05,Eredivisie,Sparta Rotterdam,NEC Nijmegen,,AH,HOME,0.25,1.92,0,0-0,oddsflow_prematch_edge,NOVA88,10,LOST,-10
 2026-12-05,English FA Cup,Dover,Leicester,,AH,HOME,1.25,2.3,24,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Segunda División,FC Andorra,Oviedo,,AH,AWAY,-0.5,1.85,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Ligat Ha'al,Hapoel Haifa,Maccabi Haifa,,AH,HOME,0,2.6,11,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,0,2.75,27,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,Welsh Premier League,The New Saints,Penybont,,AH,HOME,-0.25,1.775,28,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-12-05,Ligat Ha'al,Hapoel Haifa,Maccabi Haifa,,AH,HOME,0.5,1.825,12,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,English FA Cup,Dover,Leicester,,AH,AWAY,0.5,2.025,29,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
@@ -5355,9 +5367,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Welsh Premier League,The New Saints,Penybont,,AH,HOME,0.75,1.925,35,2-0,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
 2026-12-05,Welsh Premier League,The New Saints,Penybont,,AH,HOME,0.75,1.925,35,2-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
 2026-12-05,English FA Cup,Dover,Leicester,,AH,AWAY,0.25,1.85,35,0-1,oddsflow_beta,APIFOOTBALL,50,WON,42.5
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,0.25,2.05,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,26.25
 2026-12-05,English FA Cup,Dover,Leicester,,AH,AWAY,0.25,1.85,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,42.5
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,0.25,2.05,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,26.25
 2026-12-05,English FA Cup,Dover,Leicester,,AH,AWAY,0.25,1.85,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
 2026-12-05,Scottish Premiership,St Mirren,Heart of Midlothian,,AH,HOME,0.5,2.2,19,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Primeira Liga,Santa Clara,FC Porto,,AH,HOME,1,2.03,0,0-0,oddsflow_prematch_edge,NOVA88,10,WON,10.3
@@ -5383,11 +5393,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Spanish Primera División RFEF - Group 1,Cultural Leonesa,Racing Ferrol,,AH,HOME,1,1.825,10,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-12-05,Spanish Primera División RFEF - Group 2,Sant Andreu,Algeciras,,AH,AWAY,-1,1.775,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Spanish Primera División RFEF - Group 2,Sant Andreu,Algeciras,,AH,AWAY,-1,1.75,10,0-0,oddsflow_core_strategy,NOVA88,15,LOST,-15
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,1.25,1.725,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,1X2,DRAW,0,4.333,41,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,166.65
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,1.25,1.725,41,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,1X2,DRAW,0,4.333,41,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,166.65
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,HOME,1.25,1.725,41,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,36.25
 2026-12-05,Spanish Primera División RFEF - Group 2,Sant Andreu,Algeciras,,AH,AWAY,-0.75,2.025,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Spanish Primera División RFEF - Group 2,Sant Andreu,Algeciras,,AH,AWAY,-0.75,2.05,10,0-0,oddsflow_core_strategy,NOVA88,20,LOST,-20
 2026-12-05,English FA Cup,Dover,Leicester,,AH,AWAY,-1,1.75,44,0-2,oddsflow_beta,APIFOOTBALL,82,WON,61.5
@@ -5459,13 +5464,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Scottish Premiership,St Mirren,Heart of Midlothian,,AH,HOME,0.25,2.16,45,0-1,oddsflow_beta,NOVA88,27,LOST,-27
 2026-12-05,Scottish Premiership,St Mirren,Heart of Midlothian,,AH,HOME,0.25,2.16,45,0-1,oddsflow_active_trader,NOVA88,24,LOST,-24
 2026-12-05,English FA Cup,Dover,Leicester,,OU,UNDER,3.5,2.025,57,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,AWAY,-0.75,2.075,53,0-1,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,AWAY,-0.75,2.075,53,0-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-05,Northern Ireland Premiership,Linfield,Larne,,AH,AWAY,-0.25,2.025,34,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,AWAY,-1,1.8,56,0-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-05,Premier League,Nottingham Forest,Brighton,,AH,HOME,0,2.25,48,0-0,oddsflow_active_trader,APIFOOTBALL,100,VOID,0
 2026-12-05,Premier League,Nottingham Forest,Brighton,,AH,HOME,0,2.25,48,0-0,oddsflow_handicap_sniper,APIFOOTBALL,100,VOID,0
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,AH,AWAY,-1,1.8,56,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,Premier League,Nottingham Forest,Brighton,,AH,HOME,0,2.25,48,0-0,oddsflow_core_strategy,APIFOOTBALL,100,VOID,0
 2026-12-05,Liga I,CFR Cluj,Rapid,,AH,AWAY,-0.75,2.075,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,53.75
 2026-12-05,Primeira Liga,Santa Clara,FC Porto,,AH,HOME,0.75,2.1,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,55
@@ -5473,7 +5474,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Primeira Liga,Santa Clara,FC Porto,,AH,HOME,0.75,2.1,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,55
 2026-12-05,Liga I,CFR Cluj,Rapid,,AH,AWAY,-0.75,2.075,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,53.75
 2026-12-05,Liga I,CFR Cluj,Rapid,,AH,AWAY,-1,1.775,36,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
-2026-12-05,Welsh Premier League,Barry Town,Colwyn Bay,,OU,OVER,2,2.025,58,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,Liga I,CFR Cluj,Rapid,,AH,AWAY,-1,1.775,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-12-05,Liga I,CFR Cluj,Rapid,,AH,AWAY,-1,1.775,36,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
 2026-12-05,NB I,Nyiregyhaza,MTK Budapest,,AH,AWAY,-1,1.75,24,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
@@ -5620,8 +5620,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Austrian Bundesliga,Rapid Vienna,LASK,,OU,UNDER,2,2.18,65,0-1,oddsflow_core_strategy,NOVA88,38,WON,44.84
 2026-12-05,Belgian First Amateur Division,Dessel Sport,Thes Sport,,OU,UNDER,4,2.05,65,1-2,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
 2026-12-05,Uruguayan Segunda División,Atenas,Colón,,AH,AWAY,-0.5,2,22,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-05,Bolivian Primera División,Universitario de Vinto,Oriente Petrolero,,AH,AWAY,-0.75,1.825,25,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-12-05,Serie B,Juve Stabia,Benevento,,AH,AWAY,-1,1.85,61,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-12-05,Bolivian Primera División,Universitario de Vinto,Oriente Petrolero,,AH,AWAY,-0.75,1.825,25,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-12-05,Serie B,Juve Stabia,Benevento,,AH,AWAY,-1,1.85,61,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-05,CAF Champions League,Maghreb Fès,Al Hilal Omdurman,,OU,OVER,4,1.775,45,2-1,oddsflow_beta,APIFOOTBALL,50,VOID,0
 2026-12-05,Ligue 2,Saint Etienne,Nancy,,AH,HOME,-0.5,2.025,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
@@ -5799,8 +5799,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Ligue 2,Saint Etienne,Nancy,,AH,HOME,0,1.85,56,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-05,Ligue 2,Saint Etienne,Nancy,,AH,HOME,0,1.85,56,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-12-05,Ligue 1,Lens,Le Havre,,AH,AWAY,-0.75,1.98,58,0-1,oddsflow_handicap_sniper,NOVA88,22,WON,21.56
-2026-12-05,World Cup - Women - Qualification Europe,Italy W,Finland W,,1X2,HOME,0,2,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,50
 2026-12-05,World Cup - Women - Qualification Europe,Italy W,Finland W,,1X2,HOME,0,2,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
+2026-12-05,World Cup - Women - Qualification Europe,Italy W,Finland W,,1X2,HOME,0,2,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,50
 2026-12-05,Ligue 1,Lens,Le Havre,,1X2,AWAY,0,2.21,60,0-1,oddsflow_active_trader,NOVA88,15,WON,18.15
 2026-12-05,Premier League,Brentford,Manchester City,,AH,HOME,0.25,1.73,45,0-1,oddsflow_active_trader,NOVA88,27,WON,19.71
 2026-12-05,Uruguayan Segunda División,Atenas,Colón,,OU,OVER,2.75,2,66,1-1,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,25
@@ -5847,7 +5847,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,World Cup - Women - Qualification Concacaf,USA W,Mexico W,,AH,AWAY,-1,2.05,56,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Ligue 2,Saint Etienne,Nancy,,1X2,DRAW,0,1.571,74,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,28.55
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,AH,HOME,0.5,1.825,14,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0,1.825,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,AH,HOME,0.5,1.87,14,0-0,oddsflow_core_strategy,NOVA88,32,WON,27.84
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0,1.85,16,0-0,oddsflow_core_strategy,NOVA88,15,WON,12.75
 2026-12-05,World Cup - Women - Qualification Concacaf,USA W,Mexico W,,1X2,DRAW,0,3,59,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Ligue 1,Monaco,Angers,,1X2,DRAW,0,1.952,75,1-1,oddsflow_handicap_sniper,APIFOOTBALL,100,LOST,-100
 2026-12-05,World Cup - Women - Qualification Europe,Italy W,Finland W,,AH,HOME,0.5,1.975,49,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,48.75
@@ -5866,6 +5868,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Ligue 1,Monaco,Angers,,AH,AWAY,-0.25,2.25,78,1-1,oddsflow_core_strategy,APIFOOTBALL,70,LOST,-70
 2026-12-05,Premier League,Brentford,Manchester City,,OU,UNDER,2,1.925,65,0-1,oddsflow_core_strategy,APIFOOTBALL,500,VOID,0
 2026-12-05,Ligue 1,Monaco,Angers,,AH,AWAY,-0.25,2.1,78,1-1,oddsflow_core_strategy,NOVA88,40,LOST,-40
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0.25,2.3,22,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,65
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0.25,2.23,22,0-0,oddsflow_core_strategy,NOVA88,16,WON,19.68
 2026-12-05,World Cup - Women - Qualification Concacaf,USA W,Mexico W,,OU,UNDER,3,2,65,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Ligue 1,Lens,Le Havre,,AH,AWAY,-1.25,1.875,82,0-1,oddsflow_core_strategy,APIFOOTBALL,206.5,WON,180.69
 2026-12-05,Eredivisie,Fortuna Sittard,PEC Zwolle,,1X2,DRAW,0,1.952,67,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,47.6
@@ -5889,10 +5893,14 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,World Cup - Women - Qualification Concacaf,USA W,Mexico W,,AH,HOME,0.5,2.025,75,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,51.25
 2026-12-05,World Cup - Women - Qualification Concacaf,USA W,Mexico W,,OU,OVER,3.5,1.775,75,2-1,oddsflow_beta,APIFOOTBALL,50,WON,38.75
 2026-12-05,World Cup - Women - Qualification Concacaf,USA W,Mexico W,,OU,OVER,3.5,1.8,75,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,40
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0,1.9,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,1X2,AWAY,0,2.82,35,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,27.3
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0,1.9,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,45
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,AH,HOME,0.25,2.025,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,25.62
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,AH,HOME,0.25,2.025,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,25.62
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,1X2,DRAW,0,3,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,100
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,1X2,DRAW,0,2.84,35,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,27.6
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,1X2,AWAY,0,3,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,100
 2026-12-05,Primeira Liga,SC Braga,Arouca,,AH,HOME,0.5,1.975,48,2-1,oddsflow_core_strategy,APIFOOTBALL,61,WON,59.48
 2026-12-05,Primeira Liga,SC Braga,Arouca,,AH,HOME,0.5,1.975,48,2-1,oddsflow_handicap_sniper,APIFOOTBALL,58,WON,56.55
 2026-12-05,Primeira Liga,SC Braga,Arouca,,AH,HOME,0.5,1.975,48,2-1,oddsflow_active_trader,APIFOOTBALL,60,WON,58.5
@@ -5913,6 +5921,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Primeira Liga,SC Braga,Arouca,,AH,AWAY,-0.25,1.94,61,2-1,oddsflow_handicap_sniper,NOVA88,15,HALF_WON,7.05
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,AH,HOME,0,2.75,45,0-0,oddsflow_handicap_sniper,NOVA88,33,VOID,0
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,AH,HOME,0,2.75,45,0-0,oddsflow_active_trader,NOVA88,29,VOID,0
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,-1,2.075,59,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,53.75
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,-1,2.075,59,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,53.75
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,-1,2.075,59,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,53.75
 2026-12-05,Chilean Primera División,Deportes Limache,Concepción,,1X2,DRAW,0,2.3,55,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,AH,HOME,1.25,1.85,57,1-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,21.25
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,AH,HOME,1.25,1.85,57,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,21.25
@@ -5920,6 +5931,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,1X2,HOME,0,1.62,57,1-0,oddsflow_handicap_sniper,NOVA88,25,LOST,-25
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,AH,HOME,1.25,1.85,57,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,21.25
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,1X2,HOME,0,1.533,57,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,OU,UNDER,2,2.025,65,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Chilean Primera División,D. La Serena,A. Italiano,,AH,AWAY,-0.25,1.825,64,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,20.63
 2026-12-05,Chilean Primera División,D. La Serena,A. Italiano,,AH,AWAY,-0.25,1.85,64,0-0,oddsflow_active_trader,NOVA88,15,HALF_WON,6.38
 2026-12-05,Chilean Primera División,D. La Serena,A. Italiano,,AH,AWAY,-0.25,1.825,64,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,20.63
@@ -5928,6 +5940,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Chilean Primera División,Deportes Limache,Concepción,,1X2,DRAW,0,2.1,61,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Chilean Primera División,D. La Serena,A. Italiano,,1X2,DRAW,0,2,65,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,50
 2026-12-05,Chilean Primera División,Huachipato,Nublense,,OU,OVER,2,2.025,63,1-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,-0.75,2.6,69,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
+2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,-0.75,2.6,69,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,80
 2026-12-05,Chilean Primera División,Deportes Limache,Concepción,,AH,HOME,1,1.95,68,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,47.5
 2026-12-05,Chilean Primera División,Deportes Limache,Concepción,,AH,HOME,1,1.95,68,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,47.5
 2026-12-05,Chilean Primera División,Deportes Limache,Concepción,,AH,HOME,1,1.95,68,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,47.5
@@ -5937,14 +5951,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Chilean Primera División,Deportes Limache,Concepción,,AH,HOME,1.25,1.75,80,1-0,oddsflow_core_strategy,APIFOOTBALL,35,WON,26.25
 2026-12-05,Chilean Primera División,Deportes Limache,Concepción,,AH,HOME,1.25,1.75,80,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
 2026-12-05,Paraguayan División Profesional - Clausura,Sportivo Ameliano,Libertad Asuncion,,AH,HOME,0.25,1.775,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,19.37
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0,1.825,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0,1.85,16,0-0,oddsflow_core_strategy,NOVA88,15,WON,12.75
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0.25,2.3,22,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,65
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0.25,2.23,22,0-0,oddsflow_core_strategy,NOVA88,16,WON,19.68
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0,1.9,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,1X2,AWAY,0,2.82,35,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,27.3
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,0,1.9,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,45
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,1X2,AWAY,0,3,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,100
 2026-12-05,Ecuadorian Liga Pro,Aucas,Universidad Catolica,,AH,HOME,-0.25,1.95,12,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-05,Paraguayan División Profesional - Clausura,Sportivo Ameliano,Libertad Asuncion,,1X2,DRAW,0,2.6,45,0-0,oddsflow_beta,APIFOOTBALL,50,WON,80
 2026-12-05,Ecuadorian Liga Pro,Aucas,Universidad Catolica,,AH,HOME,0,1.75,18,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
@@ -5964,19 +5970,13 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-05,Ecuadorian Liga Pro,LDU de Quito,Independiente del Valle,,OU,UNDER,2.5,2.1,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Paraguayan División Profesional - Clausura,Sportivo Ameliano,Libertad Asuncion,,1X2,AWAY,0,1.5,57,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Paraguayan División Profesional - Clausura,Sportivo Ameliano,Libertad Asuncion,,1X2,AWAY,0,1.5,58,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,-1,2.075,59,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,53.75
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,-1,2.075,59,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,53.75
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,-1,2.075,59,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,53.75
 2026-12-05,Ecuadorian Liga Pro,Aucas,Universidad Catolica,,AH,HOME,-0.25,2.22,45,0-0,oddsflow_handicap_sniper,NOVA88,15,HALF_LOST,-7.5
 2026-12-05,Paraguayan División Profesional - Clausura,Sportivo Ameliano,Libertad Asuncion,,OU,OVER,2,2.025,63,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-05,Ecuadorian Liga Pro,Aucas,Universidad Catolica,,AH,HOME,-0.5,2.75,45,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,OU,UNDER,2,2.025,65,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Ecuadorian Liga Pro,LDU de Quito,Independiente del Valle,,AH,AWAY,-1,2.05,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-05,Ecuadorian Liga Pro,LDU de Quito,Independiente del Valle,,AH,AWAY,-1,2.05,45,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-05,Ecuadorian Liga Pro,LDU de Quito,Independiente del Valle,,AH,AWAY,-1,2.05,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-05,Ecuadorian Liga Pro,Aucas,Universidad Catolica,,AH,HOME,-0.25,2.25,45,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,-0.75,2.6,69,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
-2026-12-05,Paraguayan División Profesional - Clausura,2 de Mayo,Nacional Asuncion,,AH,AWAY,-0.75,2.6,69,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,80
 2026-12-05,Paraguayan División Profesional - Clausura,Sportivo Ameliano,Libertad Asuncion,,1X2,DRAW,0,1.909,70,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,45.45
 2026-12-05,Venezuelan Primera División,Deportivo Tachira FC,Carabobo FC,,AH,AWAY,-1.25,1.75,40,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,37.5
 2026-12-05,Venezuelan Primera División,Deportivo Tachira FC,Carabobo FC,,AH,AWAY,-1.25,1.75,40,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
@@ -6473,8 +6473,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Turkish 1. Lig,Batman Petrolspor,Keçiörengücü,,AH,HOME,1,1.775,52,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-12-06,Turkish 1. Lig,Batman Petrolspor,Keçiörengücü,,AH,HOME,1,1.775,52,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
 2026-12-06,Thai League 2,Muangthong United,Khon Kaen United,,AH,HOME,1,1.975,39,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,48.75
-2026-12-06,Turkish 1. Lig,Kayserispor,Bodrum FK,,AH,HOME,0.75,1.775,49,2-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,Macedonian First League,Aresimi,Struga,,AH,AWAY,0.5,2.3,40,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,65
+2026-12-06,Turkish 1. Lig,Kayserispor,Bodrum FK,,AH,HOME,0.75,1.775,49,2-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,Thai League 2,Muangthong United,Khon Kaen United,,AH,HOME,1,1.975,39,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,48.75
 2026-12-06,Spanish Primera División RFEF - Group 1,Arenas Getxo,Lugo,,1X2,AWAY,0,1.5,40,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,Macedonian First League,Aresimi,Struga,,AH,AWAY,0.5,2.3,40,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,65
@@ -6633,8 +6633,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Championship,Burnley,Preston,,AH,HOME,-0.75,2.075,14,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-06,Serie C - Girone A,Treviso,Arzignano Valchiampo,,AH,AWAY,0,2.12,44,2-1,oddsflow_handicap_sniper,NOVA88,15,WON,16.8
 2026-12-06,Serie C - Girone B,Pianese,Reggiana,,AH,AWAY,0,1.95,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
-2026-12-06,Bosnian Premijer Liga,Sloga Doboj,FK Sarajevo,,AH,AWAY,-0.5,1.725,15,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,36.25
 2026-12-06,Ethiopian Premier League,Sheger Ketema,Sidama Bunna,,AH,AWAY,-0.5,2.3,19,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,65
+2026-12-06,Bosnian Premijer Liga,Sloga Doboj,FK Sarajevo,,AH,AWAY,-0.5,1.725,15,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,36.25
 2026-12-06,Armenian Premier League,Ararat,FC Noah,,AH,AWAY,1.25,1.825,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-12-06,Armenian Premier League,Ararat,FC Noah,,AH,AWAY,1.25,1.8,16,0-0,oddsflow_core_strategy,NOVA88,15,WON,12
 2026-12-06,Championship,Burnley,Preston,,AH,HOME,0.75,1.825,20,1-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
@@ -6837,6 +6837,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,2. Bundesliga,FC St. Pauli,1. FC Heidenheim,,AH,AWAY,-1,2.675,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,2. Bundesliga,FC St. Pauli,1. FC Heidenheim,,AH,AWAY,-1,2.675,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,2. Bundesliga,FC St. Pauli,1. FC Heidenheim,,AH,AWAY,-1,2.675,45,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,0,2.05,15,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-06,Liga 1 Indonesia,PSS Sleman,Persita,,AH,HOME,1.25,1.875,56,3-2,oddsflow_handicap_sniper,APIFOOTBALL,61,WON,53.38
 2026-12-06,Liga 1 Indonesia,PSS Sleman,Persita,,AH,HOME,1.25,1.875,56,3-2,oddsflow_active_trader,APIFOOTBALL,61,WON,53.38
 2026-12-06,Liga 1 Indonesia,PSS Sleman,Persita,,1X2,HOME,0,1.571,56,3-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,28.55
@@ -6852,6 +6853,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Uzbekistan Super League,Xorazm,Bunyodkor,,AH,HOME,0.75,2,60,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,50
 2026-12-06,2. Bundesliga,SV Darmstadt 98,Eintracht Braunschweig,,AH,AWAY,0,2.09,45,1-0,oddsflow_active_trader,NOVA88,23,VOID,0
 2026-12-06,Uzbekistan Super League,Xorazm,Bunyodkor,,AH,HOME,0.75,2,60,2-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-0.25,1.825,17,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,20.63
 2026-12-06,Uzbekistan Super League,Xorazm,Bunyodkor,,OU,OVER,4,2.025,60,2-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-06,2. Bundesliga,VfL Wolfsburg,1. FC Magdeburg,,AH,HOME,-0.25,1.82,45,0-2,oddsflow_active_trader,NOVA88,22,LOST,-22
 2026-12-06,Thai League 1,Buriram United,Port FC,,OU,UNDER,3,1.85,65,1-1,oddsflow_core_strategy,APIFOOTBALL,500,WON,425
@@ -6876,6 +6878,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Danish 1st Division,Vejle,Hobro,,AH,AWAY,-1,2.025,28,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-06,Championship,Burnley,Preston,,1X2,DRAW,0,2.05,67,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
 2026-12-06,Championship,Burnley,Preston,,1X2,DRAW,0,2.05,67,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,0.25,2.5,27,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-06,Superliga,FC Nordsjaelland,Lyngby,,AH,AWAY,-1,2.075,30,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,53.75
 2026-12-06,Armenian Premier League,Ararat,FC Noah,,AH,AWAY,-0.75,1.725,73,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,36.25
 2026-12-06,Armenian Premier League,Ararat,FC Noah,,AH,AWAY,-0.75,1.725,73,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
@@ -6904,8 +6907,18 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Danish 1st Division,Vejle,Hobro,,AH,AWAY,-1,1.925,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-06,Danish 1st Division,Vejle,Hobro,,AH,AWAY,-1,1.96,37,0-0,oddsflow_handicap_sniper,NOVA88,15,VOID,0
 2026-12-06,Danish 1st Division,Vejle,Hobro,,AH,AWAY,-1,1.96,37,0-0,oddsflow_active_trader,NOVA88,15,VOID,0
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,HOME,-0.25,2.09,36,0-1,oddsflow_active_trader,NOVA88,15,WON,16.35
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1.25,1.75,36,0-1,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,18.75
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1.25,1.75,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.75
 2026-12-06,Macedonian First League,Bashkimi Kumanovo,Shkendija,,AH,HOME,1.25,2.15,80,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,57.5
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1.25,1.75,36,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,18.75
 2026-12-06,Macedonian First League,Bashkimi Kumanovo,Shkendija,,AH,HOME,1.25,2.15,80,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,57.5
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.5,1.775,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.5,1.775,36,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.75,2.01,36,0-1,oddsflow_active_trader,NOVA88,47,LOST,-47
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,1X2,AWAY,0,1.533,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.75,2.01,36,0-1,oddsflow_handicap_sniper,NOVA88,44,LOST,-44
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,1X2,AWAY,0,1.533,36,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,Malawian Super League,Silver Strikers,CIVO United,,AH,HOME,0.25,2.4,39,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,35
 2026-12-06,Malawian Super League,Silver Strikers,CIVO United,,AH,HOME,0.25,2.4,39,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,35
 2026-12-06,2. Bundesliga,SV Darmstadt 98,Eintracht Braunschweig,,AH,HOME,0.75,2.425,51,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,71.25
@@ -6919,6 +6932,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Danish 1st Division,Vejle,Hobro,,AH,HOME,0,1.925,42,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
 2026-12-06,Danish 1st Division,Vejle,Hobro,,AH,HOME,0,1.925,42,1-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-06,2. Bundesliga,FC St. Pauli,1. FC Heidenheim,,1X2,AWAY,0,1.666,53,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1,2.2,42,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1,2.2,42,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1,2.2,42,0-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-06,Superliga,FC Midtjylland,Silkeborg,,AH,HOME,1,1.825,42,3-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-12-06,Superliga,FC Midtjylland,Silkeborg,,AH,HOME,1,1.85,42,3-1,oddsflow_beta,APIFOOTBALL,50,WON,42.5
 2026-12-06,Superliga,FC Midtjylland,Silkeborg,,AH,HOME,1,1.85,42,3-1,oddsflow_active_trader,APIFOOTBALL,50,WON,42.5
@@ -6955,7 +6971,9 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Danish 1st Division,Vejle,Hobro,,AH,HOME,0.25,1.75,49,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.75
 2026-12-06,Superliga,FC Midtjylland,Silkeborg,,AH,AWAY,-0.75,2.16,45,3-1,oddsflow_active_trader,NOVA88,50,WON,58
 2026-12-06,Superliga,FC Midtjylland,Silkeborg,,AH,AWAY,-0.75,2.16,45,3-1,oddsflow_handicap_sniper,NOVA88,47,WON,54.52
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.25,1.775,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-06,Superliga,FC Midtjylland,Silkeborg,,AH,AWAY,-1,1.77,45,3-1,oddsflow_active_trader,NOVA88,48,WON,36.96
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.25,1.775,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-06,Superliga,FC Midtjylland,Silkeborg,,AH,AWAY,-1,1.79,45,3-1,oddsflow_beta,NOVA88,48,WON,37.92
 2026-12-06,Superliga,FC Nordsjaelland,Lyngby,,AH,AWAY,-0.75,2.12,49,0-0,oddsflow_beta,NOVA88,22,WON,24.64
 2026-12-06,Liga I,Uta Arad,FC Voluntari,,AH,HOME,0.75,2.6,80,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,80
@@ -7001,6 +7019,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Danish 1st Division,Vejle,Hobro,,AH,HOME,0.75,1.725,70,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.25
 2026-12-06,Malawian Super League,Silver Strikers,CIVO United,,OU,OVER,1.5,1.75,65,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,Danish 1st Division,Vejle,Hobro,,AH,HOME,0.75,1.725,71,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,1X2,DRAW,0,1.909,68,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,45.45
+2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,1X2,DRAW,0,1.909,69,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45.45
 2026-12-06,Superliga,FC Midtjylland,Silkeborg,,AH,AWAY,-0.5,1.73,70,3-1,oddsflow_active_trader,NOVA88,49,WON,35.77
 2026-12-06,Superliga,FC Nordsjaelland,Lyngby,,AH,AWAY,-0.25,2.075,77,0-0,oddsflow_beta,APIFOOTBALL,50,HALF_WON,26.88
 2026-12-06,Superliga,FC Nordsjaelland,Lyngby,,AH,AWAY,-0.25,2.16,77,0-0,oddsflow_beta,NOVA88,46,HALF_WON,26.68
@@ -7034,15 +7054,12 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,La Liga,Osasuna,Elche,,AH,HOME,0.75,1.875,15,1-0,oddsflow_active_trader,APIFOOTBALL,60,WON,52.5
 2026-12-06,La Liga,Osasuna,Elche,,AH,AWAY,-0.25,2,15,1-0,oddsflow_active_trader,NOVA88,41,LOST,-41
 2026-12-06,La Liga,Osasuna,Elche,,AH,AWAY,-0.25,2,15,1-0,oddsflow_handicap_sniper,NOVA88,41,LOST,-41
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,0,2.05,15,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-06,Ligi kuu Bara,Kagera Sugar,Namungo,,AH,AWAY,0,2.1,17,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,55
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-0.25,1.825,17,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,20.63
 2026-12-06,Eredivisie,Ajax,Utrecht,,AH,AWAY,-1.75,1.85,0,0-0,oddsflow_prematch_edge,NOVA88,10,LOST,-10
 2026-12-06,Allsvenskan,Orgryte IS,Varbergs BoIS FC,,AH,AWAY,0,2.25,22,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-06,Süper Lig,Besiktas,Samsunspor,,AH,HOME,-0.5,1.95,23,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,47.5
 2026-12-06,Challenge League,FC WIL 1900,Étoile Carouge,,AH,HOME,1,1.7,24,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,35
 2026-12-06,CAF Confederation Cup,Black Bulls Maputo,USM Alger,,AH,HOME,1,2.5,25,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,0.25,2.5,27,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-06,Greek Super League,Kalamata,Levadiakos,,AH,HOME,1,2.025,27,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
 2026-12-06,NB I,Zalaegerszegi TE,Győri ETO FC,,AH,HOME,0.5,1.775,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-12-06,Greek Super League,Kalamata,Levadiakos,,AH,HOME,1.25,1.725,31,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,36.25
@@ -7064,18 +7081,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Greek Super League,Kalamata,Levadiakos,,AH,HOME,1,2.075,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,53.75
 2026-12-06,Turkish 1. Lig,Muğlaspor,Antalyaspor,,1X2,DRAW,0,2.625,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,81.25
 2026-12-06,Turkish 1. Lig,Muğlaspor,Antalyaspor,,AH,AWAY,0,1.825,36,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,HOME,-0.25,2.09,36,0-1,oddsflow_active_trader,NOVA88,15,WON,16.35
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1.25,1.75,36,0-1,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,18.75
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1.25,1.75,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_WON,18.75
 2026-12-06,Allsvenskan,Orgryte IS,Varbergs BoIS FC,,AH,AWAY,0,2.5,37,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,Allsvenskan,Orgryte IS,Varbergs BoIS FC,,AH,AWAY,0,2.5,37,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1.25,1.75,36,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_WON,18.75
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.5,1.775,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.5,1.775,36,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.75,2.01,36,0-1,oddsflow_active_trader,NOVA88,47,LOST,-47
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,1X2,AWAY,0,1.533,36,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.75,2.01,36,0-1,oddsflow_handicap_sniper,NOVA88,44,LOST,-44
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,1X2,AWAY,0,1.533,36,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,Swiss Super League,FC Basel,Servette FC,,OU,OVER,1.5,1.775,38,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
 2026-12-06,Swiss Super League,FC Basel,Servette FC,,OU,OVER,1.5,1.775,38,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-12-06,Turkish 1. Lig,Muğlaspor,Antalyaspor,,AH,AWAY,0.25,2.43,39,0-0,oddsflow_active_trader,NOVA88,15,HALF_LOST,-7.5
@@ -7099,9 +7106,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Eerste Divisie,FC Eindhoven,Roda,,AH,AWAY,0.5,2.05,10,0-0,oddsflow_core_strategy,NOVA88,15,LOST,-15
 2026-12-06,Serie C - Girone C,Cosenza,Salernitana,,AH,HOME,0,2.25,12,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
 2026-12-06,Swiss Super League,FC Basel,Servette FC,,AH,HOME,0,2,43,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1,2.2,42,0-1,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1,2.2,42,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,AH,AWAY,-1,2.2,42,0-1,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-06,Austrian Bundesliga,Wolfsberger AC,Austria Lustenau,,AH,AWAY,-1,2.6,14,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-06,Turkish 1. Lig,Muğlaspor,Antalyaspor,,AH,AWAY,0,1.925,44,0-0,oddsflow_active_trader,APIFOOTBALL,50,VOID,0
 2026-12-06,Greek Super League,Kalamata,Levadiakos,,AH,HOME,0.75,2.5,43,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,75
@@ -7118,8 +7122,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Swiss Super League,FC Basel,Servette FC,,OU,OVER,1.5,2.11,45,0-0,oddsflow_handicap_sniper,NOVA88,50,WON,55.5
 2026-12-06,Russian First League,Rotor Volgograd,Shinnik Yaroslavl,,AH,HOME,-0.25,2.37,44,0-0,oddsflow_handicap_sniper,NOVA88,16,HALF_LOST,-8
 2026-12-06,Serie C - Girone A,Union Brescia,Juventus U23,,AH,HOME,-0.5,1.825,17,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
-2026-12-06,Belgian First Amateur Division,Onhaye,Meux,,AH,AWAY,-0.75,2.1,13,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,55
 2026-12-06,Serie C - Girone C,AZ Picerno,Foggia,,AH,HOME,-0.5,2.75,18,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,87.5
+2026-12-06,Belgian First Amateur Division,Onhaye,Meux,,AH,AWAY,-0.75,2.1,13,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,55
 2026-12-06,Eerste Divisie,Heracles,Emmen,,AH,HOME,-0.75,1.8,17,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,40
 2026-12-06,Challenge League,FC WIL 1900,Étoile Carouge,,AH,HOME,1,1.75,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,37.5
 2026-12-06,Challenge League,FC WIL 1900,Étoile Carouge,,AH,HOME,1,1.75,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,37.5
@@ -7154,9 +7158,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Ligi kuu Bara,Kagera Sugar,Namungo,,AH,HOME,1,1.7,46,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-06,Ligi kuu Bara,Kagera Sugar,Namungo,,AH,HOME,1,1.7,47,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,Belgian First Amateur Division,Habay-la-Neuve,Sporting Charleroi II,,AH,AWAY,-0.25,1.9,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.25,1.775,45,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-06,Belgian First Amateur Division,Habay-la-Neuve,Sporting Charleroi II,,AH,AWAY,-0.25,1.9,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,OU,OVER,2.25,1.775,45,0-1,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-06,Serie C - Girone A,Union Brescia,Juventus U23,,AH,HOME,0.25,1.925,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
 2026-12-06,Eredivisie,Go Ahead Eagles,FC Twente,,AH,HOME,0.75,1.9,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,45
 2026-12-06,Serie C - Girone A,Union Brescia,Juventus U23,,AH,HOME,0.25,1.925,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,46.25
@@ -7286,6 +7288,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Serie C - Girone A,Union Brescia,Juventus U23,,AH,HOME,0.5,1.775,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,38.75
 2026-12-06,Ukrainian Premier League,Bukovyna,Chornomorets,,AH,AWAY,-0.5,1.825,45,1-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,Serie C - Girone A,Union Brescia,Juventus U23,,AH,HOME,0.5,1.775,45,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
+2026-12-06,Sammarinese Campionato,La Fiorita,Tre Fiori,,AH,HOME,1,2.025,16,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
 2026-12-06,Danish 1st Division,FC Fredericia,Hvidovre,,AH,HOME,0.25,1.775,18,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-06,Ekstraklasa,Pogon Szczecin,Gornik Zabrze,,AH,AWAY,-0.25,1.74,35,0-0,oddsflow_active_trader,NOVA88,26,WON,19.24
 2026-12-06,Premier League,Everton,Fulham,,AH,HOME,0.75,1.85,20,1-0,oddsflow_core_strategy,APIFOOTBALL,100,HALF_LOST,-50
@@ -7293,6 +7296,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Ekstraklasa,Pogon Szczecin,Gornik Zabrze,,1X2,AWAY,0,3.15,35,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,32.25
 2026-12-06,Serie C - Girone A,Trento,Renate,,OU,UNDER,3.5,2.025,45,0-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,Ekstraklasa,Pogon Szczecin,Gornik Zabrze,,AH,AWAY,0,2.2,35,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,60
+2026-12-06,Sammarinese Campionato,La Fiorita,Tre Fiori,,AH,HOME,1.25,1.75,18,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,37.5
 2026-12-06,Serie C - Girone A,Trento,Renate,,OU,UNDER,3.5,2.025,45,0-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,Ekstraklasa,Pogon Szczecin,Gornik Zabrze,,AH,AWAY,0,2.2,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,60
 2026-12-06,Ekstraklasa,Pogon Szczecin,Gornik Zabrze,,1X2,AWAY,0,3.25,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,112.5
@@ -7340,13 +7344,11 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Swiss Super League,FC Basel,Servette FC,,1X2,DRAW,0,1.727,71,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.35
 2026-12-06,NB I,Zalaegerszegi TE,Győri ETO FC,,OU,UNDER,4.5,1.775,53,1-2,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
 2026-12-06,Sammarinese Campionato,Folgore,Cosmos,,AH,HOME,0.75,1.8,25,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,40
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,1X2,DRAW,0,1.909,68,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,45.45
 2026-12-06,CAF Confederation Cup,Black Bulls Maputo,USM Alger,,AH,AWAY,-1,1.875,69,2-3,oddsflow_active_trader,APIFOOTBALL,50,WON,43.75
 2026-12-06,CAF Confederation Cup,Black Bulls Maputo,USM Alger,,AH,AWAY,-1,1.875,69,2-3,oddsflow_core_strategy,APIFOOTBALL,50,WON,43.75
 2026-12-06,CAF Confederation Cup,Black Bulls Maputo,USM Alger,,AH,AWAY,-1,1.875,69,2-3,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,43.75
 2026-12-06,Sammarinese Campionato,Folgore,Cosmos,,AH,HOME,0.25,2.475,27,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,73.75
 2026-12-06,Sammarinese Campionato,Juvenes / Dogana,Domagnano,,AH,AWAY,-0.5,2.2,28,0-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-06,Challenge League,Rapperswil,Neuchatel Xamax FC,,1X2,DRAW,0,1.909,69,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,45.45
 2026-12-06,Russian First League,Rotor Volgograd,Shinnik Yaroslavl,,AH,AWAY,0,2.28,68,0-0,oddsflow_active_trader,NOVA88,15,VOID,0
 2026-12-06,Russian First League,Rotor Volgograd,Shinnik Yaroslavl,,AH,AWAY,0,2.28,68,0-0,oddsflow_handicap_sniper,NOVA88,15,VOID,0
 2026-12-06,Serbian SuperLiga,Macva,Radnik Surdulica,,AH,AWAY,-0.75,1.95,26,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,47.5
@@ -7377,8 +7379,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,HNL,NK Varazdin,HNK Gorica,,AH,HOME,-0.25,1.825,36,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-06,Bosnian Premijer Liga,Borac Banja Luka,Siroki Brijeg,,AH,HOME,-0.25,1.875,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-06,HNL,NK Varazdin,HNK Gorica,,AH,HOME,-0.25,1.85,36,0-0,oddsflow_handicap_sniper,NOVA88,15,HALF_LOST,-7.5
-2026-12-06,Polish I Liga,Ruch Chorzów,Puszcza Niepołomice,,AH,AWAY,-0.5,2.05,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
 2026-12-06,Bosnian Premijer Liga,Borac Banja Luka,Siroki Brijeg,,AH,HOME,-0.25,1.875,35,1-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-06,Polish I Liga,Ruch Chorzów,Puszcza Niepołomice,,AH,AWAY,-0.5,2.05,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
 2026-12-06,Portuguese Segunda Liga,Vizela,Farense,,AH,HOME,0,2.2,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,HNL,NK Varazdin,HNK Gorica,,AH,HOME,-0.25,1.825,36,0-0,oddsflow_active_trader,APIFOOTBALL,50,HALF_LOST,-25
 2026-12-06,Danish 1st Division,FC Fredericia,Hvidovre,,AH,AWAY,-0.75,1.96,35,1-0,oddsflow_handicap_sniper,NOVA88,36,WON,34.56
@@ -7509,10 +7511,12 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Serie C - Girone C,Cosenza,Salernitana,,1X2,DRAW,0,2.1,56,1-1,oddsflow_active_trader,APIFOOTBALL,50,WON,55
 2026-12-06,Danish 1st Division,FC Fredericia,Hvidovre,,AH,HOME,0.5,1.775,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,South African Premier Soccer League,TS Galaxy,Richards Bay,,AH,HOME,0.75,2.6,61,1-0,oddsflow_beta,APIFOOTBALL,50,HALF_LOST,-25
+2026-12-06,Sammarinese Campionato,La Fiorita,Tre Fiori,,AH,HOME,1,2.15,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,57.5
 2026-12-06,Bosnian Premijer Liga,Borac Banja Luka,Siroki Brijeg,,AH,HOME,-0.5,2.75,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,Bosnian Premijer Liga,Borac Banja Luka,Siroki Brijeg,,AH,HOME,-0.5,2.75,45,1-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-06,Serbian SuperLiga,Mladost Lucani,Zemun,,1X2,HOME,0,2.05,45,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,Bosnian Premijer Liga,Borac Banja Luka,Siroki Brijeg,,AH,HOME,-0.5,2.75,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
+2026-12-06,Sammarinese Campionato,La Fiorita,Tre Fiori,,AH,HOME,1,2.15,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,57.5
 2026-12-06,Austrian Bundesliga,SV Ried,WSG Wattens,,1X2,DRAW,0,2.2,62,2-2,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,Eredivisie,Go Ahead Eagles,FC Twente,,1X2,DRAW,0,2.3,63,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,NB I,Zalaegerszegi TE,Győri ETO FC,,AH,AWAY,0,2.6,80,2-2,oddsflow_handicap_sniper,APIFOOTBALL,50,VOID,0
@@ -7687,6 +7691,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Sammarinese Campionato,Juvenes / Dogana,Domagnano,,AH,HOME,1,2.05,69,2-1,oddsflow_active_trader,APIFOOTBALL,50,WON,52.5
 2026-12-06,Sammarinese Campionato,Juvenes / Dogana,Domagnano,,AH,HOME,1,2.05,69,2-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
 2026-12-06,Sammarinese Campionato,Juvenes / Dogana,Domagnano,,AH,HOME,1,2.05,69,2-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
+2026-12-06,Sammarinese Campionato,La Fiorita,Tre Fiori,,OU,OVER,1.75,2.025,66,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
 2026-12-06,Slovenian 1. SNL,Maribor,Radomlje,,OU,UNDER,1,2.025,67,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
 2026-12-06,Polish I Liga,Ruch Chorzów,Puszcza Niepołomice,,OU,OVER,0.5,1.8,70,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,40
 2026-12-06,Polish I Liga,Ruch Chorzów,Puszcza Niepołomice,,OU,OVER,0.5,1.8,70,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,40
@@ -7736,8 +7741,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Slovenian 1. SNL,Maribor,Radomlje,,AH,AWAY,-0.25,1.94,82,0-0,oddsflow_core_strategy,NOVA88,42,HALF_WON,19.74
 2026-12-06,Premier League,Everton,Fulham,,AH,AWAY,0,2.3,84,2-2,oddsflow_handicap_sniper,APIFOOTBALL,100,VOID,0
 2026-12-06,Maltese Premier League,Marsaxlokk,Valletta,,AH,AWAY,0,1.825,16,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
-2026-12-06,Sammarinese Campionato,La Fiorita,Tre Fiori,,AH,HOME,1,2.025,16,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
-2026-12-06,Sammarinese Campionato,La Fiorita,Tre Fiori,,AH,HOME,1.25,1.75,18,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,37.5
 2026-12-06,Maltese Premier League,Marsaxlokk,Valletta,,AH,AWAY,-1,1.875,25,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,43.75
 2026-12-06,Maltese Premier League,Marsaxlokk,Valletta,,AH,AWAY,-1,1.975,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,48.75
 2026-12-06,Maltese Premier League,Marsaxlokk,Valletta,,AH,AWAY,-1,1.975,35,0-1,oddsflow_active_trader,APIFOOTBALL,50,WON,48.75
@@ -7755,8 +7758,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Maltese Premier League,Marsaxlokk,Valletta,,AH,AWAY,-1.25,1.7,45,0-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,35
 2026-12-06,English FA Cup,AFC Fylde,Luton,,AH,HOME,0.75,2.25,16,1-1,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-06,Slovak Super Liga,DAC Dunajska Streda,Skalica,,AH,HOME,-0.5,1.8,14,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,40
-2026-12-06,Sammarinese Campionato,La Fiorita,Tre Fiori,,AH,HOME,1,2.15,45,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,57.5
-2026-12-06,Sammarinese Campionato,La Fiorita,Tre Fiori,,AH,HOME,1,2.15,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,57.5
 2026-12-06,Slovak Super Liga,DAC Dunajska Streda,Skalica,,AH,HOME,-0.25,1.775,27,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,38.75
 2026-12-06,English FA Cup,AFC Fylde,Luton,,AH,AWAY,-0.25,1.825,30,1-2,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
 2026-12-06,English FA Cup,AFC Fylde,Luton,,AH,AWAY,0,2.15,35,1-2,oddsflow_core_strategy,APIFOOTBALL,50,WON,57.5
@@ -7813,7 +7814,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,La Liga,Athletic Bilbao,Real Madrid,,AH,HOME,0.75,2.05,10,0-0,oddsflow_core_strategy,APIFOOTBALL,60,WON,63
 2026-12-06,La Liga,Athletic Bilbao,Real Madrid,,AH,HOME,0.75,2.09,10,0-0,oddsflow_core_strategy,NOVA88,29,WON,31.61
 2026-12-06,Segunda División,Castellón,Almeria,,AH,AWAY,-1,1.875,10,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
-2026-12-06,Sammarinese Campionato,La Fiorita,Tre Fiori,,OU,OVER,1.75,2.025,66,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
 2026-12-06,Albanian Superliga,Tirana,Partizani,,AH,AWAY,-0.25,2.025,27,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,51.25
 2026-12-06,Sammarinese Campionato,Virtus,Murata,,1X2,AWAY,0,2.375,76,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,Sammarinese Campionato,Virtus,Murata,,1X2,AWAY,0,2.375,76,0-1,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
@@ -8075,6 +8075,7 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Swiss Super League,Lausanne-Sport,FC Sion,,AH,AWAY,0.25,1.99,45,1-0,oddsflow_active_trader,NOVA88,27,WON,26.73
 2026-12-06,Eerste Divisie,NAC Breda,FC Volendam,,AH,AWAY,-1,1.975,37,0-0,oddsflow_beta,APIFOOTBALL,50,WON,48.75
 2026-12-06,Swiss Super League,Lausanne-Sport,FC Sion,,AH,AWAY,0.25,1.96,45,1-0,oddsflow_handicap_sniper,NOVA88,21,WON,20.16
+2026-12-06,Süper Lig,Trabzonspor,Çorum FK,,AH,HOME,1.25,1.925,24,2-0,oddsflow_core_strategy,APIFOOTBALL,76,WON,70.3
 2026-12-06,Bulgarian First League,Spartak Varna,Botev Plovdiv,,AH,AWAY,-1.25,1.725,38,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,36.25
 2026-12-06,Superliga,Brondby,Odense,,AH,AWAY,-1.25,2,69,1-2,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,25
 2026-12-06,Eerste Divisie,NAC Breda,FC Volendam,,AH,AWAY,-1,1.95,38,0-0,oddsflow_active_trader,APIFOOTBALL,50,WON,47.5
@@ -8099,11 +8100,14 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Swiss Super League,Lausanne-Sport,FC Sion,,AH,AWAY,0.5,2.27,45,1-0,oddsflow_handicap_sniper,NOVA88,17,WON,21.59
 2026-12-06,Segunda División,Castellón,Almeria,,AH,AWAY,-0.25,1.975,62,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-06,Segunda División,Castellón,Almeria,,OU,OVER,1,2.05,62,0-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,52.5
+2026-12-06,Süper Lig,Trabzonspor,Çorum FK,,AH,HOME,1.25,2,35,2-0,oddsflow_active_trader,APIFOOTBALL,76,WON,76
+2026-12-06,Süper Lig,Trabzonspor,Çorum FK,,AH,HOME,1.25,2,35,2-0,oddsflow_handicap_sniper,APIFOOTBALL,75,WON,75
 2026-12-06,Eliteserien,Kristiansund BK,Lillestrom,,AH,AWAY,0.25,1.95,35,2-0,oddsflow_handicap_sniper,NOVA88,23,LOST,-23
 2026-12-06,Polish II Liga - East,Chojniczanka Chojnice,Sandecja Nowy Sącz,,AH,HOME,1,2,34,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,50
 2026-12-06,Polish II Liga - East,Chojniczanka Chojnice,Sandecja Nowy Sącz,,AH,HOME,1,2,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,50
 2026-12-06,Polish II Liga - East,Chojniczanka Chojnice,Sandecja Nowy Sącz,,1X2,HOME,0,1.533,35,1-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,26.65
 2026-12-06,English FA Cup,Crewe,Plymouth,,OU,UNDER,4,1.975,65,1-2,oddsflow_core_strategy,APIFOOTBALL,500,VOID,0
+2026-12-06,Süper Lig,Trabzonspor,Çorum FK,,AH,AWAY,-0.5,2.05,37,2-0,oddsflow_handicap_sniper,NOVA88,20,LOST,-20
 2026-12-06,Challenger Pro League,AS Eupen,Seraing United,,AH,AWAY,-0.25,1.71,80,0-2,oddsflow_handicap_sniper,NOVA88,24,LOST,-24
 2026-12-06,NB I,Puskas Academy,Vasas,,1X2,DRAW,0,2.625,48,2-2,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,Polish II Liga - East,Chojniczanka Chojnice,Sandecja Nowy Sącz,,AH,HOME,1.25,1.825,37,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,41.25
@@ -8200,7 +8204,6 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Premier League,Tottenham Hotspur,Arsenal,,OU,UNDER,2.5,2.08,0,0-0,oddsflow_prematch_edge,NOVA88,10,WON,10.8
 2026-12-06,CAF Champions League,Horoya,Pyramids FC,,AH,HOME,1,1.7,23,0-0,oddsflow_core_strategy,APIFOOTBALL,50,LOST,-50
 2026-12-06,CAF Confederation Cup,Réal Bamako,CS Sfaxien,,AH,AWAY,0,2.375,25,1-1,oddsflow_core_strategy,APIFOOTBALL,50,WON,68.75
-2026-12-06,Süper Lig,Trabzonspor,Çorum FK,,AH,HOME,1.25,1.925,24,2-0,oddsflow_core_strategy,APIFOOTBALL,76,WON,70.3
 2026-12-06,Greek Super League,OFI Crete,Iraklis 1908,,AH,HOME,0.75,1.875,29,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,43.75
 2026-12-06,Serie B,Hellas Verona,Palermo,,AH,AWAY,-0.25,1.875,13,0-0,oddsflow_core_strategy,APIFOOTBALL,50,HALF_WON,21.88
 2026-12-06,Serie B,Hellas Verona,Palermo,,AH,AWAY,-0.25,1.94,13,0-0,oddsflow_core_strategy,NOVA88,15,HALF_WON,7.05
@@ -8208,15 +8211,12 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,CAF Confederation Cup,Réal Bamako,CS Sfaxien,,AH,AWAY,-0.25,1.925,35,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,46.25
 2026-12-06,CAF Champions League,Horoya,Pyramids FC,,AH,HOME,0.75,1.95,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,CAF Confederation Cup,Réal Bamako,CS Sfaxien,,OU,OVER,3.25,1.8,35,1-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,40
-2026-12-06,Süper Lig,Trabzonspor,Çorum FK,,AH,HOME,1.25,2,35,2-0,oddsflow_active_trader,APIFOOTBALL,76,WON,76
-2026-12-06,Süper Lig,Trabzonspor,Çorum FK,,AH,HOME,1.25,2,35,2-0,oddsflow_handicap_sniper,APIFOOTBALL,75,WON,75
 2026-12-06,Norwegian First Division,Kongsvinger,Stabaek,,AH,HOME,0.5,1.775,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,38.75
 2026-12-06,CAF Champions League,Wiliete,Petro de Luanda,,AH,AWAY,-0.75,2.05,35,0-1,oddsflow_handicap_sniper,APIFOOTBALL,50,WON,52.5
 2026-12-06,Norwegian First Division,Kongsvinger,Stabaek,,AH,HOME,0.5,1.86,35,0-0,oddsflow_handicap_sniper,NOVA88,24,WON,20.64
 2026-12-06,Norwegian First Division,Kongsvinger,Stabaek,,1X2,HOME,0,3.35,35,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,35.25
 2026-12-06,CAF Champions League,Horoya,Pyramids FC,,AH,HOME,0.5,2.25,35,0-0,oddsflow_handicap_sniper,APIFOOTBALL,50,LOST,-50
 2026-12-06,Greek Super League,OFI Crete,Iraklis 1908,,AH,AWAY,-0.25,1.84,37,2-0,oddsflow_handicap_sniper,NOVA88,31,HALF_WON,13.02
-2026-12-06,Süper Lig,Trabzonspor,Çorum FK,,AH,AWAY,-0.5,2.05,37,2-0,oddsflow_handicap_sniper,NOVA88,20,LOST,-20
 2026-12-06,Norwegian First Division,Kongsvinger,Stabaek,,1X2,DRAW,0,3.35,37,0-0,oddsflow_handicap_sniper,NOVA88,15,LOST,-15
 2026-12-06,Greek Super League,OFI Crete,Iraklis 1908,,AH,AWAY,-0.25,1.84,37,2-0,oddsflow_active_trader,NOVA88,30,HALF_WON,12.6
 2026-12-06,Norwegian First Division,Kongsvinger,Stabaek,,AH,HOME,0.25,2.03,38,0-0,oddsflow_handicap_sniper,NOVA88,15,WON,15.45
@@ -8457,8 +8457,8 @@ match_date,league,home_team,away_team,final_score,market,selection,line,entry_od
 2026-12-06,Cypriot 1st Division,AEL,Apollon Limassol,,AH,HOME,1.25,2.075,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,53.75
 2026-12-06,Cypriot 1st Division,AEL,Apollon Limassol,,1X2,HOME,0,1.727,45,1-0,oddsflow_active_trader,APIFOOTBALL,50,WON,36.35
 2026-12-06,Cypriot 1st Division,AEL,Apollon Limassol,,AH,HOME,1.25,2.075,45,1-0,oddsflow_core_strategy,APIFOOTBALL,50,WON,53.75
-2026-12-06,Premier League,Tottenham Hotspur,Arsenal,,OU,OVER,2,2.025,62,1-0,oddsflow_core_strategy,APIFOOTBALL,500,VOID,0
 2026-12-06,Ekstraklasa,Piast Gliwice,Jagiellonia Bialystok,,OU,OVER,1,2.025,62,0-0,oddsflow_core_strategy,APIFOOTBALL,50,VOID,0
+2026-12-06,Premier League,Tottenham Hotspur,Arsenal,,OU,OVER,2,2.025,62,1-0,oddsflow_core_strategy,APIFOOTBALL,500,VOID,0
 2026-12-06,Bosnian Premijer Liga,Velež,Zrinjski,,OU,OVER,0.5,1.75,60,0-0,oddsflow_active_trader,APIFOOTBALL,50,LOST,-50
 2026-12-06,La Liga,Getafe,Valencia,,OU,OVER,1.5,1.825,18,0-0,oddsflow_beta,APIFOOTBALL,60,WON,49.5
 2026-12-06,Serie C - Girone A,Lecco,Ospitaletto,,AH,AWAY,-1,2.15,59,1-2,oddsflow_active_trader,APIFOOTBALL,50,WON,57.5
